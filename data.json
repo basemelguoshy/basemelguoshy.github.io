@@ -862,7 +862,7 @@
     },
     {
      "id": "pd04",
-     "title": "Kapitel 4: Zahlen, Geld & Uhrzeit · الأرقام والفلوس والوقت",
+     "title": "Kapitel 4: Zahlen, Geld & Zeit · الأرقام والفلوس والوقت",
      "file": "audio/pocket-egyptian-arabic/ch04.mp3?v=2",
      "dur": 479
     },
@@ -892,7 +892,7 @@
     },
     {
      "id": "pd09",
-     "title": "Kapitel 9: Einkaufen & Feilschen · الشوبينج والفصال",
+     "title": "Kapitel 9: Einkaufen & Handeln · الشوبينج والفصال",
      "file": "audio/pocket-egyptian-arabic/ch09.mp3?v=3",
      "dur": 329
     },
@@ -910,7 +910,7 @@
     },
     {
      "id": "pd12",
-     "title": "Kapitel 12: Nilkreuzfahrten & Ausflüge · النيل والرحلات",
+     "title": "Kapitel 12: Nilkreuzfahrten & Tagesausflüge · النيل والرحلات",
      "file": "audio/pocket-egyptian-arabic/ch12.mp3?v=2",
      "dur": 396
     },
@@ -922,7 +922,7 @@
     },
     {
      "id": "pd14",
-     "title": "Kapitel 14: Telefon, Wetter & Dienste · الموبايل والجو والخدمات",
+     "title": "Kapitel 14: Telefon, Wetter & Service · الموبايل والجو والخدمات",
      "file": "audio/pocket-egyptian-arabic/ch14.mp3?v=2",
      "dur": 360
     },
@@ -940,7 +940,7 @@
     },
     {
      "id": "pd17",
-     "title": "Kapitel 17: Mini-Wörterbuch (A–Z) · قاموس صغير (A–Z)",
+     "title": "Kapitel 17: Mini-Wörterbuch · قاموس صغير (A–Z)",
      "file": "audio/pocket-egyptian-arabic/ch17.mp3?v=4",
      "dur": 4332
     }
