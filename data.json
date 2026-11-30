@@ -406,7 +406,548 @@
    "desc_ar": "الكتاب الرابع في السلسلة: تمارين محادثة لمواقف حقيقية.",
    "cover": null,
    "sample": null,
-   "tracks": []
+   "tracks": [
+    {
+     "id": "wb-01-dialogue1",
+     "title": "Ch 1: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/1-ch01-dialogue1.mp3",
+     "dur": 65
+    },
+    {
+     "id": "wb-01-dialogue2",
+     "title": "Ch 1: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/2-ch01-dialogue2.mp3",
+     "dur": 39
+    },
+    {
+     "id": "wb-01-practice1",
+     "title": "Ch 1: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/3-ch01-practice1.mp3",
+     "dur": 44
+    },
+    {
+     "id": "wb-01-practice2",
+     "title": "Ch 1: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/4-ch01-practice2.mp3",
+     "dur": 28
+    },
+    {
+     "id": "wb-02-dialogue1",
+     "title": "Ch 2: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/5-ch02-dialogue1.mp3",
+     "dur": 60
+    },
+    {
+     "id": "wb-02-dialogue2",
+     "title": "Ch 2: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/6-ch02-dialogue2.mp3",
+     "dur": 37
+    },
+    {
+     "id": "wb-02-practice1",
+     "title": "Ch 2: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/7-ch02-practice1.mp3",
+     "dur": 39
+    },
+    {
+     "id": "wb-02-practice2",
+     "title": "Ch 2: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/8-ch02-practice2.mp3",
+     "dur": 26
+    },
+    {
+     "id": "wb-03-dialogue1",
+     "title": "Ch 3: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/9-ch03-dialogue1.mp3",
+     "dur": 54
+    },
+    {
+     "id": "wb-03-dialogue2",
+     "title": "Ch 3: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/10-ch03-dialogue2.mp3",
+     "dur": 41
+    },
+    {
+     "id": "wb-03-practice1",
+     "title": "Ch 3: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/11-ch03-practice1.mp3",
+     "dur": 38
+    },
+    {
+     "id": "wb-03-practice2",
+     "title": "Ch 3: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/12-ch03-practice2.mp3",
+     "dur": 24
+    },
+    {
+     "id": "wb-04-dialogue1",
+     "title": "Ch 4: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/13-ch04-dialogue1.mp3",
+     "dur": 43
+    },
+    {
+     "id": "wb-04-dialogue2",
+     "title": "Ch 4: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/14-ch04-dialogue2.mp3",
+     "dur": 37
+    },
+    {
+     "id": "wb-04-practice1",
+     "title": "Ch 4: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/15-ch04-practice1.mp3",
+     "dur": 36
+    },
+    {
+     "id": "wb-04-practice2",
+     "title": "Ch 4: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/16-ch04-practice2.mp3",
+     "dur": 35
+    },
+    {
+     "id": "wb-05-dialogue1",
+     "title": "Ch 5: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/17-ch05-dialogue1.mp3",
+     "dur": 48
+    },
+    {
+     "id": "wb-05-dialogue2",
+     "title": "Ch 5: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/18-ch05-dialogue2.mp3",
+     "dur": 31
+    },
+    {
+     "id": "wb-05-practice1",
+     "title": "Ch 5: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/19-ch05-practice1.mp3",
+     "dur": 27
+    },
+    {
+     "id": "wb-05-practice2",
+     "title": "Ch 5: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/20-ch05-practice2.mp3",
+     "dur": 24
+    },
+    {
+     "id": "wb-06-dialogue1",
+     "title": "Ch 6: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/21-ch06-dialogue1.mp3",
+     "dur": 55
+    },
+    {
+     "id": "wb-06-dialogue2",
+     "title": "Ch 6: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/22-ch06-dialogue2.mp3",
+     "dur": 41
+    },
+    {
+     "id": "wb-06-practice1",
+     "title": "Ch 6: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/23-ch06-practice1.mp3",
+     "dur": 40
+    },
+    {
+     "id": "wb-06-practice2",
+     "title": "Ch 6: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/24-ch06-practice2.mp3",
+     "dur": 28
+    },
+    {
+     "id": "wb-07-dialogue1",
+     "title": "Ch 7: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/25-ch07-dialogue1.mp3",
+     "dur": 58
+    },
+    {
+     "id": "wb-07-dialogue2",
+     "title": "Ch 7: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/26-ch07-dialogue2.mp3",
+     "dur": 42
+    },
+    {
+     "id": "wb-07-practice1",
+     "title": "Ch 7: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/27-ch07-practice1.mp3",
+     "dur": 40
+    },
+    {
+     "id": "wb-07-practice2",
+     "title": "Ch 7: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/28-ch07-practice2.mp3",
+     "dur": 25
+    },
+    {
+     "id": "wb-08-dialogue1",
+     "title": "Ch 8: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/29-ch08-dialogue1.mp3",
+     "dur": 44
+    },
+    {
+     "id": "wb-08-dialogue2",
+     "title": "Ch 8: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/30-ch08-dialogue2.mp3",
+     "dur": 51
+    },
+    {
+     "id": "wb-08-practice1",
+     "title": "Ch 8: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/31-ch08-practice1.mp3",
+     "dur": 38
+    },
+    {
+     "id": "wb-08-practice2",
+     "title": "Ch 8: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/32-ch08-practice2.mp3",
+     "dur": 23
+    },
+    {
+     "id": "wb-09-dialogue1",
+     "title": "Ch 9: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/33-ch09-dialogue1.mp3",
+     "dur": 49
+    },
+    {
+     "id": "wb-09-dialogue2",
+     "title": "Ch 9: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/34-ch09-dialogue2.mp3",
+     "dur": 68
+    },
+    {
+     "id": "wb-09-practice1",
+     "title": "Ch 9: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/35-ch09-practice1.mp3",
+     "dur": 36
+    },
+    {
+     "id": "wb-09-practice2",
+     "title": "Ch 9: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/36-ch09-practice2.mp3",
+     "dur": 23
+    },
+    {
+     "id": "wb-10-dialogue1",
+     "title": "Ch 10: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/37-ch10-dialogue1.mp3",
+     "dur": 48
+    },
+    {
+     "id": "wb-10-dialogue2",
+     "title": "Ch 10: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/38-ch10-dialogue2.mp3",
+     "dur": 33
+    },
+    {
+     "id": "wb-10-practice1",
+     "title": "Ch 10: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/39-ch10-practice1.mp3",
+     "dur": 39
+    },
+    {
+     "id": "wb-10-practice2",
+     "title": "Ch 10: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/40-ch10-practice2.mp3",
+     "dur": 24
+    },
+    {
+     "id": "wb-11-dialogue1",
+     "title": "Ch 11: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/41-ch11-dialogue1.mp3",
+     "dur": 57
+    },
+    {
+     "id": "wb-11-dialogue2",
+     "title": "Ch 11: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/42-ch11-dialogue2.mp3",
+     "dur": 33
+    },
+    {
+     "id": "wb-11-practice1",
+     "title": "Ch 11: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/43-ch11-practice1.mp3",
+     "dur": 39
+    },
+    {
+     "id": "wb-11-practice2",
+     "title": "Ch 11: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/44-ch11-practice2.mp3",
+     "dur": 25
+    },
+    {
+     "id": "wb-12-dialogue1",
+     "title": "Ch 12: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/45-ch12-dialogue1.mp3",
+     "dur": 67
+    },
+    {
+     "id": "wb-12-dialogue2",
+     "title": "Ch 12: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/46-ch12-dialogue2.mp3",
+     "dur": 47
+    },
+    {
+     "id": "wb-12-practice1",
+     "title": "Ch 12: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/47-ch12-practice1.mp3",
+     "dur": 39
+    },
+    {
+     "id": "wb-12-practice2",
+     "title": "Ch 12: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/48-ch12-practice2.mp3",
+     "dur": 25
+    },
+    {
+     "id": "wb-13-dialogue1",
+     "title": "Ch 13: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/49-ch13-dialogue1.mp3",
+     "dur": 64
+    },
+    {
+     "id": "wb-13-dialogue2",
+     "title": "Ch 13: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/50-ch13-dialogue2.mp3",
+     "dur": 50
+    },
+    {
+     "id": "wb-13-practice1",
+     "title": "Ch 13: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/51-ch13-practice1.mp3",
+     "dur": 40
+    },
+    {
+     "id": "wb-13-practice2",
+     "title": "Ch 13: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/52-ch13-practice2.mp3",
+     "dur": 24
+    },
+    {
+     "id": "wb-14-dialogue1",
+     "title": "Ch 14: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/53-ch14-dialogue1.mp3",
+     "dur": 79
+    },
+    {
+     "id": "wb-14-dialogue2",
+     "title": "Ch 14: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/54-ch14-dialogue2.mp3",
+     "dur": 41
+    },
+    {
+     "id": "wb-14-practice1",
+     "title": "Ch 14: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/55-ch14-practice1.mp3",
+     "dur": 38
+    },
+    {
+     "id": "wb-14-practice2",
+     "title": "Ch 14: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/56-ch14-practice2.mp3",
+     "dur": 28
+    },
+    {
+     "id": "wb-15-dialogue1",
+     "title": "Ch 15: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/57-ch15-dialogue1.mp3",
+     "dur": 51
+    },
+    {
+     "id": "wb-15-dialogue2",
+     "title": "Ch 15: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/58-ch15-dialogue2.mp3",
+     "dur": 49
+    },
+    {
+     "id": "wb-15-practice1",
+     "title": "Ch 15: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/59-ch15-practice1.mp3",
+     "dur": 27
+    },
+    {
+     "id": "wb-15-practice2",
+     "title": "Ch 15: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/60-ch15-practice2.mp3",
+     "dur": 27
+    },
+    {
+     "id": "wb-16-dialogue1",
+     "title": "Ch 16: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/61-ch16-dialogue1.mp3",
+     "dur": 57
+    },
+    {
+     "id": "wb-16-dialogue2",
+     "title": "Ch 16: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/62-ch16-dialogue2.mp3",
+     "dur": 62
+    },
+    {
+     "id": "wb-16-practice1",
+     "title": "Ch 16: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/63-ch16-practice1.mp3",
+     "dur": 43
+    },
+    {
+     "id": "wb-16-practice2",
+     "title": "Ch 16: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/64-ch16-practice2.mp3",
+     "dur": 26
+    },
+    {
+     "id": "wb-17-dialogue1",
+     "title": "Ch 17: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/65-ch17-dialogue1.mp3",
+     "dur": 42
+    },
+    {
+     "id": "wb-17-dialogue2",
+     "title": "Ch 17: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/66-ch17-dialogue2.mp3",
+     "dur": 47
+    },
+    {
+     "id": "wb-17-practice1",
+     "title": "Ch 17: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/67-ch17-practice1.mp3",
+     "dur": 38
+    },
+    {
+     "id": "wb-17-practice2",
+     "title": "Ch 17: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/68-ch17-practice2.mp3",
+     "dur": 25
+    },
+    {
+     "id": "wb-18-dialogue1",
+     "title": "Ch 18: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/69-ch18-dialogue1.mp3",
+     "dur": 52
+    },
+    {
+     "id": "wb-18-dialogue2",
+     "title": "Ch 18: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/70-ch18-dialogue2.mp3",
+     "dur": 37
+    },
+    {
+     "id": "wb-18-practice1",
+     "title": "Ch 18: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/71-ch18-practice1.mp3",
+     "dur": 37
+    },
+    {
+     "id": "wb-18-practice2",
+     "title": "Ch 18: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/72-ch18-practice2.mp3",
+     "dur": 26
+    },
+    {
+     "id": "wb-19-dialogue1",
+     "title": "Ch 19: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/73-ch19-dialogue1.mp3",
+     "dur": 76
+    },
+    {
+     "id": "wb-19-dialogue2",
+     "title": "Ch 19: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/74-ch19-dialogue2.mp3",
+     "dur": 46
+    },
+    {
+     "id": "wb-19-practice1",
+     "title": "Ch 19: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/75-ch19-practice1.mp3",
+     "dur": 40
+    },
+    {
+     "id": "wb-19-practice2",
+     "title": "Ch 19: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/76-ch19-practice2.mp3",
+     "dur": 25
+    },
+    {
+     "id": "wb-20-dialogue1",
+     "title": "Ch 20: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/77-ch20-dialogue1.mp3",
+     "dur": 51
+    },
+    {
+     "id": "wb-20-dialogue2",
+     "title": "Ch 20: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/78-ch20-dialogue2.mp3",
+     "dur": 50
+    },
+    {
+     "id": "wb-20-practice1",
+     "title": "Ch 20: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/79-ch20-practice1.mp3",
+     "dur": 27
+    },
+    {
+     "id": "wb-20-practice2",
+     "title": "Ch 20: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/80-ch20-practice2.mp3",
+     "dur": 39
+    },
+    {
+     "id": "wb-21-dialogue1",
+     "title": "Ch 21: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/81-ch21-dialogue1.mp3",
+     "dur": 33
+    },
+    {
+     "id": "wb-21-dialogue2",
+     "title": "Ch 21: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/82-ch21-dialogue2.mp3",
+     "dur": 48
+    },
+    {
+     "id": "wb-21-practice1",
+     "title": "Ch 21: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/83-ch21-practice1.mp3",
+     "dur": 26
+    },
+    {
+     "id": "wb-21-practice2",
+     "title": "Ch 21: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/84-ch21-practice2.mp3",
+     "dur": 27
+    },
+    {
+     "id": "wb-22-practice1",
+     "title": "Ch 22: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/85-ch22-practice1.mp3",
+     "dur": 38
+    },
+    {
+     "id": "wb-22-practice2",
+     "title": "Ch 22: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/86-ch22-practice2.mp3",
+     "dur": 37
+    },
+    {
+     "id": "wb-22-practice3",
+     "title": "Ch 22: Practice 3",
+     "file": "audio/egyptian-conversation-workbook/87-ch22-practice3.mp3",
+     "dur": 25
+    },
+    {
+     "id": "wb-22-practice4",
+     "title": "Ch 22: Practice 4",
+     "file": "audio/egyptian-conversation-workbook/88-ch22-practice4.mp3",
+     "dur": 24
+    },
+    {
+     "id": "wb-22-practice5",
+     "title": "Ch 22: Practice 5",
+     "file": "audio/egyptian-conversation-workbook/89-ch22-practice5.mp3",
+     "dur": 37
+    },
+    {
+     "id": "wb-22-practice6",
+     "title": "Ch 22: Practice 6",
+     "file": "audio/egyptian-conversation-workbook/90-ch22-practice6.mp3",
+     "dur": 37
+    }
+   ]
   },
   {
    "id": "easy-arabic-short-stories",
