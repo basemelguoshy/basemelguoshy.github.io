@@ -400,11 +400,11 @@
    "subtitle": "",
    "series": "Learn Egyptian Arabic",
    "num": 4,
-   "color": "#1F3A93",
-   "amazon": "https://www.amazon.com/s?k=Egyptian+Arabic+Conversation+Workbook+Basem+Elguoshy+Madian",
+   "color": "#1f3a93",
+   "amazon": "https://www.amazon.com/dp/B0HHF25HLB",
    "desc_en": "Book 4 of the Learn Egyptian Arabic series: conversation practice for real situations.",
    "desc_ar": "الكتاب الرابع في السلسلة: تمارين محادثة لمواقف حقيقية.",
-   "cover": null,
+   "cover": "covers/egyptian-conversation-workbook-riip9l7q3.png",
    "sample": null,
    "tracks": [
     {
@@ -947,7 +947,8 @@
      "file": "audio/egyptian-conversation-workbook/90-ch22-practice6.mp3",
      "dur": 37
     }
-   ]
+   ],
+   "youtube": ""
   },
   {
    "id": "easy-arabic-short-stories",
