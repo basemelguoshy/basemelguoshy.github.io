@@ -830,6 +830,125 @@
    "audioPage": "pocket-egyptian/"
   },
   {
+   "id": "pocket-aegyptisch-arabisch",
+   "title": "POCKET ÄGYPTISCH-ARABISCH",
+   "subtitle": "850+ Sätze & Wörterbuch mit 1.000 Wörtern für Reisende nach Ägypten, mit Audio in normalem & langsamem Tempo",
+   "series": "Egyptian Arabic Phrasebooks",
+   "num": null,
+   "color": "#c25a12",
+   "amazon": "",
+   "desc_en": "Audio inklusive zu jedem Satz und jedem Wort im Buch, zuerst in normaler Geschwindigkeit, dann langsam. Die Aufnahmen wurden mit KI-Stimmtechnik erstellt und vom Autor geprüft, einem Muttersprachler des ägyptischen Arabisch. Spielen Sie unten ein ganzes Kapitel ab oder öffnen Sie die Satz-für-Satz-Seite, um jeden Satz über seine Nummer zu hören.",
+   "desc_ar": "الصوت مرفق لكل جملة وكلمة في الكتاب الألماني، بالسرعة العادية وبعدين ببطء. شغّل فصل كامل من تحت، أو افتح صفحة الجمل عشان تسمع أي جملة برقمها.",
+   "cover": "covers/image-07929bb2.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "pd01",
+     "title": "Kapitel 1: Laute & Aussprache · النطق",
+     "file": "audio/pocket-egyptian-arabic/ch01.mp3?v=2",
+     "dur": 59
+    },
+    {
+     "id": "pd02",
+     "title": "Kapitel 2: Begrüßung & Grundlagen · التحيات والأساسيات",
+     "file": "audio/pocket-egyptian-arabic/ch02.mp3?v=3",
+     "dur": 449
+    },
+    {
+     "id": "pd03",
+     "title": "Kapitel 3: Leute kennenlernen · التعارف",
+     "file": "audio/pocket-egyptian-arabic/ch03.mp3?v=3",
+     "dur": 448
+    },
+    {
+     "id": "pd04",
+     "title": "Kapitel 4: Zahlen, Geld & Uhrzeit · الأرقام والفلوس والوقت",
+     "file": "audio/pocket-egyptian-arabic/ch04.mp3?v=2",
+     "dur": 479
+    },
+    {
+     "id": "pd05",
+     "title": "Kapitel 5: Am Flughafen · في المطار",
+     "file": "audio/pocket-egyptian-arabic/ch05.mp3?v=2",
+     "dur": 353
+    },
+    {
+     "id": "pd06",
+     "title": "Kapitel 6: Unterwegs · المواصلات",
+     "file": "audio/pocket-egyptian-arabic/ch06.mp3?v=3",
+     "dur": 372
+    },
+    {
+     "id": "pd07",
+     "title": "Kapitel 7: Im Hotel · في الفندق",
+     "file": "audio/pocket-egyptian-arabic/ch07.mp3?v=2",
+     "dur": 369
+    },
+    {
+     "id": "pd08",
+     "title": "Kapitel 8: Essen & Trinken · الأكل والشرب",
+     "file": "audio/pocket-egyptian-arabic/ch08.mp3?v=2",
+     "dur": 470
+    },
+    {
+     "id": "pd09",
+     "title": "Kapitel 9: Einkaufen & Feilschen · الشوبينج والفصال",
+     "file": "audio/pocket-egyptian-arabic/ch09.mp3?v=3",
+     "dur": 329
+    },
+    {
+     "id": "pd10",
+     "title": "Kapitel 10: Nach dem Weg fragen · السؤال عن الطريق",
+     "file": "audio/pocket-egyptian-arabic/ch10.mp3?v=3",
+     "dur": 265
+    },
+    {
+     "id": "pd11",
+     "title": "Kapitel 11: Sehenswürdigkeiten · السياحة والمعالم",
+     "file": "audio/pocket-egyptian-arabic/ch11.mp3?v=2",
+     "dur": 432
+    },
+    {
+     "id": "pd12",
+     "title": "Kapitel 12: Nilkreuzfahrten & Ausflüge · النيل والرحلات",
+     "file": "audio/pocket-egyptian-arabic/ch12.mp3?v=2",
+     "dur": 396
+    },
+    {
+     "id": "pd13",
+     "title": "Kapitel 13: Strand & Rotes Meer · البحر والبلاج",
+     "file": "audio/pocket-egyptian-arabic/ch13.mp3?v=2",
+     "dur": 338
+    },
+    {
+     "id": "pd14",
+     "title": "Kapitel 14: Telefon, Wetter & Dienste · الموبايل والجو والخدمات",
+     "file": "audio/pocket-egyptian-arabic/ch14.mp3?v=2",
+     "dur": 360
+    },
+    {
+     "id": "pd15",
+     "title": "Kapitel 15: Notfälle, Gesundheit & Apotheke · الطوارئ والصحة والصيدلية",
+     "file": "audio/pocket-egyptian-arabic/ch15.mp3?v=2",
+     "dur": 440
+    },
+    {
+     "id": "pd16",
+     "title": "Kapitel 16: Ägyptische Redewendungen · تعبيرات مصرية",
+     "file": "audio/pocket-egyptian-arabic/ch16.mp3?v=2",
+     "dur": 262
+    },
+    {
+     "id": "pd17",
+     "title": "Kapitel 17: Mini-Wörterbuch (A–Z) · قاموس صغير (A–Z)",
+     "file": "audio/pocket-egyptian-arabic/ch17.mp3?v=4",
+     "dur": 4332
+    }
+   ],
+   "youtube": "",
+   "audioPage": "pocket-egyptian/de/"
+  },
+  {
    "id": "egyptian-arabic-unlocked",
    "title": "Egyptian Arabic Unlocked",
    "subtitle": "The Complete Guide to Speaking Like an Egyptian — Real Street Arabic, Slang & Culture",
