@@ -234,7 +234,67 @@
      "title": "04-Numbers-Money-and-Time",
      "file": "audio/egyptian-arabic-beginners/lsa3ymzz0.mp3",
      "dur": 781
-    }
+    ,
+    {
+     "id": "ch05",
+     "title": "05-Getting-Around-and-Directions",
+     "file": "audio/egyptian-arabic-beginners/21-05-Getting-Around-and-Directions.mp3",
+     "dur": 525
+    },
+    {
+     "id": "ch06",
+     "title": "06-Shopping-and-Bargaining",
+     "file": "audio/egyptian-arabic-beginners/22-06-Shopping-and-Bargaining.mp3",
+     "dur": 402
+    },
+    {
+     "id": "ch07",
+     "title": "07-Food-and-Drink",
+     "file": "audio/egyptian-arabic-beginners/23-07-Food-and-Drink.mp3",
+     "dur": 557
+    },
+    {
+     "id": "ch08",
+     "title": "08-Family-and-People",
+     "file": "audio/egyptian-arabic-beginners/24-08-Family-and-People.mp3",
+     "dur": 553
+    },
+    {
+     "id": "ch09",
+     "title": "09-Questions-Feelings-and-Small-Talk",
+     "file": "audio/egyptian-arabic-beginners/25-09-Questions-Feelings-and-Small-Talk.mp3",
+     "dur": 545
+    },
+    {
+     "id": "ch10",
+     "title": "10-Verbs-and-Building-Sentences",
+     "file": "audio/egyptian-arabic-beginners/26-10-Verbs-and-Building-Sentences.mp3",
+     "dur": 737
+    },
+    {
+     "id": "ch11",
+     "title": "11-Health-and-the-Pharmacy",
+     "file": "audio/egyptian-arabic-beginners/28-11-Health-and-the-Pharmacy.mp3",
+     "dur": 891
+    },
+    {
+     "id": "ch12",
+     "title": "12-Home-Hotel-and-Weather",
+     "file": "audio/egyptian-arabic-beginners/27-12-Home-Hotel-and-Weather.mp3",
+     "dur": 378
+    },
+    {
+     "id": "ch13",
+     "title": "13-Proverbs-Expressions-and-Culture",
+     "file": "audio/egyptian-arabic-beginners/29-13-Proverbs-Expressions-and-Culture.mp3",
+     "dur": 177
+    },
+    {
+     "id": "ch14",
+     "title": "14-Review-and-Final-Test",
+     "file": "audio/egyptian-arabic-beginners/30-14-Review-and-Final-Test.mp3",
+     "dur": 78
+    }}
    ],
    "youtube": "https://www.youtube.com/playlist?list=PLAGBox82TjfE"
   },
