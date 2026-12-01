@@ -192,48 +192,28 @@
    "sample": null,
    "tracks": [
     {
-     "id": "fsh7b20ds",
-     "title": "chapter 1 egyptian arabic for begginer",
-     "yt": "https://www.youtube.com/watch?v=-YgSvJ52qhE"
+     "id": "ch01",
+     "title": "01-Sounds-and-the-Arabic-Alphabet",
+     "file": "audio/egyptian-arabic-beginners/1-01-Sounds-and-the-Arabic-Alphabet.mp3",
+     "dur": 420
     },
     {
-     "id": "mgjmb95c0",
-     "title": "01-Egyptian-Arabic-for-Beginners-Chapter-1",
-     "file": "audio/egyptian-arabic-beginners/mgjmb95c0.mp3",
-     "dur": 544
-    },
-    {
-     "id": "khr9enesf",
-     "title": "Chapter 2 of \"Egyptian Arabic for Beginners",
-     "yt": "https://youtu.be/SxrFmkYeHpI"
-    },
-    {
-     "id": "4fcb6v7lx",
+     "id": "ch02",
      "title": "02-Greetings-and-Everyday-Politeness",
-     "file": "audio/egyptian-arabic-beginners/4fcb6v7lx.mp3",
-     "dur": 757
+     "file": "audio/egyptian-arabic-beginners/2-02-Greetings-and-Everyday-Politeness.mp3",
+     "dur": 507
     },
     {
-     "id": "9dfm1kbm3",
-     "title": "Learn Egyptian Arabic for Beginners | Chapter 3",
-     "yt": "https://youtu.be/a6pWt6Mep-g"
-    },
-    {
-     "id": "5lx7xqspp",
+     "id": "ch03",
      "title": "03-Me-You-and-the-Basics",
-     "file": "audio/egyptian-arabic-beginners/5lx7xqspp.mp3",
-     "dur": 541
+     "file": "audio/egyptian-arabic-beginners/3-03-Me-You-and-the-Basics.mp3",
+     "dur": 507
     },
     {
-     "id": "sjiwe77li",
-     "title": "Learn Egyptian Arabic for Beginners | Chapter 4",
-     "yt": "https://youtu.be/ejXltBy__Ig"
-    },
-    {
-     "id": "lsa3ymzz0",
+     "id": "ch04",
      "title": "04-Numbers-Money-and-Time",
-     "file": "audio/egyptian-arabic-beginners/lsa3ymzz0.mp3",
-     "dur": 781
+     "file": "audio/egyptian-arabic-beginners/4-04-Numbers-Money-and-Time.mp3",
+     "dur": 704
     },
     {
      "id": "ch05",
@@ -296,7 +276,7 @@
      "dur": 78
     }
    ],
-   "youtube": "https://www.youtube.com/playlist?list=PLAGBox82TjfE"
+   "youtube": ""
   },
   {
    "id": "everyday-egyptian-phrases",
