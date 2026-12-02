@@ -290,7 +290,80 @@
    "desc_ar": "الكتاب التاني في السلسلة: العبارات اللي بتحتاجها في الحياة اليومية في مصر.",
    "cover": null,
    "sample": null,
-   "tracks": []
+   "tracks": [
+  {
+   "id": "ch00",
+   "title": "00-Pronunciation-Guide",
+   "file": "audio/everyday-egyptian-phrases/1-EEP-ch00-Pronunciation-Guide.mp3",
+   "dur": 28
+  },
+  {
+   "id": "ch01",
+   "title": "01-At-Home-and-Daily-Routine",
+   "file": "audio/everyday-egyptian-phrases/2-EEP-ch01-At-Home-and-Daily-Routine.mp3",
+   "dur": 136
+  },
+  {
+   "id": "ch02",
+   "title": "02-At-Work-and-School",
+   "file": "audio/everyday-egyptian-phrases/3-EEP-ch02-At-Work-and-School.mp3",
+   "dur": 118
+  },
+  {
+   "id": "ch03",
+   "title": "03-Public-Transport",
+   "file": "audio/everyday-egyptian-phrases/4-EEP-ch03-Public-Transport.mp3",
+   "dur": 117
+  },
+  {
+   "id": "ch04",
+   "title": "04-Health-and-Pharmacy",
+   "file": "audio/everyday-egyptian-phrases/5-EEP-ch04-Health-and-Pharmacy.mp3",
+   "dur": 137
+  },
+  {
+   "id": "ch05",
+   "title": "05-Shopping",
+   "file": "audio/everyday-egyptian-phrases/6-EEP-ch05-Shopping.mp3",
+   "dur": 132
+  },
+  {
+   "id": "ch06",
+   "title": "06-Restaurant-and-Cafe",
+   "file": "audio/everyday-egyptian-phrases/7-EEP-ch06-Restaurant-and-Cafe.mp3",
+   "dur": 104
+  },
+  {
+   "id": "ch07",
+   "title": "07-Holidays-and-Celebrations",
+   "file": "audio/everyday-egyptian-phrases/8-EEP-ch07-Holidays-and-Celebrations.mp3",
+   "dur": 116
+  },
+  {
+   "id": "ch08",
+   "title": "08-Phone-and-Digital",
+   "file": "audio/everyday-egyptian-phrases/9-EEP-ch08-Phone-and-Digital.mp3",
+   "dur": 113
+  },
+  {
+   "id": "ch09",
+   "title": "09-Weather-and-Seasons",
+   "file": "audio/everyday-egyptian-phrases/10-EEP-ch09-Weather-and-Seasons.mp3",
+   "dur": 84
+  },
+  {
+   "id": "ch10",
+   "title": "10-Emergencies-and-Safety",
+   "file": "audio/everyday-egyptian-phrases/11-EEP-ch10-Emergencies-and-Safety.mp3",
+   "dur": 104
+  },
+  {
+   "id": "ch11",
+   "title": "11-Making-Friends",
+   "file": "audio/everyday-egyptian-phrases/12-EEP-ch11-Making-Friends.mp3",
+   "dur": 111
+  }
+ ]
   },
   {
    "id": "egyptian-slang-expressions",
