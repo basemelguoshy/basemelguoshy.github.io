@@ -250,6 +250,15 @@ function openBook(id){
     var files=Array.prototype.slice.call(e.target.files).sort(function(a,c){return a.name.localeCompare(c.name,undefined,{numeric:true})});
     files.forEach(function(f){
       if(f.size>25*1024*1024){toast(f.name+" أكبر من 25 ميجا. صغّره (MP3 بجودة 64kbps).");return}
+      var mm=f.name.match(/^(ch\d{2})(?![0-9])/i),same=mm?draft.tracks.filter(function(z){return z.id===mm[1].toLowerCase()})[0]:null;
+      if(same){
+        var np="audio/"+(orig?orig.id:"")+"/"+same.id+"."+(ext(f.name)||"mp3");
+        if(same.file&&same.file!==np)draft.removed.push(same.file);
+        if(same._url)URL.revokeObjectURL(same._url);
+        same._file=f;same._url=URL.createObjectURL(f);same.dur=null;
+        var a0=new Audio();a0.preload="metadata";a0.onloadedmetadata=function(){if(isFinite(a0.duration))same.dur=Math.round(a0.duration)};a0.src=same._url;
+        return;
+      }
       var t={id:rid(),title:f.name.replace(/\.[^.]+$/,"").replace(/[_]+/g," "),file:"",dur:null,_file:f,_url:URL.createObjectURL(f)};
       draft.tracks.push(t);
       var a=new Audio();a.preload="metadata";a.onloadedmetadata=function(){if(isFinite(a.duration))t.dur=Math.round(a.duration)};a.src=t._url;
