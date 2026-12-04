@@ -112,6 +112,7 @@ header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background
 .track .num{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--sunk);font-size:13px;font-variant-numeric:tabular-nums;color:var(--muted)}
 .track.on{background:color-mix(in srgb,var(--accent) 10%,transparent)}
 .track.on .num{background:var(--accent);color:var(--accent-ink)}
+.track.soon{cursor:default}.track.soon:hover{background:none}.track.soon .tt{color:var(--muted)}.track.soon.on{background:color-mix(in srgb,var(--accent) 10%,transparent)}
 .track .tt{overflow-wrap:anywhere}
 .track .d{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
 .empty{padding:28px 18px;color:var(--muted);text-align:center}

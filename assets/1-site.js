@@ -37,7 +37,7 @@ function seriesList(){var m=[];S.books.forEach(function(b){if(b.series&&m.indexO
 function coverHTML(b){
   var c=esc(b.color||"#1F3A93");
   if(b.cover)return'<div class="cover" style="--c:'+c+'"><img src="'+esc(b.cover)+'" alt="'+esc(b.title)+'" loading="lazy"></div>';
-  return'<div class="cover" style="--c:'+c+'" role="img" aria-label="'+esc(b.title)+'"><div class="gen"><div class="s">'+esc(b.series||"")+'</div>'+(b.num?'<div class="n">Book '+esc(b.num)+'</div>':'')+(b.tracks&&b.tracks.length?'<div class="ring"></div>':'')+'<div class="t">'+esc(b.title)+'</div><div class="a">'+esc(S.site.name)+'</div></div></div>';
+  return'<div class="cover" style="--c:'+c+'" role="img" aria-label="'+esc(b.title)+'"><div class="gen"><div class="s">'+esc(b.series||"")+'</div>'+(b.num?'<div class="n">Book '+esc(b.num)+'</div>':'')+((b.tracks||[]).some(playable)?'<div class="ring"></div>':'')+'<div class="t">'+esc(b.title)+'</div><div class="a">'+esc(S.site.name)+'</div></div></div>';
 }
 var WAVE=[8,14,22,30,18,36,44,28,16,24,40,48,34,20,12,26,38,46,30,18,10,22,34,26,14,8];
 function waveHTML(){return'<div class="wave" aria-hidden="true">'+WAVE.map(function(h,i){return'<i style="height:'+h+'px;animation-delay:'+(i*0.06).toFixed(2)+'s"></i>'}).join("")+'</div>'}
@@ -72,7 +72,7 @@ function homeHTML(){
   s+='<section class="shelf" id="books"><div class="wrap"><div class="shelf-head"><h2>'+t("shelf")+'</h2></div>';
   if(ser.length>1)s+='<div class="chips"><button class="chip" data-f="" aria-pressed="'+(filter===""?"true":"false")+'">'+t("all")+'</button>'+ser.map(function(x){return'<button class="chip" data-f="'+esc(x)+'" aria-pressed="'+(filter===x?"true":"false")+'">'+esc(x)+'</button>'}).join("")+'</div>';
   s+='<div class="grid">'+S.books.filter(function(b){return!filter||b.series===filter}).map(function(b){
-    var n=(b.tracks||[]).length;
+    var n=(b.tracks||[]).filter(playable).length;
     return'<a class="card" href="?b='+encodeURIComponent(b.id)+'">'+coverHTML(b)+'<h3>'+esc(b.title)+'</h3><div class="meta">'+(n?'<span class="pill">♪ '+esc(t("tracks")(n))+'</span>':b.phrases?'<span class="pill">♪ '+t("phrPill")+'</span>':'<span class="pill none">'+t("noAudio")+'</span>')+'</div></a>'}).join("")+'</div></div></section>';
   return s;
 }
@@ -91,6 +91,7 @@ function bookHTML(id){
   if(pl){
   s+='<div class="playlist"><header><h2>'+t("listen")+'</h2>'+(hasFiles?'<button class="btn btn-primary btn-sm" id="playAll" type="button">▶ '+t("playAll")+'</button>':'')+(b.youtube?'<a class="btn btn-ghost btn-sm" href="'+esc(b.youtube)+'" target="_blank" rel="noopener">'+t("onYT")+' ↗</a>':'')+'</header>';
   if(tr.length)s+=tr.map(function(x,i){
+    if(!x.file&&!x.yt)return'<div class="track soon" data-c="'+esc(x.id)+'"><span class="num">'+(i+1)+'</span><span class="tt">'+esc(x.title)+'</span><span class="d">'+t("noAudio")+'</span></div>';
     if(x.yt)return'<a class="track" href="'+esc(x.yt)+'" target="_blank" rel="noopener" data-c="'+esc(x.id)+'"><span class="num">'+(i+1)+'</span><span class="tt">'+esc(x.title)+'</span><span class="d">YouTube ↗</span></a>';
     return'<button type="button" class="track'+(P.book===b.id&&P.i===i?' on':'')+'" data-i="'+i+'"><span class="num">'+(i+1)+'</span><span class="tt">'+esc(x.title)+'</span><span class="d">'+(x.dur?fmt(x.dur):'▶')+'</span></button>'}).join("");
   else if(!list&&!b.phrases)s+='<div class="empty">'+t("noAudio")+'</div>';
@@ -116,13 +117,14 @@ function sel(n){var r=document.createRange();r.selectNodeContents(n);var s=getSe
 /* player */
 var audio=new Audio();audio.preload="metadata";
 var P={book:null,i:-1,rate:1},playerEl=null;
+function playable(x){return !!(x&&(x.file||x.yt))}
 function playTrack(bookId,i){
-  var b=findBook(bookId);if(!b||!b.tracks[i])return;
+  var b=findBook(bookId);if(!b||!b.tracks[i]||!b.tracks[i].file)return;
   P.book=bookId;P.i=i;audio.src=b.tracks[i].file;audio.playbackRate=P.rate;
   audio.play().catch(function(){});renderPlayer();markTracks();
 }
 function toggle(){if(audio.paused)audio.play().catch(function(){});else audio.pause()}
-function step(d){var b=findBook(P.book);if(!b)return;var n=P.i+d;if(n>=0&&n<b.tracks.length)playTrack(P.book,n)}
+function step(d){var b=findBook(P.book);if(!b)return;var n=P.i+d;while(n>=0&&n<b.tracks.length&&!b.tracks[n].file)n+=d;if(n>=0&&n<b.tracks.length)playTrack(P.book,n)}
 audio.addEventListener("ended",function(){step(1)});
 ["play","pause","timeupdate"].forEach(function(e){audio.addEventListener(e,updPlayer)});
 audio.addEventListener("loadedmetadata",function(){
@@ -161,5 +163,5 @@ function chapterRedirect(){
   if(tr&&tr.yt){location.replace(tr.yt);return true}
   return false;
 }
-fetch("data.json?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(d){S=d;if(chapterRedirect())return;render();var c=new URLSearchParams(location.search).get("c");if(c){var b=findBook(currentBook());if(b){var i=(b.tracks||[]).map(function(t){return t.id}).indexOf(c);var row=app.querySelector('.track[data-i="'+i+'"]');if(row){row.classList.add("on");row.scrollIntoView({block:"center"})}}}}).catch(function(){app.innerHTML='<p style="padding:40px;text-align:center">'+esc(t("loadErr"))+'</p>'});
+fetch("data.json?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(d){S=d;if(chapterRedirect())return;render();var c=new URLSearchParams(location.search).get("c");if(c){var b=findBook(currentBook());if(b){var i=(b.tracks||[]).map(function(t){return t.id}).indexOf(c);var row=app.querySelector('.track[data-i="'+i+'"]')||[].filter.call(app.querySelectorAll('.track.soon'),function(el){return el.getAttribute("data-c")===c})[0];if(row){row.classList.add("on");row.scrollIntoView({block:"center"})}}}}).catch(function(){app.innerHTML='<p style="padding:40px;text-align:center">'+esc(t("loadErr"))+'</p>'});
 })();
