@@ -121,7 +121,7 @@ function playable(x){return !!(x&&(x.file||x.yt))}
 function playTrack(bookId,i){
   var b=findBook(bookId);if(!b||!b.tracks[i]||!b.tracks[i].file)return;
   P.book=bookId;P.i=i;audio.src=b.tracks[i].file;audio.playbackRate=P.rate;
-  audio.play().catch(function(){});renderPlayer();markTracks();
+  audio.play().catch(function(){});try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"play/"+bookId+"/"+b.tracks[i].id,title:"Play: "+b.title+" - "+b.tracks[i].title,event:true})}catch(e){}renderPlayer();markTracks();
 }
 function toggle(){if(audio.paused)audio.play().catch(function(){});else audio.pause()}
 function step(d){var b=findBook(P.book);if(!b)return;var n=P.i+d;while(n>=0&&n<b.tracks.length&&!b.tracks[n].file)n+=d;if(n>=0&&n<b.tracks.length)playTrack(P.book,n)}
