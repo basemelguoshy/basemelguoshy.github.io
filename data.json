@@ -2210,7 +2210,7 @@
       "amazon": "",
       "desc_en": "Audio gratuito de cada frase y palabra del libro, primero a velocidad normal y después despacio. El audio se ha producido con tecnología de voz con IA y lo ha revisado el autor, hablante nativo de árabe egipcio. Reproduzca un capítulo entero abajo, o abra la página frase a frase para escuchar cualquier frase por su número.",
       "desc_ar": "صوت مجاني لكل جملة وكلمة في الكتاب الإسباني، بالسرعة العادية وبعدين ببطء. شغّل فصل كامل من تحت، أو افتح صفحة الجمل عشان تسمع أي جملة برقمها.",
-      "cover": "",
+      "cover": "covers/pocket-arabe-egipcio.jpg",
       "sample": null,
       "tracks": [
         {
