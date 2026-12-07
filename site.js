@@ -66,7 +66,7 @@ function homeHTML(){
   s+='<section class="shelf" id="books"><div class="wrap"><div class="shelf-head"><h2>'+t("shelf")+'</h2></div>';
   if(ser.length>1)s+='<div class="chips"><button class="chip" data-f="" aria-pressed="'+(filter===""?"true":"false")+'">'+t("all")+'</button>'+ser.map(function(x){return'<button class="chip" data-f="'+esc(x)+'" aria-pressed="'+(filter===x?"true":"false")+'">'+esc(x)+'</button>'}).join("")+'</div>';
   s+='<div class="grid">'+S.books.filter(function(b){return!filter||b.series===filter}).map(function(b){
-    var n=(b.tracks||[]).length;
+    var n=(b.tracks||[]).filter(function(x){return x.file||x.yt}).length;
     return'<a class="card" href="?b='+encodeURIComponent(b.id)+'">'+coverHTML(b)+'<h3>'+esc(b.title)+'</h3><div class="meta">'+(n?'<span class="pill">♪ '+esc(t("tracks")(n))+'</span>':'<span class="pill none">'+t("noAudio")+'</span>')+'</div></a>'}).join("")+'</div></div></section>';
   return s;
 }
@@ -82,6 +82,7 @@ function bookHTML(id){
   s+='<div class="playlist"><header><h2>'+t("listen")+'</h2>'+(hasFiles?'<button class="btn btn-primary btn-sm" id="playAll" type="button">▶ '+t("playAll")+'</button>':'')+(b.youtube?'<a class="btn btn-ghost btn-sm" href="'+esc(b.youtube)+'" target="_blank" rel="noopener">'+t("onYT")+' ↗</a>':'')+'</header>';
   if(tr.length)s+=tr.map(function(x,i){
     if(x.yt)return'<a class="track" href="'+esc(x.yt)+'" target="_blank" rel="noopener" data-c="'+esc(x.id)+'"><span class="num">'+(i+1)+'</span><span class="tt">'+esc(x.title)+'</span><span class="d">YouTube ↗</span></a>';
+    if(!x.file)return'<div class="track soon" data-i="'+i+'"><span class="num">'+(i+1)+'</span><span class="tt">'+esc(x.title)+'</span><span class="d">'+t("noAudio")+'</span></div>';
     return'<button type="button" class="track'+(P.book===b.id&&P.i===i?' on':'')+'" data-i="'+i+'"><span class="num">'+(i+1)+'</span><span class="tt">'+esc(x.title)+'</span><span class="d">'+(x.dur?fmt(x.dur):'▶')+'</span></button>'}).join("");
   else if(!list)s+='<div class="empty">'+t("noAudio")+'</div>';
   s+='</div></div></div></div></section>';
@@ -96,7 +97,7 @@ function wire(id){
   var ce=document.getElementById("copyEmail");
   if(ce)ce.onclick=function(){var n=document.getElementById("emailTxt");try{navigator.clipboard.writeText(S.site.email).then(function(){toast(t("copied"))},function(){sel(n)})}catch(e){sel(n)}};
   var pa=document.getElementById("playAll");
-  if(pa)pa.onclick=function(){playTrack(id,0)};
+  if(pa)pa.onclick=function(){var tr=findBook(id).tracks,k=0;while(k<tr.length&&!tr[k].file)k++;if(k<tr.length)playTrack(id,k)};
   app.querySelectorAll("button.track").forEach(function(b){b.onclick=function(){var i=+b.getAttribute("data-i");if(P.book===id&&P.i===i)toggle();else playTrack(id,i)}});
 }
 function sel(n){var r=document.createRange();r.selectNodeContents(n);var s=getSelection();s.removeAllRanges();s.addRange(r)}
@@ -110,7 +111,7 @@ function playTrack(bookId,i){
   audio.play().catch(function(){});renderPlayer();markTracks();
 }
 function toggle(){if(audio.paused)audio.play().catch(function(){});else audio.pause()}
-function step(d){var b=findBook(P.book);if(!b)return;var n=P.i+d;if(n>=0&&n<b.tracks.length)playTrack(P.book,n)}
+function step(d){var b=findBook(P.book);if(!b)return;var n=P.i+d;while(n>=0&&n<b.tracks.length&&!b.tracks[n].file)n+=d;if(n>=0&&n<b.tracks.length)playTrack(P.book,n)}
 audio.addEventListener("ended",function(){step(1)});
 ["play","pause","timeupdate"].forEach(function(e){audio.addEventListener(e,updPlayer)});
 audio.addEventListener("loadedmetadata",function(){

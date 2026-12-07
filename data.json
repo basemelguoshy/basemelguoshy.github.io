@@ -1230,16 +1230,95 @@
   {
    "id": "gulf-arabic-unlocked",
    "title": "Gulf Arabic Unlocked",
-   "subtitle": "",
+   "subtitle": "The Complete Guide to Speaking Like a Gulf Native",
    "series": "Arabic Dialect Series",
    "num": 3,
    "color": "#7A4A12",
    "amazon": "https://www.amazon.com/s?k=Gulf+Arabic+Unlocked+Basem+Elguoshy+Madian",
-   "desc_en": "Book 3 of the Arabic Dialect Series: the Arabic spoken across the Gulf.",
-   "desc_ar": "الكتاب التالت في سلسلة اللهجات العربية: اللهجة الخليجية.",
+   "desc_en": "Book 3 of the Arabic Dialect Series: the everyday Arabic of Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman. Each chapter of the book has a QR code that opens its audio here: the words, phrases and dialogues of that chapter.",
+   "desc_ar": "الكتاب التالت في سلسلة اللهجات العربية: العربي اليومي في السعودية والإمارات والكويت وقطر والبحرين وعُمان. كل فصل في الكتاب فيه كود QR بيفتح صوتيات الفصل هنا: كلماته وعباراته وحواراته.",
    "cover": null,
    "sample": null,
-   "tracks": []
+   "tracks": [
+    {
+     "id": "ch00",
+     "title": "Gulf Grammar in Brief",
+     "file": "",
+     "dur": null
+    },
+    {
+     "id": "ch01",
+     "title": "Chapter 1 — Greetings & Hospitality",
+     "file": "",
+     "dur": null
+    },
+    {
+     "id": "ch02",
+     "title": "Chapter 2 — Numbers, Money & Business",
+     "file": "",
+     "dur": null
+    },
+    {
+     "id": "ch03",
+     "title": "Chapter 3 — Time, Days & Dates",
+     "file": "",
+     "dur": null
+    },
+    {
+     "id": "ch04",
+     "title": "Chapter 4 — Food & Gulf Cuisine",
+     "file": "",
+     "dur": null
+    },
+    {
+     "id": "ch05",
+     "title": "Chapter 5 — Shopping & Malls",
+     "file": "",
+     "dur": null
+    },
+    {
+     "id": "ch06",
+     "title": "Chapter 6 — Family & Social Life",
+     "file": "",
+     "dur": null
+    },
+    {
+     "id": "ch07",
+     "title": "Chapter 7 — Getting Around",
+     "file": "",
+     "dur": null
+    },
+    {
+     "id": "ch08",
+     "title": "Chapter 8 — Health & Emergencies",
+     "file": "",
+     "dur": null
+    },
+    {
+     "id": "ch09",
+     "title": "Chapter 9 — Work & Business Culture",
+     "file": "",
+     "dur": null
+    },
+    {
+     "id": "ch10",
+     "title": "Chapter 10 — Gulf Slang & Expressions",
+     "file": "",
+     "dur": null
+    },
+    {
+     "id": "ch11",
+     "title": "Chapter 11 — Islamic & Cultural Life",
+     "file": "",
+     "dur": null
+    },
+    {
+     "id": "ch12",
+     "title": "Chapter 12 — Complete Conversations",
+     "file": "",
+     "dur": null
+    }
+   ]
   },
   {
    "id": "emirati-arabic-alphabet",

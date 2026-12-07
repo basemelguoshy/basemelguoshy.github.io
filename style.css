@@ -109,6 +109,7 @@ header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background
 .track{display:grid;grid-template-columns:40px 1fr auto;align-items:center;gap:12px;width:100%;text-align:start;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 18px;color:var(--fg)}
 .track:last-child{border-bottom:0}
 .track:hover{background:var(--sunk)}
+.track.soon,.track.soon:hover{background:none;opacity:.6}
 .track .num{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--sunk);font-size:13px;font-variant-numeric:tabular-nums;color:var(--muted)}
 .track.on{background:color-mix(in srgb,var(--accent) 10%,transparent)}
 .track.on .num{background:var(--accent);color:var(--accent-ink)}
