@@ -1,0 +1,19 @@
+name: ren
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mv audio/gulf-arabic-unlocked/15-ch02.mp3 audio/gulf-arabic-unlocked/ch02.mp3
+          mv audio/gulf-arabic-unlocked/16-ch03.mp3 audio/gulf-arabic-unlocked/ch03.mp3
+      - run: |
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add -A
+          git commit -m "Rename Gulf audio ch02 and ch03 to final names"
+          git push
