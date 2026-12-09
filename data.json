@@ -1233,8 +1233,8 @@
    "subtitle": "The Complete Guide to Speaking Like a Gulf Native",
    "series": "Arabic Dialect Series",
    "num": 3,
-   "color": "#7A4A12",
-   "amazon": "https://www.amazon.com/s?k=Gulf+Arabic+Unlocked+Basem+Elguoshy+Madian",
+   "color": "#7a4a12",
+   "amazon": "https://www.amazon.com/dp/B0H7RFZ3WL",
    "desc_en": "Book 3 of the Arabic Dialect Series: the everyday Arabic of Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman. Each chapter of the book has a QR code that opens its audio here: the words, phrases and dialogues of that chapter. The audio is produced with AI voice technology.",
    "desc_ar": "الكتاب التالت في سلسلة اللهجات العربية: العربي اليومي في السعودية والإمارات والكويت وقطر والبحرين وعُمان. كل فصل في الكتاب فيه كود QR بيفتح صوتيات الفصل هنا: كلماته وعباراته وحواراته. الصوت معمول بتقنية الصوت بالذكاء الاصطناعي.",
    "cover": null,
@@ -1318,7 +1318,8 @@
      "file": "audio/gulf-arabic-unlocked/ch12.mp3",
      "dur": 244
     }
-   ]
+   ],
+   "youtube": ""
   },
   {
    "id": "emirati-arabic-alphabet",
