@@ -1,0 +1,3272 @@
+{
+ "site": {
+  "name": "Basem Elguoshy Madian",
+  "email": "basemmadian98@gmail.com",
+  "amazonAuthor": "https://www.amazon.com/s?k=Basem+Elguoshy+Madian",
+  "siteUrl": "",
+  "tagline_en": "Hear the Arabic in every page.",
+  "tagline_ar": "اسمع العربي اللي في كل صفحة.",
+  "intro_en": "Free audio for my books on Amazon. Scan the QR code inside your book, press play, and practise the pronunciation at your own speed.",
+  "intro_ar": "صوتيات مجانية لكتبي على أمازون. امسح كود QR اللي جوه الكتاب، دوس تشغيل، واتدرّب على النطق بالسرعة اللي تناسبك.",
+  "bio_en": "I'm Basem Elguoshy Madian, a licensed community pharmacist and a graduate of Al-Azhar University. I write practical books for learners of Arabic and Egyptian Arabic, guides for Hajj and Umrah pilgrims, and workbooks and puzzle books.\n\nThe audio on this site is made for the books, so you can listen to the words and dialogues while you read.",
+  "bio_ar": "أنا باسم الجوشي مدين، صيدلي وخريج جامعة الأزهر. بكتب كتب عملية لتعليم العربية واللهجة المصرية، وأدلة للحج والعمرة، وكراسات تمارين وألغاز.\n\nالصوتيات اللي هنا معمولة مخصوص للكتب، علشان تسمع الكلمات والحوارات وإنت بتقرا."
+ },
+ "books": [
+  {
+   "id": "my-ramadan-journey",
+   "title": "My Ramadan Journey",
+   "subtitle": "A 30-Day Activity Book for Muslim Kids Ages 6-10",
+   "series": "Islamic Books for Kids",
+   "num": null,
+   "color": "#0f5132",
+   "amazon": "",
+   "desc_en": "Audio for every day of the book: the Arabic word of the day and the dua of the day. Scan the QR code on each day's page or word card, or play the days here.",
+   "desc_ar": "صوتيات كل يوم في الكتاب: الكلمة العربية ودعاء اليوم. امسح كود QR في صفحة اليوم أو كارت الكلمة، أو شغّل الأيام من هنا.",
+   "cover": "covers/my-ramadan-journey-xxd1sgo5s.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "rj01",
+     "title": "Day 1: Welcome, Ramadan! (Ramadan)",
+     "file": "ramadan/audio/01.mp3"
+    },
+    {
+     "id": "rj02",
+     "title": "Day 2: What Is Fasting? (sawm)",
+     "file": "ramadan/audio/02.mp3"
+    },
+    {
+     "id": "rj03",
+     "title": "Day 3: The Blessed Suhoor (suhur)",
+     "file": "ramadan/audio/03.mp3"
+    },
+    {
+     "id": "rj04",
+     "title": "Day 4: Thank You for Our Food (iftar)",
+     "file": "ramadan/audio/04.mp3"
+    },
+    {
+     "id": "rj05",
+     "title": "Day 5: My Five Prayers (salah)",
+     "file": "ramadan/audio/05.mp3"
+    },
+    {
+     "id": "rj06",
+     "title": "Day 6: The House of Allah (masjid)",
+     "file": "ramadan/audio/06.mp3"
+    },
+    {
+     "id": "rj07",
+     "title": "Day 7: The Month of the Qur'an (Qur'an)",
+     "file": "ramadan/audio/07.mp3"
+    },
+    {
+     "id": "rj08",
+     "title": "Day 8: Kindness to Parents (umm)",
+     "file": "ramadan/audio/08.mp3"
+    },
+    {
+     "id": "rj09",
+     "title": "Day 9: Good Neighbors (jar)",
+     "file": "ramadan/audio/09.mp3"
+    },
+    {
+     "id": "rj10",
+     "title": "Day 10: Allah's Mercy (rahmah)",
+     "file": "ramadan/audio/10.mp3"
+    },
+    {
+     "id": "rj11",
+     "title": "Day 11: Saying Sorry (maghfirah)",
+     "file": "ramadan/audio/11.mp3"
+    },
+    {
+     "id": "rj12",
+     "title": "Day 12: Staying Calm (sabr)",
+     "file": "ramadan/audio/12.mp3"
+    },
+    {
+     "id": "rj13",
+     "title": "Day 13: Always Truthful (sidq)",
+     "file": "ramadan/audio/13.mp3"
+    },
+    {
+     "id": "rj14",
+     "title": "Day 14: Giving Charity (sadaqah)",
+     "file": "ramadan/audio/14.mp3"
+    },
+    {
+     "id": "rj15",
+     "title": "Day 15: Remembering Allah (dhikr)",
+     "file": "ramadan/audio/15.mp3"
+    },
+    {
+     "id": "rj16",
+     "title": "Day 16: A Bright Morning (fajr)",
+     "file": "ramadan/audio/16.mp3"
+    },
+    {
+     "id": "rj17",
+     "title": "Day 17: Brave Hearts (shaja'ah)",
+     "file": "ramadan/audio/17.mp3"
+    },
+    {
+     "id": "rj18",
+     "title": "Day 18: Trusting Allah (tawakkul)",
+     "file": "ramadan/audio/18.mp3"
+    },
+    {
+     "id": "rj19",
+     "title": "Day 19: Learning Is Light ('ilm)",
+     "file": "ramadan/audio/19.mp3"
+    },
+    {
+     "id": "rj20",
+     "title": "Day 20: A Thankful Heart (shukr)",
+     "file": "ramadan/audio/20.mp3"
+    },
+    {
+     "id": "rj21",
+     "title": "Day 21: Seeking Laylat al-Qadr ('afw)",
+     "file": "ramadan/audio/21.mp3"
+    },
+    {
+     "id": "rj22",
+     "title": "Day 22: Night Prayers (tarawih)",
+     "file": "ramadan/audio/22.mp3"
+    },
+    {
+     "id": "rj23",
+     "title": "Day 23: Dreaming of Jannah (jannah)",
+     "file": "ramadan/audio/23.mp3"
+    },
+    {
+     "id": "rj24",
+     "title": "Day 24: The Story of Prophet Yunus (nabi)",
+     "file": "ramadan/audio/24.mp3"
+    },
+    {
+     "id": "rj25",
+     "title": "Day 25: Turning Back to Allah (tawbah)",
+     "file": "ramadan/audio/25.mp3"
+    },
+    {
+     "id": "rj26",
+     "title": "Day 26: Caring for Allah's Earth (matar)",
+     "file": "ramadan/audio/26.mp3"
+    },
+    {
+     "id": "rj27",
+     "title": "Day 27: A Night of Light (nur)",
+     "file": "ramadan/audio/27.mp3"
+    },
+    {
+     "id": "rj28",
+     "title": "Day 28: Resting the Sunnah Way (qamar)",
+     "file": "ramadan/audio/28.mp3"
+    },
+    {
+     "id": "rj29",
+     "title": "Day 29: Zakat al-Fitr (zakah)",
+     "file": "ramadan/audio/29.mp3"
+    },
+    {
+     "id": "rj30",
+     "title": "Day 30: Goodbye, Ramadan ('Eid)",
+     "file": "ramadan/audio/30.mp3"
+    }
+   ],
+   "youtube": ""
+  },
+  {
+   "id": "egyptian-arabic-beginners",
+   "title": "Egyptian Arabic for Beginners",
+   "subtitle": "",
+   "series": "Talk Egyptian Arabic (Kallimni Masri)",
+   "num": 1,
+   "color": "#1f3a93",
+   "amazon": "https://www.amazon.com/dp/B0HGBYR8L3",
+   "desc_en": "Book 1 of the Learn Egyptian Arabic series: a first course in the Arabic spoken in Cairo, with Arabic script, transliteration and English.",
+   "desc_ar": "الكتاب الأول في سلسلة تعلم العامية المصرية: بداية تعلّم لهجة القاهرة بالحروف العربية والنطق بالحروف اللاتينية والإنجليزي.",
+   "cover": "covers/egyptian-arabic-beginners-ry8pyekqm.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "ch01",
+     "title": "01-Sounds-and-the-Arabic-Alphabet",
+     "file": "audio/egyptian-arabic-beginners/1-01-Sounds-and-the-Arabic-Alphabet.mp3",
+     "dur": 420
+    },
+    {
+     "id": "ch02",
+     "title": "02-Greetings-and-Everyday-Politeness",
+     "file": "audio/egyptian-arabic-beginners/2-02-Greetings-and-Everyday-Politeness.mp3",
+     "dur": 507
+    },
+    {
+     "id": "ch03",
+     "title": "03-Me-You-and-the-Basics",
+     "file": "audio/egyptian-arabic-beginners/3-03-Me-You-and-the-Basics.mp3",
+     "dur": 507
+    },
+    {
+     "id": "ch04",
+     "title": "04-Numbers-Money-and-Time",
+     "file": "audio/egyptian-arabic-beginners/4-04-Numbers-Money-and-Time.mp3",
+     "dur": 704
+    },
+    {
+     "id": "ch05",
+     "title": "05-Getting-Around-and-Directions",
+     "file": "audio/egyptian-arabic-beginners/21-05-Getting-Around-and-Directions.mp3",
+     "dur": 525
+    },
+    {
+     "id": "ch06",
+     "title": "06-Shopping-and-Bargaining",
+     "file": "audio/egyptian-arabic-beginners/22-06-Shopping-and-Bargaining.mp3",
+     "dur": 402
+    },
+    {
+     "id": "ch07",
+     "title": "07-Food-and-Drink",
+     "file": "audio/egyptian-arabic-beginners/23-07-Food-and-Drink.mp3",
+     "dur": 557
+    },
+    {
+     "id": "ch08",
+     "title": "08-Family-and-People",
+     "file": "audio/egyptian-arabic-beginners/24-08-Family-and-People.mp3",
+     "dur": 553
+    },
+    {
+     "id": "ch09",
+     "title": "09-Questions-Feelings-and-Small-Talk",
+     "file": "audio/egyptian-arabic-beginners/25-09-Questions-Feelings-and-Small-Talk.mp3",
+     "dur": 545
+    },
+    {
+     "id": "ch10",
+     "title": "10-Verbs-and-Building-Sentences",
+     "file": "audio/egyptian-arabic-beginners/26-10-Verbs-and-Building-Sentences.mp3",
+     "dur": 737
+    },
+    {
+     "id": "ch11",
+     "title": "11-Health-and-the-Pharmacy",
+     "file": "audio/egyptian-arabic-beginners/28-11-Health-and-the-Pharmacy.mp3",
+     "dur": 891
+    },
+    {
+     "id": "ch12",
+     "title": "12-Home-Hotel-and-Weather",
+     "file": "audio/egyptian-arabic-beginners/27-12-Home-Hotel-and-Weather.mp3",
+     "dur": 378
+    },
+    {
+     "id": "ch13",
+     "title": "13-Proverbs-Expressions-and-Culture",
+     "file": "audio/egyptian-arabic-beginners/29-13-Proverbs-Expressions-and-Culture.mp3",
+     "dur": 177
+    },
+    {
+     "id": "ch14",
+     "title": "14-Review-and-Final-Test",
+     "file": "audio/egyptian-arabic-beginners/30-14-Review-and-Final-Test.mp3",
+     "dur": 78
+    }
+   ],
+   "youtube": ""
+  },
+  {
+   "id": "everyday-egyptian-phrases",
+   "title": "Everyday Egyptian Phrases",
+   "subtitle": "",
+   "series": "Learn Egyptian Arabic",
+   "num": 2,
+   "color": "#1F3A93",
+   "amazon": "https://www.amazon.com/dp/B0HGGKKQCD",
+   "desc_en": "Book 2 of the Learn Egyptian Arabic series: the phrases you need for daily life in Egypt.",
+   "desc_ar": "الكتاب التاني في السلسلة: العبارات اللي بتحتاجها في الحياة اليومية في مصر.",
+   "cover": "covers/1-image-a3eac34b.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "ch00",
+     "title": "Pronunciation Guide",
+     "file": "audio/everyday-egyptian-phrases/1-EEP-ch00-Pronunciation-Guide.mp3",
+     "dur": 28
+    },
+    {
+     "id": "ch01",
+     "title": "Chapter 1 — At Home & Daily Routine",
+     "file": "audio/everyday-egyptian-phrases/2-EEP-ch01-At-Home-and-Daily-Routine.mp3",
+     "dur": 136
+    },
+    {
+     "id": "ch02",
+     "title": "Chapter 2 — At Work & School",
+     "file": "audio/everyday-egyptian-phrases/3-EEP-ch02-At-Work-and-School.mp3",
+     "dur": 118
+    },
+    {
+     "id": "ch03",
+     "title": "Chapter 3 — Public Transport",
+     "file": "audio/everyday-egyptian-phrases/4-EEP-ch03-Public-Transport.mp3",
+     "dur": 117
+    },
+    {
+     "id": "ch04",
+     "title": "Chapter 4 — Health & Pharmacy",
+     "file": "audio/everyday-egyptian-phrases/5-EEP-ch04-Health-and-Pharmacy.mp3",
+     "dur": 137
+    },
+    {
+     "id": "ch05",
+     "title": "Chapter 5 — Shopping",
+     "file": "audio/everyday-egyptian-phrases/6-EEP-ch05-Shopping.mp3",
+     "dur": 132
+    },
+    {
+     "id": "ch06",
+     "title": "Chapter 6 — Restaurant & Cafe",
+     "file": "audio/everyday-egyptian-phrases/7-EEP-ch06-Restaurant-and-Cafe.mp3",
+     "dur": 104
+    },
+    {
+     "id": "ch07",
+     "title": "Chapter 7 — Holidays & Celebrations",
+     "file": "audio/everyday-egyptian-phrases/8-EEP-ch07-Holidays-and-Celebrations.mp3",
+     "dur": 116
+    },
+    {
+     "id": "ch08",
+     "title": "Chapter 8 — Phone & Digital",
+     "file": "audio/everyday-egyptian-phrases/9-EEP-ch08-Phone-and-Digital.mp3",
+     "dur": 113
+    },
+    {
+     "id": "ch09",
+     "title": "Chapter 9 — Weather & Seasons",
+     "file": "audio/everyday-egyptian-phrases/10-EEP-ch09-Weather-and-Seasons.mp3",
+     "dur": 84
+    },
+    {
+     "id": "ch10",
+     "title": "Chapter 10 — Emergencies & Safety",
+     "file": "audio/everyday-egyptian-phrases/11-EEP-ch10-Emergencies-and-Safety.mp3",
+     "dur": 104
+    },
+    {
+     "id": "ch11",
+     "title": "Chapter 11 — Making Friends",
+     "file": "audio/everyday-egyptian-phrases/12-EEP-ch11-Making-Friends.mp3",
+     "dur": 111
+    }
+   ]
+  },
+  {
+   "id": "egyptian-slang-expressions",
+   "title": "Egyptian Slang & Expressions",
+   "subtitle": "Sound Like a True Cairene",
+   "series": "Learn Egyptian Arabic",
+   "num": 3,
+   "color": "#1f3a93",
+   "amazon": "https://www.amazon.com/dp/B0HGZJ442R",
+   "desc_en": "Book 3 of the Learn Egyptian Arabic series: the slang and everyday expressions Cairenes actually use.",
+   "desc_ar": "الكتاب التالت في السلسلة: الكلام العامي والتعبيرات اللي أهل القاهرة بيستخدموها فعلاً.",
+   "cover": "covers/egyptian-slang-expressions-hs3t1cvqp.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "ch01",
+     "title": "Ch 1: Fillers & Connectors",
+     "file": "audio/egyptian-slang-expressions/22-ch01.mp3?v=2",
+     "dur": 170
+    },
+    {
+     "id": "ch02",
+     "title": "Ch 2: Everyday Reactions & Exclamations",
+     "file": "audio/egyptian-slang-expressions/23-ch02.mp3?v=2",
+     "dur": 174
+    },
+    {
+     "id": "ch03",
+     "title": "Ch 3: Agreeing, Refusing & Hedging",
+     "file": "audio/egyptian-slang-expressions/24-ch03.mp3?v=2",
+     "dur": 188
+    },
+    {
+     "id": "ch04",
+     "title": "Ch 4: Compliments & Praise",
+     "file": "audio/egyptian-slang-expressions/25-ch04.mp3?v=2",
+     "dur": 166
+    },
+    {
+     "id": "ch05",
+     "title": "Ch 5: Teasing & Playful Banter",
+     "file": "audio/egyptian-slang-expressions/26-ch05.mp3?v=2",
+     "dur": 178
+    },
+    {
+     "id": "ch06",
+     "title": "Ch 6: Emotions & Moods",
+     "file": "audio/egyptian-slang-expressions/27-ch06.mp3?v=2",
+     "dur": 220
+    },
+    {
+     "id": "ch07",
+     "title": "Ch 7: Terms of Endearment & Forms of Address",
+     "file": "audio/egyptian-slang-expressions/28-ch07.mp3?v=2",
+     "dur": 195
+    },
+    {
+     "id": "ch08",
+     "title": "Ch 8: Sarcasm & Irony",
+     "file": "audio/egyptian-slang-expressions/29-ch08.mp3?v=2",
+     "dur": 167
+    },
+    {
+     "id": "ch09",
+     "title": "Ch 9: Traffic, Taxis & Bureaucracy",
+     "file": "audio/egyptian-slang-expressions/30-ch09.mp3?v=2",
+     "dur": 203
+    },
+    {
+     "id": "ch10",
+     "title": "Ch 10: Prices, Haggling & Daily Grind",
+     "file": "audio/egyptian-slang-expressions/31-ch10.mp3?v=2",
+     "dur": 170
+    },
+    {
+     "id": "ch11",
+     "title": "Ch 11: Youth Slang, Social Media & Texting",
+     "file": "audio/egyptian-slang-expressions/32-ch11.mp3?v=2",
+     "dur": 231
+    },
+    {
+     "id": "ch12",
+     "title": "Ch 12: Food & Café Talk",
+     "file": "audio/egyptian-slang-expressions/33-ch12.mp3?v=2",
+     "dur": 188
+    },
+    {
+     "id": "ch13",
+     "title": "Ch 13: Money & Work",
+     "file": "audio/egyptian-slang-expressions/34-ch13.mp3?v=2",
+     "dur": 184
+    },
+    {
+     "id": "ch14",
+     "title": "Ch 14: Time & \"Egyptian Time\"",
+     "file": "audio/egyptian-slang-expressions/35-ch14.mp3?v=2",
+     "dur": 181
+    },
+    {
+     "id": "ch15",
+     "title": "Ch 15: Football Talk",
+     "file": "audio/egyptian-slang-expressions/36-ch15.mp3?v=2",
+     "dur": 155
+    },
+    {
+     "id": "ch16",
+     "title": "Ch 16: Family, Friends & Neighbors",
+     "file": "audio/egyptian-slang-expressions/37-ch16.mp3?v=2",
+     "dur": 181
+    },
+    {
+     "id": "ch17",
+     "title": "Ch 17: Weddings, Celebrations & Gossip",
+     "file": "audio/egyptian-slang-expressions/38-ch17.mp3?v=2",
+     "dur": 178
+    },
+    {
+     "id": "ch18",
+     "title": "Ch 18: Religious Expressions in Daily Speech",
+     "file": "audio/egyptian-slang-expressions/39-ch18.mp3?v=2",
+     "dur": 194
+    },
+    {
+     "id": "ch19",
+     "title": "Ch 19: The Evil Eye, Luck & Folk Beliefs",
+     "file": "audio/egyptian-slang-expressions/40-ch19.mp3?v=2",
+     "dur": 153
+    },
+    {
+     "id": "ch20",
+     "title": "Ch 20: Call & Response: Fixed Replies",
+     "file": "audio/egyptian-slang-expressions/41-ch20.mp3?v=2",
+     "dur": 219
+    },
+    {
+     "id": "ch21",
+     "title": "Ch 21: Egyptian Proverbs Deep Dive",
+     "file": "audio/egyptian-slang-expressions/42-ch21.mp3?v=2",
+     "dur": 190
+    }
+   ],
+   "youtube": ""
+  },
+  {
+   "id": "egyptian-conversation-workbook",
+   "title": "Egyptian Arabic Conversation Workbook",
+   "subtitle": "",
+   "series": "Learn Egyptian Arabic",
+   "num": 4,
+   "color": "#1f3a93",
+   "amazon": "https://www.amazon.com/dp/B0HHF25HLB",
+   "desc_en": "Book 4 of the Learn Egyptian Arabic series: conversation practice for real situations.",
+   "desc_ar": "الكتاب الرابع في السلسلة: تمارين محادثة لمواقف حقيقية.",
+   "cover": "covers/egyptian-conversation-workbook-riip9l7q3.png",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "wb-01-dialogue1",
+     "title": "Ch 1: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/1-ch01-dialogue1.mp3",
+     "dur": 65
+    },
+    {
+     "id": "wb-01-dialogue2",
+     "title": "Ch 1: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/2-ch01-dialogue2.mp3",
+     "dur": 39
+    },
+    {
+     "id": "wb-01-practice1",
+     "title": "Ch 1: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/3-ch01-practice1.mp3",
+     "dur": 44
+    },
+    {
+     "id": "wb-01-practice2",
+     "title": "Ch 1: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/4-ch01-practice2.mp3",
+     "dur": 28
+    },
+    {
+     "id": "wb-02-dialogue1",
+     "title": "Ch 2: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/5-ch02-dialogue1.mp3",
+     "dur": 60
+    },
+    {
+     "id": "wb-02-dialogue2",
+     "title": "Ch 2: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/6-ch02-dialogue2.mp3",
+     "dur": 37
+    },
+    {
+     "id": "wb-02-practice1",
+     "title": "Ch 2: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/7-ch02-practice1.mp3",
+     "dur": 39
+    },
+    {
+     "id": "wb-02-practice2",
+     "title": "Ch 2: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/8-ch02-practice2.mp3",
+     "dur": 26
+    },
+    {
+     "id": "wb-03-dialogue1",
+     "title": "Ch 3: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/9-ch03-dialogue1.mp3",
+     "dur": 54
+    },
+    {
+     "id": "wb-03-dialogue2",
+     "title": "Ch 3: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/10-ch03-dialogue2.mp3",
+     "dur": 41
+    },
+    {
+     "id": "wb-03-practice1",
+     "title": "Ch 3: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/11-ch03-practice1.mp3",
+     "dur": 38
+    },
+    {
+     "id": "wb-03-practice2",
+     "title": "Ch 3: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/12-ch03-practice2.mp3",
+     "dur": 24
+    },
+    {
+     "id": "wb-04-dialogue1",
+     "title": "Ch 4: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/13-ch04-dialogue1.mp3",
+     "dur": 43
+    },
+    {
+     "id": "wb-04-dialogue2",
+     "title": "Ch 4: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/14-ch04-dialogue2.mp3",
+     "dur": 37
+    },
+    {
+     "id": "wb-04-practice1",
+     "title": "Ch 4: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/15-ch04-practice1.mp3",
+     "dur": 36
+    },
+    {
+     "id": "wb-04-practice2",
+     "title": "Ch 4: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/16-ch04-practice2.mp3",
+     "dur": 35
+    },
+    {
+     "id": "wb-05-dialogue1",
+     "title": "Ch 5: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/17-ch05-dialogue1.mp3",
+     "dur": 48
+    },
+    {
+     "id": "wb-05-dialogue2",
+     "title": "Ch 5: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/18-ch05-dialogue2.mp3",
+     "dur": 31
+    },
+    {
+     "id": "wb-05-practice1",
+     "title": "Ch 5: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/19-ch05-practice1.mp3",
+     "dur": 27
+    },
+    {
+     "id": "wb-05-practice2",
+     "title": "Ch 5: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/20-ch05-practice2.mp3",
+     "dur": 24
+    },
+    {
+     "id": "wb-06-dialogue1",
+     "title": "Ch 6: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/21-ch06-dialogue1.mp3",
+     "dur": 55
+    },
+    {
+     "id": "wb-06-dialogue2",
+     "title": "Ch 6: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/22-ch06-dialogue2.mp3",
+     "dur": 41
+    },
+    {
+     "id": "wb-06-practice1",
+     "title": "Ch 6: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/23-ch06-practice1.mp3",
+     "dur": 40
+    },
+    {
+     "id": "wb-06-practice2",
+     "title": "Ch 6: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/24-ch06-practice2.mp3",
+     "dur": 28
+    },
+    {
+     "id": "wb-07-dialogue1",
+     "title": "Ch 7: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/25-ch07-dialogue1.mp3",
+     "dur": 58
+    },
+    {
+     "id": "wb-07-dialogue2",
+     "title": "Ch 7: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/26-ch07-dialogue2.mp3",
+     "dur": 42
+    },
+    {
+     "id": "wb-07-practice1",
+     "title": "Ch 7: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/27-ch07-practice1.mp3",
+     "dur": 40
+    },
+    {
+     "id": "wb-07-practice2",
+     "title": "Ch 7: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/28-ch07-practice2.mp3",
+     "dur": 25
+    },
+    {
+     "id": "wb-08-dialogue1",
+     "title": "Ch 8: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/29-ch08-dialogue1.mp3",
+     "dur": 44
+    },
+    {
+     "id": "wb-08-dialogue2",
+     "title": "Ch 8: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/30-ch08-dialogue2.mp3",
+     "dur": 51
+    },
+    {
+     "id": "wb-08-practice1",
+     "title": "Ch 8: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/31-ch08-practice1.mp3",
+     "dur": 38
+    },
+    {
+     "id": "wb-08-practice2",
+     "title": "Ch 8: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/32-ch08-practice2.mp3",
+     "dur": 23
+    },
+    {
+     "id": "wb-09-dialogue1",
+     "title": "Ch 9: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/33-ch09-dialogue1.mp3",
+     "dur": 49
+    },
+    {
+     "id": "wb-09-dialogue2",
+     "title": "Ch 9: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/34-ch09-dialogue2.mp3",
+     "dur": 68
+    },
+    {
+     "id": "wb-09-practice1",
+     "title": "Ch 9: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/35-ch09-practice1.mp3",
+     "dur": 36
+    },
+    {
+     "id": "wb-09-practice2",
+     "title": "Ch 9: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/36-ch09-practice2.mp3",
+     "dur": 23
+    },
+    {
+     "id": "wb-10-dialogue1",
+     "title": "Ch 10: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/37-ch10-dialogue1.mp3",
+     "dur": 48
+    },
+    {
+     "id": "wb-10-dialogue2",
+     "title": "Ch 10: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/38-ch10-dialogue2.mp3",
+     "dur": 33
+    },
+    {
+     "id": "wb-10-practice1",
+     "title": "Ch 10: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/39-ch10-practice1.mp3",
+     "dur": 39
+    },
+    {
+     "id": "wb-10-practice2",
+     "title": "Ch 10: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/40-ch10-practice2.mp3",
+     "dur": 24
+    },
+    {
+     "id": "wb-11-dialogue1",
+     "title": "Ch 11: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/41-ch11-dialogue1.mp3",
+     "dur": 57
+    },
+    {
+     "id": "wb-11-dialogue2",
+     "title": "Ch 11: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/42-ch11-dialogue2.mp3",
+     "dur": 33
+    },
+    {
+     "id": "wb-11-practice1",
+     "title": "Ch 11: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/43-ch11-practice1.mp3",
+     "dur": 39
+    },
+    {
+     "id": "wb-11-practice2",
+     "title": "Ch 11: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/44-ch11-practice2.mp3",
+     "dur": 25
+    },
+    {
+     "id": "wb-12-dialogue1",
+     "title": "Ch 12: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/45-ch12-dialogue1.mp3",
+     "dur": 67
+    },
+    {
+     "id": "wb-12-dialogue2",
+     "title": "Ch 12: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/46-ch12-dialogue2.mp3",
+     "dur": 47
+    },
+    {
+     "id": "wb-12-practice1",
+     "title": "Ch 12: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/47-ch12-practice1.mp3",
+     "dur": 39
+    },
+    {
+     "id": "wb-12-practice2",
+     "title": "Ch 12: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/48-ch12-practice2.mp3",
+     "dur": 25
+    },
+    {
+     "id": "wb-13-dialogue1",
+     "title": "Ch 13: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/49-ch13-dialogue1.mp3",
+     "dur": 64
+    },
+    {
+     "id": "wb-13-dialogue2",
+     "title": "Ch 13: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/50-ch13-dialogue2.mp3",
+     "dur": 50
+    },
+    {
+     "id": "wb-13-practice1",
+     "title": "Ch 13: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/51-ch13-practice1.mp3",
+     "dur": 40
+    },
+    {
+     "id": "wb-13-practice2",
+     "title": "Ch 13: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/52-ch13-practice2.mp3",
+     "dur": 24
+    },
+    {
+     "id": "wb-14-dialogue1",
+     "title": "Ch 14: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/53-ch14-dialogue1.mp3",
+     "dur": 79
+    },
+    {
+     "id": "wb-14-dialogue2",
+     "title": "Ch 14: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/54-ch14-dialogue2.mp3",
+     "dur": 41
+    },
+    {
+     "id": "wb-14-practice1",
+     "title": "Ch 14: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/55-ch14-practice1.mp3",
+     "dur": 38
+    },
+    {
+     "id": "wb-14-practice2",
+     "title": "Ch 14: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/56-ch14-practice2.mp3",
+     "dur": 28
+    },
+    {
+     "id": "wb-15-dialogue1",
+     "title": "Ch 15: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/57-ch15-dialogue1.mp3",
+     "dur": 51
+    },
+    {
+     "id": "wb-15-dialogue2",
+     "title": "Ch 15: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/58-ch15-dialogue2.mp3",
+     "dur": 49
+    },
+    {
+     "id": "wb-15-practice1",
+     "title": "Ch 15: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/59-ch15-practice1.mp3",
+     "dur": 27
+    },
+    {
+     "id": "wb-15-practice2",
+     "title": "Ch 15: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/60-ch15-practice2.mp3",
+     "dur": 27
+    },
+    {
+     "id": "wb-16-dialogue1",
+     "title": "Ch 16: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/61-ch16-dialogue1.mp3",
+     "dur": 57
+    },
+    {
+     "id": "wb-16-dialogue2",
+     "title": "Ch 16: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/62-ch16-dialogue2.mp3",
+     "dur": 62
+    },
+    {
+     "id": "wb-16-practice1",
+     "title": "Ch 16: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/63-ch16-practice1.mp3",
+     "dur": 43
+    },
+    {
+     "id": "wb-16-practice2",
+     "title": "Ch 16: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/64-ch16-practice2.mp3",
+     "dur": 26
+    },
+    {
+     "id": "wb-17-dialogue1",
+     "title": "Ch 17: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/65-ch17-dialogue1.mp3",
+     "dur": 42
+    },
+    {
+     "id": "wb-17-dialogue2",
+     "title": "Ch 17: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/66-ch17-dialogue2.mp3",
+     "dur": 47
+    },
+    {
+     "id": "wb-17-practice1",
+     "title": "Ch 17: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/67-ch17-practice1.mp3",
+     "dur": 38
+    },
+    {
+     "id": "wb-17-practice2",
+     "title": "Ch 17: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/68-ch17-practice2.mp3",
+     "dur": 25
+    },
+    {
+     "id": "wb-18-dialogue1",
+     "title": "Ch 18: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/69-ch18-dialogue1.mp3",
+     "dur": 52
+    },
+    {
+     "id": "wb-18-dialogue2",
+     "title": "Ch 18: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/70-ch18-dialogue2.mp3",
+     "dur": 37
+    },
+    {
+     "id": "wb-18-practice1",
+     "title": "Ch 18: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/71-ch18-practice1.mp3",
+     "dur": 37
+    },
+    {
+     "id": "wb-18-practice2",
+     "title": "Ch 18: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/72-ch18-practice2.mp3",
+     "dur": 26
+    },
+    {
+     "id": "wb-19-dialogue1",
+     "title": "Ch 19: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/73-ch19-dialogue1.mp3",
+     "dur": 76
+    },
+    {
+     "id": "wb-19-dialogue2",
+     "title": "Ch 19: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/74-ch19-dialogue2.mp3",
+     "dur": 46
+    },
+    {
+     "id": "wb-19-practice1",
+     "title": "Ch 19: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/75-ch19-practice1.mp3",
+     "dur": 40
+    },
+    {
+     "id": "wb-19-practice2",
+     "title": "Ch 19: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/76-ch19-practice2.mp3",
+     "dur": 25
+    },
+    {
+     "id": "wb-20-dialogue1",
+     "title": "Ch 20: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/77-ch20-dialogue1.mp3",
+     "dur": 51
+    },
+    {
+     "id": "wb-20-dialogue2",
+     "title": "Ch 20: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/78-ch20-dialogue2.mp3",
+     "dur": 50
+    },
+    {
+     "id": "wb-20-practice1",
+     "title": "Ch 20: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/79-ch20-practice1.mp3",
+     "dur": 27
+    },
+    {
+     "id": "wb-20-practice2",
+     "title": "Ch 20: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/80-ch20-practice2.mp3",
+     "dur": 39
+    },
+    {
+     "id": "wb-21-dialogue1",
+     "title": "Ch 21: Dialogue 1",
+     "file": "audio/egyptian-conversation-workbook/81-ch21-dialogue1.mp3",
+     "dur": 33
+    },
+    {
+     "id": "wb-21-dialogue2",
+     "title": "Ch 21: Dialogue 2",
+     "file": "audio/egyptian-conversation-workbook/82-ch21-dialogue2.mp3",
+     "dur": 48
+    },
+    {
+     "id": "wb-21-practice1",
+     "title": "Ch 21: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/83-ch21-practice1.mp3",
+     "dur": 26
+    },
+    {
+     "id": "wb-21-practice2",
+     "title": "Ch 21: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/84-ch21-practice2.mp3",
+     "dur": 27
+    },
+    {
+     "id": "wb-22-practice1",
+     "title": "Ch 22: Practice 1",
+     "file": "audio/egyptian-conversation-workbook/85-ch22-practice1.mp3",
+     "dur": 38
+    },
+    {
+     "id": "wb-22-practice2",
+     "title": "Ch 22: Practice 2",
+     "file": "audio/egyptian-conversation-workbook/86-ch22-practice2.mp3",
+     "dur": 37
+    },
+    {
+     "id": "wb-22-practice3",
+     "title": "Ch 22: Practice 3",
+     "file": "audio/egyptian-conversation-workbook/87-ch22-practice3.mp3",
+     "dur": 25
+    },
+    {
+     "id": "wb-22-practice4",
+     "title": "Ch 22: Practice 4",
+     "file": "audio/egyptian-conversation-workbook/88-ch22-practice4.mp3",
+     "dur": 24
+    },
+    {
+     "id": "wb-22-practice5",
+     "title": "Ch 22: Practice 5",
+     "file": "audio/egyptian-conversation-workbook/89-ch22-practice5.mp3",
+     "dur": 37
+    },
+    {
+     "id": "wb-22-practice6",
+     "title": "Ch 22: Practice 6",
+     "file": "audio/egyptian-conversation-workbook/90-ch22-practice6.mp3",
+     "dur": 37
+    }
+   ],
+   "youtube": ""
+  },
+  {
+   "id": "easy-arabic-short-stories",
+   "title": "Easy Arabic Short Stories for Beginners",
+   "subtitle": "20 Stories in Modern Standard Arabic with English Translation · Level A1",
+   "series": "Arabic Readers",
+   "num": null,
+   "color": "#174e35",
+   "amazon": "https://www.amazon.com/dp/B0H7QG5QQD",
+   "desc_en": "20 short A1 stories in fully vowelized Modern Standard Arabic. Each track has the story's vocabulary, then the whole story read slowly, then again at normal speed. Follow the text in your book while you listen.",
+   "desc_ar": "20 قصة قصيرة للمستوى A1 بالفصحى ومتشكّلة بالكامل. كل مقطع فيه مفردات القصة، وبعدها القصة كلها ببطء، وبعدين مرة تانية بالسرعة العادية. تابع النص في الكتاب وانت بتسمع.",
+   "cover": "covers/easy-arabic-short-stories.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "ea01",
+     "title": "Story 1: At the Restaurant · فِي المَطْعَمِ",
+     "file": "audio/easy-arabic-short-stories/track01.mp3?v=2",
+     "dur": 209
+    },
+    {
+     "id": "ea02",
+     "title": "Story 2: At the Market · فِي السُّوقِ",
+     "file": "audio/easy-arabic-short-stories/track02.mp3?v=2",
+     "dur": 186
+    },
+    {
+     "id": "ea03",
+     "title": "Story 3: The Family · الأُسْرَةُ",
+     "file": "audio/easy-arabic-short-stories/track03.mp3?v=2",
+     "dur": 175
+    },
+    {
+     "id": "ea04",
+     "title": "Story 4: A Day at School · يَوْمٌ فِي المَدْرَسَةِ",
+     "file": "audio/easy-arabic-short-stories/track04.mp3?v=2",
+     "dur": 206
+    },
+    {
+     "id": "ea05",
+     "title": "Story 5: At the Airport · فِي المَطَارِ",
+     "file": "audio/easy-arabic-short-stories/track05.mp3?v=2",
+     "dur": 198
+    },
+    {
+     "id": "ea06",
+     "title": "Story 6: The New House · البَيْتُ الجَدِيدُ",
+     "file": "audio/easy-arabic-short-stories/track06.mp3?v=2",
+     "dur": 192
+    },
+    {
+     "id": "ea07",
+     "title": "Story 7: Two Friends · صَدِيقَانِ",
+     "file": "audio/easy-arabic-short-stories/track07.mp3?v=2",
+     "dur": 189
+    },
+    {
+     "id": "ea08",
+     "title": "Story 8: At the Doctor · عِنْدَ الطَّبِيبِ",
+     "file": "audio/easy-arabic-short-stories/track08.mp3?v=2",
+     "dur": 194
+    },
+    {
+     "id": "ea09",
+     "title": "Story 9: A Trip to the Sea · رِحْلَةٌ إِلَى البَحْرِ",
+     "file": "audio/easy-arabic-short-stories/track09.mp3?v=2",
+     "dur": 192
+    },
+    {
+     "id": "ea10",
+     "title": "Story 10: A Night in Ramadan · لَيْلَةٌ فِي رَمَضَانَ",
+     "file": "audio/easy-arabic-short-stories/track10.mp3?v=2",
+     "dur": 228
+    },
+    {
+     "id": "ea11",
+     "title": "Story 11: At the Café · فِي المَقْهَى",
+     "file": "audio/easy-arabic-short-stories/track11.mp3?v=2",
+     "dur": 192
+    },
+    {
+     "id": "ea12",
+     "title": "Story 12: A Rainy Day · يَوْمٌ مُمْطِرٌ",
+     "file": "audio/easy-arabic-short-stories/track12.mp3?v=2",
+     "dur": 203
+    },
+    {
+     "id": "ea13",
+     "title": "Story 13: At the Hotel · فِي الفُنْدُقِ",
+     "file": "audio/easy-arabic-short-stories/track13.mp3?v=2",
+     "dur": 204
+    },
+    {
+     "id": "ea14",
+     "title": "Story 14: In the Taxi · فِي التَّاكْسِي",
+     "file": "audio/easy-arabic-short-stories/track14.mp3?v=2",
+     "dur": 200
+    },
+    {
+     "id": "ea15",
+     "title": "Story 15: My Day · يَوْمِي",
+     "file": "audio/easy-arabic-short-stories/track15.mp3?v=2",
+     "dur": 190
+    },
+    {
+     "id": "ea16",
+     "title": "Story 16: First Day at Work · أَوَّلُ يَوْمٍ فِي العَمَلِ",
+     "file": "audio/easy-arabic-short-stories/track16.mp3?v=2",
+     "dur": 208
+    },
+    {
+     "id": "ea17",
+     "title": "Story 17: At the Bookshop · فِي المَكْتَبَةِ",
+     "file": "audio/easy-arabic-short-stories/track17.mp3?v=2",
+     "dur": 203
+    },
+    {
+     "id": "ea18",
+     "title": "Story 18: A Visit to the Pyramids · زِيَارَةٌ إِلَى الأَهْرَامَاتِ",
+     "file": "audio/easy-arabic-short-stories/track18.mp3?v=2",
+     "dur": 196
+    },
+    {
+     "id": "ea19",
+     "title": "Story 19: At the Pharmacy · فِي الصَّيْدَلِيَّةِ",
+     "file": "audio/easy-arabic-short-stories/track19.mp3?v=2",
+     "dur": 224
+    },
+    {
+     "id": "ea20",
+     "title": "Story 20: Eid al-Fitr · عِيدُ الفِطْرِ",
+     "file": "audio/easy-arabic-short-stories/track20.mp3?v=2",
+     "dur": 204
+    }
+   ],
+   "youtube": "https://www.youtube.com/playlist?list=PLN_G_leyEU0k"
+  },
+  {
+   "id": "islamic-short-stories",
+   "title": "Islamic Short Stories for Beginners",
+   "subtitle": "A1–A2 · Arabic, transliteration & English",
+   "series": "Arabic Readers",
+   "num": null,
+   "color": "#0F6B6B",
+   "amazon": "https://www.amazon.com/s?k=Islamic+Short+Stories+for+Beginners+Basem+Elguoshy+Madian",
+   "desc_en": "Islamic stories for A1–A2 learners, in Arabic with transliteration and English.",
+   "desc_ar": "قصص إسلامية لمتعلمي المستوى A1–A2 بالعربي مع النطق والإنجليزي.",
+   "cover": null,
+   "sample": null,
+   "tracks": []
+  },
+  {
+   "id": "quranic-arabic-beginners",
+   "title": "Quranic Arabic for Beginners",
+   "subtitle": "",
+   "series": "Qur'anic Arabic",
+   "num": null,
+   "color": "#3F5F2A",
+   "amazon": "https://www.amazon.com/dp/B0H7Q6Z1QD",
+   "desc_en": "A beginner's path to understanding the Arabic of the Qur'an.",
+   "desc_ar": "بداية لفهم لغة القرآن الكريم للمبتدئين.",
+   "cover": null,
+   "sample": null,
+   "tracks": []
+  },
+  {
+   "id": "gulf-arabic-unlocked",
+   "title": "Gulf Arabic Unlocked",
+   "subtitle": "The Complete Guide to Speaking Like a Gulf Native",
+   "series": "Arabic Dialect Series",
+   "num": 3,
+   "color": "#7a4a12",
+   "amazon": "https://www.amazon.com/dp/B0H7RFZ3WL",
+   "desc_en": "Book 3 of the Arabic Dialect Series: the everyday Arabic of Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman. Each chapter of the book has a QR code that opens its audio here: the words, phrases and dialogues of that chapter. The audio is produced with AI voice technology.",
+   "desc_ar": "الكتاب التالت في سلسلة اللهجات العربية: العربي اليومي في السعودية والإمارات والكويت وقطر والبحرين وعُمان. كل فصل في الكتاب فيه كود QR بيفتح صوتيات الفصل هنا: كلماته وعباراته وحواراته. الصوت معمول بتقنية الصوت بالذكاء الاصطناعي.",
+   "cover": "covers/gulf-arabic-unlocked-fdgzhda3a.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "ch00",
+     "title": "Gulf Grammar in Brief",
+     "file": "audio/gulf-arabic-unlocked/ch00.mp3",
+     "dur": 423
+    },
+    {
+     "id": "ch01",
+     "title": "Chapter 1 — Greetings & Hospitality",
+     "file": "audio/gulf-arabic-unlocked/ch01.mp3",
+     "dur": 436
+    },
+    {
+     "id": "ch02",
+     "title": "Chapter 2 — Numbers, Money & Business",
+     "file": "audio/gulf-arabic-unlocked/ch02.mp3",
+     "dur": 627
+    },
+    {
+     "id": "ch03",
+     "title": "Chapter 3 — Time, Days & Dates",
+     "file": "audio/gulf-arabic-unlocked/ch03.mp3",
+     "dur": 591
+    },
+    {
+     "id": "ch04",
+     "title": "Chapter 4 — Food & Gulf Cuisine",
+     "file": "audio/gulf-arabic-unlocked/ch04.mp3",
+     "dur": 365
+    },
+    {
+     "id": "ch05",
+     "title": "Chapter 5 — Shopping & Malls",
+     "file": "audio/gulf-arabic-unlocked/ch05.mp3",
+     "dur": 377
+    },
+    {
+     "id": "ch06",
+     "title": "Chapter 6 — Family & Social Life",
+     "file": "audio/gulf-arabic-unlocked/ch06.mp3",
+     "dur": 434
+    },
+    {
+     "id": "ch07",
+     "title": "Chapter 7 — Getting Around",
+     "file": "audio/gulf-arabic-unlocked/ch07.mp3",
+     "dur": 437
+    },
+    {
+     "id": "ch08",
+     "title": "Chapter 8 — Health & Emergencies",
+     "file": "audio/gulf-arabic-unlocked/ch08.mp3",
+     "dur": 430
+    },
+    {
+     "id": "ch09",
+     "title": "Chapter 9 — Work & Business Culture",
+     "file": "audio/gulf-arabic-unlocked/ch09.mp3",
+     "dur": 313
+    },
+    {
+     "id": "ch10",
+     "title": "Chapter 10 — Gulf Slang & Expressions",
+     "file": "audio/gulf-arabic-unlocked/ch10.mp3",
+     "dur": 357
+    },
+    {
+     "id": "ch11",
+     "title": "Chapter 11 — Islamic & Cultural Life",
+     "file": "audio/gulf-arabic-unlocked/ch11.mp3",
+     "dur": 421
+    },
+    {
+     "id": "ch12",
+     "title": "Chapter 12 — Complete Conversations",
+     "file": "audio/gulf-arabic-unlocked/ch12.mp3",
+     "dur": 244
+    }
+   ],
+   "youtube": ""
+  },
+  {
+   "id": "moroccan-darija-unlocked",
+   "title": "Moroccan Darija Unlocked",
+   "subtitle": "The Complete Guide to Speaking Moroccan Arabic",
+   "series": "Arabic Dialect Series",
+   "num": 2,
+   "color": "#166534",
+   "amazon": "https://www.amazon.com/dp/B0H574B56R",
+   "desc_en": "Book 2 of the Arabic Dialect Series: the everyday Darija of Morocco — greetings, food and mint tea, the souk, getting around, slang and culture. Each chapter of the book has a QR code that opens its audio here: the words, phrases and dialogues of that chapter. The audio is produced with AI voice technology.",
+   "desc_ar": "الكتاب التاني في سلسلة اللهجات العربية: الدارجة المغربية اليومية — التحيات والأكل وأتاي والسوق والمواصلات والتعبيرات والثقافة. كل فصل في الكتاب فيه كود QR بيفتح صوتيات الفصل هنا: كلماته وعباراته وحواراته. الصوت معمول بتقنية الصوت بالذكاء الاصطناعي.",
+   "cover": "covers/moroccan-darija-unlocked-2w1zo44rf.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "ch00",
+     "title": "Getting Started — Pronunciation & Darija in Brief",
+     "file": "audio/moroccan-darija-unlocked/ch00.mp3",
+     "dur": 171
+    },
+    {
+     "id": "ch01",
+     "title": "Chapter 1 — Greetings & First Impressions",
+     "file": "audio/moroccan-darija-unlocked/ch01.mp3",
+     "dur": 218
+    },
+    {
+     "id": "ch02",
+     "title": "Chapter 2 — Numbers, Time & Money",
+     "file": "audio/moroccan-darija-unlocked/ch02.mp3",
+     "dur": 294
+    },
+    {
+     "id": "ch03",
+     "title": "Chapter 3 — Food & Moroccan Cuisine",
+     "file": "audio/moroccan-darija-unlocked/ch03.mp3",
+     "dur": 228
+    },
+    {
+     "id": "ch04",
+     "title": "Chapter 4 — Shopping in the Medina",
+     "file": "audio/moroccan-darija-unlocked/ch04.mp3",
+     "dur": 202
+    },
+    {
+     "id": "ch05",
+     "title": "Chapter 5 — Family & Social Life",
+     "file": "audio/moroccan-darija-unlocked/ch05.mp3",
+     "dur": 220
+    },
+    {
+     "id": "ch06",
+     "title": "Chapter 6 — Getting Around Morocco",
+     "file": "audio/moroccan-darija-unlocked/ch06.mp3",
+     "dur": 220
+    },
+    {
+     "id": "ch07",
+     "title": "Chapter 7 — Work & Daily Life",
+     "file": "audio/moroccan-darija-unlocked/ch07.mp3",
+     "dur": 228
+    },
+    {
+     "id": "ch08",
+     "title": "Chapter 8 — Darija Slang & Expressions",
+     "file": "audio/moroccan-darija-unlocked/ch08.mp3",
+     "dur": 208
+    },
+    {
+     "id": "ch09",
+     "title": "Chapter 9 — Moroccan Culture & Traditions",
+     "file": "audio/moroccan-darija-unlocked/ch09.mp3",
+     "dur": 227
+    },
+    {
+     "id": "ch10",
+     "title": "Chapter 10 — Complete Conversations",
+     "file": "audio/moroccan-darija-unlocked/ch10.mp3",
+     "dur": 258
+    }
+   ],
+   "youtube": ""
+  },
+  {
+   "id": "emirati-arabic-alphabet",
+   "title": "Learn Emirati Arabic: Alphabet & Pronunciation",
+   "subtitle": "",
+   "series": "Learn Emirati Arabic",
+   "num": 1,
+   "color": "#5B2A6B",
+   "amazon": "https://www.amazon.com/s?k=Learn+Emirati+Arabic+Basem+Elguoshy+Madian",
+   "desc_en": "Book 1 of Learn Emirati Arabic: the letters and sounds of the Emirati dialect.",
+   "desc_ar": "الكتاب الأول في سلسلة تعلم اللهجة الإماراتية: الحروف والنطق.",
+   "cover": null,
+   "sample": null,
+   "tracks": []
+  },
+  {
+   "id": "hajj-umrah-phrasebook",
+   "title": "Hajj & Umrah Arabic Phrasebook",
+   "subtitle": "For pilgrims to Mecca and Medina",
+   "series": "Hajj & Umrah",
+   "num": null,
+   "color": "#2F4858",
+   "amazon": "https://www.amazon.com/s?k=Hajj+Umrah+Arabic+Phrasebook+Basem+Elguoshy+Madian",
+   "desc_en": "The Arabic phrases pilgrims need in Mecca and Medina.",
+   "desc_ar": "العبارات العربية اللي الحاج والمعتمر محتاجها في مكة والمدينة.",
+   "cover": null,
+   "sample": null,
+   "tracks": []
+  },
+  {
+   "id": "parla-egiziano",
+   "title": "Parla Egiziano!",
+   "subtitle": "Frasario di Arabo Egiziano per Viaggiatori Italiani",
+   "series": "Egyptian Arabic Phrasebooks",
+   "num": null,
+   "color": "#1f6f43",
+   "amazon": "https://www.amazon.com/dp/B0HQ3J769G",
+   "desc_en": "Egyptian Arabic phrasebook for Italian speakers. Listen to the phrases from the book at normal speed.",
+   "desc_ar": "كتاب عبارات باللهجة المصرية لمتحدثي الإيطالية. اسمع عبارات الكتاب بالسرعة العادية.",
+   "cover": "covers/parla-egiziano-21j33ts3m.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "ch00",
+     "title": "Guida alla pronuncia",
+     "file": "audio/parla-egiziano/1-00-Guida-alla-pronuncia.mp3",
+     "dur": 94
+    },
+    {
+     "id": "ch01",
+     "title": "Capitolo 1 – Saluti e cortesia",
+     "file": "audio/parla-egiziano/2-01-Saluti-e-cortesia.mp3",
+     "dur": 360
+    },
+    {
+     "id": "ch02",
+     "title": "Capitolo 2 – Numeri, soldi e contrattazione",
+     "file": "audio/parla-egiziano/3-02-Numeri-soldi-e-contrattazione.mp3",
+     "dur": 346
+    },
+    {
+     "id": "ch03",
+     "title": "Capitolo 3 – Aeroporto, taxi e trasporti",
+     "file": "audio/parla-egiziano/4-03-Aeroporto-taxi-e-trasporti.mp3",
+     "dur": 292
+    },
+    {
+     "id": "ch04",
+     "title": "Capitolo 4 – Hotel e resort",
+     "file": "audio/parla-egiziano/5-04-Hotel-e-resort.mp3",
+     "dur": 201
+    },
+    {
+     "id": "ch05",
+     "title": "Capitolo 5 – Ristoranti e cucina egiziana",
+     "file": "audio/parla-egiziano/6-05-Ristoranti-e-cucina-egiziana.mp3",
+     "dur": 289
+    },
+    {
+     "id": "ch06",
+     "title": "Capitolo 6 – Shopping e mercati",
+     "file": "audio/parla-egiziano/7-06-Shopping-e-mercati.mp3",
+     "dur": 193
+    },
+    {
+     "id": "ch07",
+     "title": "Capitolo 7 – Mare, immersioni ed escursioni",
+     "file": "audio/parla-egiziano/8-07-Mare-immersioni-ed-escursioni.mp3",
+     "dur": 209
+    },
+    {
+     "id": "ch08",
+     "title": "Capitolo 8 – Monumenti e musei",
+     "file": "audio/parla-egiziano/9-08-Monumenti-e-musei.mp3",
+     "dur": 216
+    },
+    {
+     "id": "ch09",
+     "title": "Capitolo 9 – Emergenze, farmacia e salute",
+     "file": "audio/parla-egiziano/10-09-Emergenze-farmacia-e-salute.mp3",
+     "dur": 333
+    },
+    {
+     "id": "ch10",
+     "title": "Capitolo 10 – Consigli culturali e parole che sentirai ovunque",
+     "file": "audio/parla-egiziano/11-10-Consigli-culturali-e-parole-che-sentirai-ovunque.mp3",
+     "dur": 185
+    },
+    {
+     "id": "ch11",
+     "title": "Capitolo 11 – Tempo, giorni, orari e direzioni",
+     "file": "audio/parla-egiziano/12-11-Tempo-giorni-orari-e-direzioni.mp3",
+     "dur": 296
+    },
+    {
+     "id": "ch12",
+     "title": "Capitolo 12 – Fare conoscenza",
+     "file": "audio/parla-egiziano/13-12-Fare-conoscenza.mp3",
+     "dur": 383
+    },
+    {
+     "id": "ch13",
+     "title": "Capitolo 13 – Telefono, internet e app",
+     "file": "audio/parla-egiziano/14-13-Telefono-internet-e-app.mp3",
+     "dur": 219
+    },
+    {
+     "id": "ch14",
+     "title": "Mini-dizionario Italiano → Egiziano",
+     "file": "audio/parla-egiziano/15-14-Mini-dizionario-Italiano-a-Egiziano.mp3",
+     "dur": 538
+    }
+   ],
+   "phrases": "",
+   "youtube": ""
+  },
+  {
+   "id": "spreek-egyptisch",
+   "title": "Spreek Egyptisch!",
+   "subtitle": "Egyptisch-Arabische Taalgids voor Nederlandse Reizigers",
+   "series": "Egyptian Arabic Phrasebooks",
+   "num": null,
+   "color": "#c25a12",
+   "amazon": "https://www.amazon.com/dp/B0HQ4J3ZZP",
+   "desc_en": "Egyptian Arabic phrasebook for Dutch speakers. Listen to the phrases from the book at normal and slow speed.",
+   "desc_ar": "كتاب عبارات باللهجة المصرية لمتحدثي الهولندية. اسمع عبارات الكتاب بالسرعة العادية والبطيئة.",
+   "cover": "covers/spreek-egyptisch-5pqor8lc8.jpg",
+   "sample": null,
+   "tracks": [],
+   "phrases": "spreek-egyptisch",
+   "youtube": ""
+  },
+  {
+   "id": "sprich-aegyptisch",
+   "title": "Sprich Ägyptisch!",
+   "subtitle": "Ägyptisch-Arabischer Sprachführer für deutschsprachige Reisende",
+   "series": "Egyptian Arabic Phrasebooks",
+   "num": null,
+   "color": "#2b2b2b",
+   "amazon": "https://www.amazon.com/dp/B0HR31LDQS",
+   "desc_en": "Egyptian Arabic phrasebook for German speakers. Hear every phrase in the book, chapter by chapter: phrases and words at normal and slow speed, dialogues at normal speed.",
+   "desc_ar": "كتاب عبارات باللهجة المصرية لمتحدثي الألمانية. اسمع كل عبارة في الكتاب، فصل بفصل: الجمل والكلمات بالسرعة العادية والبطيئة، والحوارات بالسرعة العادية.",
+   "cover": "covers/sprich-aegyptisch-dxaj5kxam.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "ch00",
+     "title": "Aussprache",
+     "file": "audio/sprich-aegyptisch/27-00_Aussprache.mp3",
+     "dur": 98
+    },
+    {
+     "id": "ch01",
+     "title": "Begrüßung",
+     "file": "audio/sprich-aegyptisch/28-01_Begruessung.mp3",
+     "dur": 369
+    },
+    {
+     "id": "ch02",
+     "title": "Zahlen & Geld",
+     "file": "audio/sprich-aegyptisch/29-02_Zahlen_Geld.mp3",
+     "dur": 357
+    },
+    {
+     "id": "ch03",
+     "title": "Flughafen & Transport",
+     "file": "audio/sprich-aegyptisch/30-03_Flughafen_Transport.mp3",
+     "dur": 275
+    },
+    {
+     "id": "ch04",
+     "title": "Hotel & Resort",
+     "file": "audio/sprich-aegyptisch/31-04_Hotel_Resort.mp3",
+     "dur": 204
+    },
+    {
+     "id": "ch05",
+     "title": "Restaurant & Essen",
+     "file": "audio/sprich-aegyptisch/32-05_Restaurant_Essen.mp3",
+     "dur": 287
+    },
+    {
+     "id": "ch06",
+     "title": "Einkaufen & Märkte",
+     "file": "audio/sprich-aegyptisch/33-06_Einkaufen_Maerkte.mp3",
+     "dur": 196
+    },
+    {
+     "id": "ch07",
+     "title": "Meer & Tauchen",
+     "file": "audio/sprich-aegyptisch/34-07_Meer_Tauchen.mp3",
+     "dur": 216
+    },
+    {
+     "id": "ch08",
+     "title": "Sehenswürdigkeiten",
+     "file": "audio/sprich-aegyptisch/35-08_Sehenswuerdigkeiten.mp3",
+     "dur": 226
+    },
+    {
+     "id": "ch09",
+     "title": "Notfall & Apotheke",
+     "file": "audio/sprich-aegyptisch/36-09_Notfall_Apotheke.mp3",
+     "dur": 319
+    },
+    {
+     "id": "ch10",
+     "title": "Kulturtipps",
+     "file": "audio/sprich-aegyptisch/37-10_Kulturtipps.mp3",
+     "dur": 192
+    },
+    {
+     "id": "ch11",
+     "title": "Zeit, Tage & Richtungen",
+     "file": "audio/sprich-aegyptisch/38-11_Zeit_Tage_Richtungen.mp3",
+     "dur": 300
+    },
+    {
+     "id": "ch12",
+     "title": "Kleines Wörterbuch",
+     "file": "audio/sprich-aegyptisch/39-12_Kleines_Woerterbuch.mp3",
+     "dur": 539
+    }
+   ],
+   "phrases": "",
+   "youtube": ""
+  },
+  {
+   "id": "parle-egyptien",
+   "title": "Parle égyptien !",
+   "subtitle": "Le guide de conversation en arabe égyptien pour les voyageurs francophones",
+   "series": "Egyptian Arabic Phrasebooks",
+   "num": null,
+   "color": "#23408e",
+   "amazon": "https://www.amazon.com/dp/B0HRSNT2TW",
+   "desc_en": "Egyptian Arabic phrasebook for French speakers. Hear every phrase in the book, chapter by chapter: phrases and words at normal and slow speed, dialogues at normal speed.",
+   "desc_ar": "كتاب عبارات باللهجة المصرية لمتحدثي الفرنسية. اسمع كل عبارة في الكتاب، فصل بفصل: الجمل والكلمات بالسرعة العادية والبطيئة، والحوارات بالسرعة العادية.",
+   "cover": "covers/parle-egyptien-2uq28cdqt.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "ch00",
+     "title": "Prononciation",
+     "file": "audio/parle-egyptien/72-ch00_normal.mp3",
+     "dur": 47
+    },
+    {
+     "id": "ch00-lent",
+     "title": "Prononciation (lent)",
+     "file": "audio/parle-egyptien/73-ch00_lent.mp3",
+     "dur": 66
+    },
+    {
+     "id": "ch01",
+     "title": "Chapitre 1 – Les bases",
+     "file": "audio/parle-egyptien/74-ch01_normal.mp3",
+     "dur": 220
+    },
+    {
+     "id": "ch01-lent",
+     "title": "Chapitre 1 – Les bases (lent)",
+     "file": "audio/parle-egyptien/75-ch01_lent.mp3",
+     "dur": 298
+    },
+    {
+     "id": "ch01-dialogue",
+     "title": "Chapitre 1 – Les bases (dialogue)",
+     "file": "audio/parle-egyptien/141-ch01_dialogue.mp3",
+     "dur": 25
+    },
+    {
+     "id": "ch02",
+     "title": "Chapitre 2 – Les expressions incontournables",
+     "file": "audio/parle-egyptien/76-ch02_normal.mp3",
+     "dur": 151
+    },
+    {
+     "id": "ch02-lent",
+     "title": "Chapitre 2 – Les expressions incontournables (lent)",
+     "file": "audio/parle-egyptien/77-ch02_lent.mp3",
+     "dur": 205
+    },
+    {
+     "id": "ch02-dialogue",
+     "title": "Chapitre 2 – Les expressions incontournables (dialogue)",
+     "file": "audio/parle-egyptien/78-ch02_dialogue.mp3",
+     "dur": 19
+    },
+    {
+     "id": "ch03",
+     "title": "Chapitre 3 – Mini-grammaire de survie",
+     "file": "audio/parle-egyptien/79-ch03_normal.mp3",
+     "dur": 152
+    },
+    {
+     "id": "ch03-lent",
+     "title": "Chapitre 3 – Mini-grammaire de survie (lent)",
+     "file": "audio/parle-egyptien/80-ch03_lent.mp3",
+     "dur": 209
+    },
+    {
+     "id": "ch03-dialogue",
+     "title": "Chapitre 3 – Mini-grammaire de survie (dialogue)",
+     "file": "audio/parle-egyptien/81-ch03_dialogue.mp3",
+     "dur": 25
+    },
+    {
+     "id": "ch04",
+     "title": "Chapitre 4 – Se présenter",
+     "file": "audio/parle-egyptien/82-ch04_normal.mp3",
+     "dur": 175
+    },
+    {
+     "id": "ch04-lent",
+     "title": "Chapitre 4 – Se présenter (lent)",
+     "file": "audio/parle-egyptien/83-ch04_lent.mp3",
+     "dur": 240
+    },
+    {
+     "id": "ch04-dialogue",
+     "title": "Chapitre 4 – Se présenter (dialogue)",
+     "file": "audio/parle-egyptien/142-ch04_dialogue.mp3",
+     "dur": 26
+    },
+    {
+     "id": "ch05",
+     "title": "Chapitre 5 – Les nombres et l’argent",
+     "file": "audio/parle-egyptien/84-ch05_normal.mp3",
+     "dur": 181
+    },
+    {
+     "id": "ch05-lent",
+     "title": "Chapitre 5 – Les nombres et l’argent (lent)",
+     "file": "audio/parle-egyptien/85-ch05_lent.mp3",
+     "dur": 245
+    },
+    {
+     "id": "ch05-dialogue",
+     "title": "Chapitre 5 – Les nombres et l’argent (dialogue)",
+     "file": "audio/parle-egyptien/86-ch05_dialogue.mp3",
+     "dur": 24
+    },
+    {
+     "id": "ch06",
+     "title": "Chapitre 6 – L’heure et le calendrier",
+     "file": "audio/parle-egyptien/87-ch06_normal.mp3",
+     "dur": 163
+    },
+    {
+     "id": "ch06-lent",
+     "title": "Chapitre 6 – L’heure et le calendrier (lent)",
+     "file": "audio/parle-egyptien/88-ch06_lent.mp3",
+     "dur": 223
+    },
+    {
+     "id": "ch06-dialogue",
+     "title": "Chapitre 6 – L’heure et le calendrier (dialogue)",
+     "file": "audio/parle-egyptien/89-ch06_dialogue.mp3",
+     "dur": 24
+    },
+    {
+     "id": "ch07",
+     "title": "Chapitre 7 – À l’aéroport",
+     "file": "audio/parle-egyptien/90-ch07_normal.mp3",
+     "dur": 116
+    },
+    {
+     "id": "ch07-lent",
+     "title": "Chapitre 7 – À l’aéroport (lent)",
+     "file": "audio/parle-egyptien/91-ch07_lent.mp3",
+     "dur": 156
+    },
+    {
+     "id": "ch07-dialogue",
+     "title": "Chapitre 7 – À l’aéroport (dialogue)",
+     "file": "audio/parle-egyptien/143-ch07_dialogue.mp3",
+     "dur": 20
+    },
+    {
+     "id": "ch08",
+     "title": "Chapitre 8 – Se déplacer",
+     "file": "audio/parle-egyptien/93-ch08_normal.mp3",
+     "dur": 138
+    },
+    {
+     "id": "ch08-lent",
+     "title": "Chapitre 8 – Se déplacer (lent)",
+     "file": "audio/parle-egyptien/94-ch08_lent.mp3",
+     "dur": 179
+    },
+    {
+     "id": "ch08-dialogue",
+     "title": "Chapitre 8 – Se déplacer (dialogue)",
+     "file": "audio/parle-egyptien/95-ch08_dialogue.mp3",
+     "dur": 24
+    },
+    {
+     "id": "ch09",
+     "title": "Chapitre 9 – À l’hôtel",
+     "file": "audio/parle-egyptien/96-ch09_normal.mp3",
+     "dur": 121
+    },
+    {
+     "id": "ch09-lent",
+     "title": "Chapitre 9 – À l’hôtel (lent)",
+     "file": "audio/parle-egyptien/97-ch09_lent.mp3",
+     "dur": 163
+    },
+    {
+     "id": "ch09-dialogue",
+     "title": "Chapitre 9 – À l’hôtel (dialogue)",
+     "file": "audio/parle-egyptien/98-ch09_dialogue.mp3",
+     "dur": 29
+    },
+    {
+     "id": "ch10",
+     "title": "Chapitre 10 – Au restaurant",
+     "file": "audio/parle-egyptien/99-ch10_normal.mp3",
+     "dur": 174
+    },
+    {
+     "id": "ch10-lent",
+     "title": "Chapitre 10 – Au restaurant (lent)",
+     "file": "audio/parle-egyptien/100-ch10_lent.mp3",
+     "dur": 242
+    },
+    {
+     "id": "ch10-dialogue",
+     "title": "Chapitre 10 – Au restaurant (dialogue)",
+     "file": "audio/parle-egyptien/101-ch10_dialogue.mp3",
+     "dur": 29
+    },
+    {
+     "id": "ch11",
+     "title": "Chapitre 11 – Au café",
+     "file": "audio/parle-egyptien/102-ch11_normal.mp3",
+     "dur": 70
+    },
+    {
+     "id": "ch11-lent",
+     "title": "Chapitre 11 – Au café (lent)",
+     "file": "audio/parle-egyptien/103-ch11_lent.mp3",
+     "dur": 93
+    },
+    {
+     "id": "ch11-dialogue",
+     "title": "Chapitre 11 – Au café (dialogue)",
+     "file": "audio/parle-egyptien/104-ch11_dialogue.mp3",
+     "dur": 23
+    },
+    {
+     "id": "ch12",
+     "title": "Chapitre 12 – Faire du shopping",
+     "file": "audio/parle-egyptien/105-ch12_normal.mp3",
+     "dur": 135
+    },
+    {
+     "id": "ch12-lent",
+     "title": "Chapitre 12 – Faire du shopping (lent)",
+     "file": "audio/parle-egyptien/106-ch12_lent.mp3",
+     "dur": 183
+    },
+    {
+     "id": "ch12-dialogue",
+     "title": "Chapitre 12 – Faire du shopping (dialogue)",
+     "file": "audio/parle-egyptien/107-ch12_dialogue.mp3",
+     "dur": 32
+    },
+    {
+     "id": "ch13",
+     "title": "Chapitre 13 – Au marché et au supermarché",
+     "file": "audio/parle-egyptien/108-ch13_normal.mp3",
+     "dur": 133
+    },
+    {
+     "id": "ch13-lent",
+     "title": "Chapitre 13 – Au marché et au supermarché (lent)",
+     "file": "audio/parle-egyptien/109-ch13_lent.mp3",
+     "dur": 180
+    },
+    {
+     "id": "ch13-dialogue",
+     "title": "Chapitre 13 – Au marché et au supermarché (dialogue)",
+     "file": "audio/parle-egyptien/110-ch13_dialogue.mp3",
+     "dur": 27
+    },
+    {
+     "id": "ch14",
+     "title": "Chapitre 14 – Visites et monuments",
+     "file": "audio/parle-egyptien/111-ch14_normal.mp3",
+     "dur": 113
+    },
+    {
+     "id": "ch14-lent",
+     "title": "Chapitre 14 – Visites et monuments (lent)",
+     "file": "audio/parle-egyptien/112-ch14_lent.mp3",
+     "dur": 155
+    },
+    {
+     "id": "ch14-dialogue",
+     "title": "Chapitre 14 – Visites et monuments (dialogue)",
+     "file": "audio/parle-egyptien/113-ch14_dialogue.mp3",
+     "dur": 25
+    },
+    {
+     "id": "ch15",
+     "title": "Chapitre 15 – Excursions et activités",
+     "file": "audio/parle-egyptien/114-ch15_normal.mp3",
+     "dur": 128
+    },
+    {
+     "id": "ch15-lent",
+     "title": "Chapitre 15 – Excursions et activités (lent)",
+     "file": "audio/parle-egyptien/115-ch15_lent.mp3",
+     "dur": 175
+    },
+    {
+     "id": "ch15-dialogue",
+     "title": "Chapitre 15 – Excursions et activités (dialogue)",
+     "file": "audio/parle-egyptien/116-ch15_dialogue.mp3",
+     "dur": 27
+    },
+    {
+     "id": "ch16",
+     "title": "Chapitre 16 – Plage, Nil et météo",
+     "file": "audio/parle-egyptien/117-ch16_normal.mp3",
+     "dur": 136
+    },
+    {
+     "id": "ch16-lent",
+     "title": "Chapitre 16 – Plage, Nil et météo (lent)",
+     "file": "audio/parle-egyptien/118-ch16_lent.mp3",
+     "dur": 185
+    },
+    {
+     "id": "ch16-dialogue",
+     "title": "Chapitre 16 – Plage, Nil et météo (dialogue)",
+     "file": "audio/parle-egyptien/119-ch16_dialogue.mp3",
+     "dur": 28
+    },
+    {
+     "id": "ch17",
+     "title": "Chapitre 17 – Demander son chemin",
+     "file": "audio/parle-egyptien/120-ch17_normal.mp3",
+     "dur": 117
+    },
+    {
+     "id": "ch17-lent",
+     "title": "Chapitre 17 – Demander son chemin (lent)",
+     "file": "audio/parle-egyptien/121-ch17_lent.mp3",
+     "dur": 161
+    },
+    {
+     "id": "ch17-dialogue",
+     "title": "Chapitre 17 – Demander son chemin (dialogue)",
+     "file": "audio/parle-egyptien/122-ch17_dialogue.mp3",
+     "dur": 28
+    },
+    {
+     "id": "ch18",
+     "title": "Chapitre 18 – Santé et pharmacie",
+     "file": "audio/parle-egyptien/123-ch18_normal.mp3",
+     "dur": 165
+    },
+    {
+     "id": "ch18-lent",
+     "title": "Chapitre 18 – Santé et pharmacie (lent)",
+     "file": "audio/parle-egyptien/124-ch18_lent.mp3",
+     "dur": 226
+    },
+    {
+     "id": "ch18-dialogue",
+     "title": "Chapitre 18 – Santé et pharmacie (dialogue)",
+     "file": "audio/parle-egyptien/125-ch18_dialogue.mp3",
+     "dur": 32
+    },
+    {
+     "id": "ch19",
+     "title": "Chapitre 19 – Urgences",
+     "file": "audio/parle-egyptien/126-ch19_normal.mp3",
+     "dur": 72
+    },
+    {
+     "id": "ch19-lent",
+     "title": "Chapitre 19 – Urgences (lent)",
+     "file": "audio/parle-egyptien/127-ch19_lent.mp3",
+     "dur": 95
+    },
+    {
+     "id": "ch19-dialogue",
+     "title": "Chapitre 19 – Urgences (dialogue)",
+     "file": "audio/parle-egyptien/128-ch19_dialogue.mp3",
+     "dur": 22
+    },
+    {
+     "id": "ch20",
+     "title": "Chapitre 20 – Téléphone et internet",
+     "file": "audio/parle-egyptien/129-ch20_normal.mp3",
+     "dur": 98
+    },
+    {
+     "id": "ch20-lent",
+     "title": "Chapitre 20 – Téléphone et internet (lent)",
+     "file": "audio/parle-egyptien/130-ch20_lent.mp3",
+     "dur": 132
+    },
+    {
+     "id": "ch20-dialogue",
+     "title": "Chapitre 20 – Téléphone et internet (dialogue)",
+     "file": "audio/parle-egyptien/131-ch20_dialogue.mp3",
+     "dur": 23
+    },
+    {
+     "id": "ch21",
+     "title": "Chapitre 21 – Rencontres et émotions",
+     "file": "audio/parle-egyptien/132-ch21_normal.mp3",
+     "dur": 162
+    },
+    {
+     "id": "ch21-lent",
+     "title": "Chapitre 21 – Rencontres et émotions (lent)",
+     "file": "audio/parle-egyptien/133-ch21_lent.mp3",
+     "dur": 219
+    },
+    {
+     "id": "ch21-dialogue",
+     "title": "Chapitre 21 – Rencontres et émotions (dialogue)",
+     "file": "audio/parle-egyptien/134-ch21_dialogue.mp3",
+     "dur": 26
+    },
+    {
+     "id": "ch22",
+     "title": "Chapitre 22 – Fêtes, religion et Ramadan",
+     "file": "audio/parle-egyptien/135-ch22_normal.mp3",
+     "dur": 105
+    },
+    {
+     "id": "ch22-lent",
+     "title": "Chapitre 22 – Fêtes, religion et Ramadan (lent)",
+     "file": "audio/parle-egyptien/136-ch22_lent.mp3",
+     "dur": 143
+    },
+    {
+     "id": "ch22-dialogue",
+     "title": "Chapitre 22 – Fêtes, religion et Ramadan (dialogue)",
+     "file": "audio/parle-egyptien/137-ch22_dialogue.mp3",
+     "dur": 25
+    },
+    {
+     "id": "ch23",
+     "title": "Chapitre 23 – Parler comme un Égyptien",
+     "file": "audio/parle-egyptien/138-ch23_normal.mp3",
+     "dur": 84
+    },
+    {
+     "id": "ch23-lent",
+     "title": "Chapitre 23 – Parler comme un Égyptien (lent)",
+     "file": "audio/parle-egyptien/139-ch23_lent.mp3",
+     "dur": 117
+    },
+    {
+     "id": "ch23-dialogue",
+     "title": "Chapitre 23 – Parler comme un Égyptien (dialogue)",
+     "file": "audio/parle-egyptien/140-ch23_dialogue.mp3",
+     "dur": 26
+    }
+   ],
+   "phrases": "",
+   "youtube": ""
+  },
+  {
+   "id": "prata-egyptiska",
+   "title": "Prata egyptiska!",
+   "subtitle": "Egyptisk arabiska för svenska resenärer",
+   "series": "Egyptian Arabic Phrasebooks",
+   "num": null,
+   "color": "#1b5e8a",
+   "amazon": "https://www.amazon.com/dp/B0HR7V4Y64",
+   "desc_en": "Egyptian Arabic phrasebook for Swedish speakers. Listen to the phrases from the book at normal and slow speed.",
+   "desc_ar": "كتاب عبارات باللهجة المصرية لمتحدثي السويدية. اسمع عبارات الكتاب بالسرعة العادية والبطيئة.",
+   "cover": "covers/prata-egyptiska-lalaitdpo.jpg",
+   "sample": null,
+   "tracks": [],
+   "phrases": "prata-egyptiska",
+   "youtube": ""
+  },
+  {
+   "id": "mow-po-egipsku",
+   "title": "Mów po egipsku!",
+   "subtitle": "Rozmówki egipsko-arabskie dla Polaków",
+   "series": "Egyptian Arabic Phrasebooks",
+   "num": null,
+   "color": "#a61b29",
+   "amazon": "https://www.amazon.com/dp/B0HRV838DG",
+   "desc_en": "Egyptian Arabic phrasebook for Polish speakers. Listen to the phrases from the book at normal and slow speed.",
+   "desc_ar": "كتاب عبارات باللهجة المصرية لمتحدثي البولندية. اسمع عبارات الكتاب بالسرعة العادية والبطيئة.",
+   "cover": "covers/mow-po-egipsku-ryjaqbsgj.jpg",
+   "sample": null,
+   "tracks": [],
+   "phrases": "mow-po-egipsku",
+   "youtube": ""
+  },
+  {
+   "id": "pocket-egyptian-arabic",
+   "title": "POCKET EGYPTIAN ARABIC",
+   "subtitle": "850+ Essential Phrases & 1,000-Word Dictionary for Travelers to Egypt, with Audio at Normal & Slow Speed",
+   "series": "Egyptian Arabic Phrasebooks",
+   "num": null,
+   "color": "#1f3a93",
+   "amazon": "https://www.amazon.com/dp/B0HT8CX1C9",
+   "desc_en": "Free audio for every phrase and word in the book, read at normal speed and then slowly. The audio was produced with AI voice technology and checked by the author, a native Egyptian Arabic speaker. Play a whole chapter below, or open the phrase-by-phrase page to hear any single phrase by its number.",
+   "desc_ar": "صوت مجاني لكل جملة وكلمة في الكتاب، بالسرعة العادية وبعدين ببطء. الصوت معمول بتقنية الصوت بالذكاء الاصطناعي، وراجعه المؤلف، وهو مصري ولغته الأم العامية المصرية. شغّل فصل كامل من تحت، أو افتح صفحة الجمل عشان تسمع أي جملة برقمها.",
+   "cover": "covers/pocket-egyptian-arabic-yym0deyce.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "pe01",
+     "title": "Chapter 1: Sounds & Pronunciation · النطق",
+     "file": "audio/pocket-egyptian-arabic/ch01.mp3?v=2",
+     "dur": 59
+    },
+    {
+     "id": "pe02",
+     "title": "Chapter 2: Greetings & Basics · التحيات والأساسيات",
+     "file": "audio/pocket-egyptian-arabic/ch02.mp3?v=3",
+     "dur": 449
+    },
+    {
+     "id": "pe03",
+     "title": "Chapter 3: Making Friends · التعارف",
+     "file": "audio/pocket-egyptian-arabic/ch03.mp3?v=3",
+     "dur": 448
+    },
+    {
+     "id": "pe04",
+     "title": "Chapter 4: Numbers, Money & Time · الأرقام والفلوس والوقت",
+     "file": "audio/pocket-egyptian-arabic/ch04.mp3?v=2",
+     "dur": 479
+    },
+    {
+     "id": "pe05",
+     "title": "Chapter 5: At the Airport · في المطار",
+     "file": "audio/pocket-egyptian-arabic/ch05.mp3?v=2",
+     "dur": 353
+    },
+    {
+     "id": "pe06",
+     "title": "Chapter 6: Getting Around · المواصلات",
+     "file": "audio/pocket-egyptian-arabic/ch06.mp3?v=3",
+     "dur": 372
+    },
+    {
+     "id": "pe07",
+     "title": "Chapter 7: At the Hotel · في الفندق",
+     "file": "audio/pocket-egyptian-arabic/ch07.mp3?v=2",
+     "dur": 369
+    },
+    {
+     "id": "pe08",
+     "title": "Chapter 8: Food & Drink · الأكل والشرب",
+     "file": "audio/pocket-egyptian-arabic/ch08.mp3?v=2",
+     "dur": 470
+    },
+    {
+     "id": "pe09",
+     "title": "Chapter 9: Shopping & Bargaining · الشوبينج والفصال",
+     "file": "audio/pocket-egyptian-arabic/ch09.mp3?v=3",
+     "dur": 329
+    },
+    {
+     "id": "pe10",
+     "title": "Chapter 10: Asking for Directions · السؤال عن الطريق",
+     "file": "audio/pocket-egyptian-arabic/ch10.mp3?v=3",
+     "dur": 265
+    },
+    {
+     "id": "pe11",
+     "title": "Chapter 11: Sightseeing · السياحة والمعالم",
+     "file": "audio/pocket-egyptian-arabic/ch11.mp3?v=2",
+     "dur": 432
+    },
+    {
+     "id": "pe12",
+     "title": "Chapter 12: Nile Cruises & Day Trips · النيل والرحلات",
+     "file": "audio/pocket-egyptian-arabic/ch12.mp3?v=2",
+     "dur": 396
+    },
+    {
+     "id": "pe13",
+     "title": "Chapter 13: Beach & Red Sea · البحر والبلاج",
+     "file": "audio/pocket-egyptian-arabic/ch13.mp3?v=2",
+     "dur": 338
+    },
+    {
+     "id": "pe14",
+     "title": "Chapter 14: Phone, Weather & Services · الموبايل والجو والخدمات",
+     "file": "audio/pocket-egyptian-arabic/ch14.mp3?v=2",
+     "dur": 360
+    },
+    {
+     "id": "pe15",
+     "title": "Chapter 15: Emergencies, Health & Pharmacy · الطوارئ والصحة والصيدلية",
+     "file": "audio/pocket-egyptian-arabic/ch15.mp3?v=2",
+     "dur": 440
+    },
+    {
+     "id": "pe16",
+     "title": "Chapter 16: Egyptian Expressions · تعبيرات مصرية",
+     "file": "audio/pocket-egyptian-arabic/ch16.mp3?v=2",
+     "dur": 262
+    },
+    {
+     "id": "pe17",
+     "title": "Chapter 17: Mini Dictionary · قاموس صغير (A–Z)",
+     "file": "audio/pocket-egyptian-arabic/ch17.mp3?v=4",
+     "dur": 4332
+    }
+   ],
+   "youtube": "",
+   "audioPage": "pocket-egyptian/"
+  },
+  {
+   "id": "pocket-aegyptisch-arabisch",
+   "title": "POCKET ÄGYPTISCH-ARABISCH",
+   "subtitle": "850+ Sätze & Wörterbuch mit 1.000 Wörtern für Reisende nach Ägypten, mit Audio in normalem & langsamem Tempo",
+   "series": "Egyptian Arabic Phrasebooks",
+   "num": null,
+   "color": "#c25a12",
+   "amazon": "https://www.amazon.com/dp/B0HTB5JZ7Z",
+   "desc_en": "Audio inklusive zu jedem Satz und jedem Wort im Buch, zuerst in normaler Geschwindigkeit, dann langsam. Die Aufnahmen wurden mit KI-Stimmtechnik erstellt und vom Autor geprüft, einem Muttersprachler des ägyptischen Arabisch. Spielen Sie unten ein ganzes Kapitel ab oder öffnen Sie die Satz-für-Satz-Seite, um jeden Satz über seine Nummer zu hören.",
+   "desc_ar": "الصوت مرفق لكل جملة وكلمة في الكتاب الألماني، بالسرعة العادية وبعدين ببطء. شغّل فصل كامل من تحت، أو افتح صفحة الجمل عشان تسمع أي جملة برقمها.",
+   "cover": "covers/1-image-07929bb2.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "pd01",
+     "title": "Kapitel 1: Laute & Aussprache · النطق",
+     "file": "audio/pocket-egyptian-arabic/ch01.mp3?v=2",
+     "dur": 59
+    },
+    {
+     "id": "pd02",
+     "title": "Kapitel 2: Begrüßung & Grundlagen · التحيات والأساسيات",
+     "file": "audio/pocket-egyptian-arabic/ch02.mp3?v=3",
+     "dur": 449
+    },
+    {
+     "id": "pd03",
+     "title": "Kapitel 3: Leute kennenlernen · التعارف",
+     "file": "audio/pocket-egyptian-arabic/ch03.mp3?v=3",
+     "dur": 448
+    },
+    {
+     "id": "pd04",
+     "title": "Kapitel 4: Zahlen, Geld & Zeit · الأرقام والفلوس والوقت",
+     "file": "audio/pocket-egyptian-arabic/ch04.mp3?v=2",
+     "dur": 479
+    },
+    {
+     "id": "pd05",
+     "title": "Kapitel 5: Am Flughafen · في المطار",
+     "file": "audio/pocket-egyptian-arabic/ch05.mp3?v=2",
+     "dur": 353
+    },
+    {
+     "id": "pd06",
+     "title": "Kapitel 6: Unterwegs · المواصلات",
+     "file": "audio/pocket-egyptian-arabic/ch06.mp3?v=3",
+     "dur": 372
+    },
+    {
+     "id": "pd07",
+     "title": "Kapitel 7: Im Hotel · في الفندق",
+     "file": "audio/pocket-egyptian-arabic/ch07.mp3?v=2",
+     "dur": 369
+    },
+    {
+     "id": "pd08",
+     "title": "Kapitel 8: Essen & Trinken · الأكل والشرب",
+     "file": "audio/pocket-egyptian-arabic/ch08.mp3?v=2",
+     "dur": 470
+    },
+    {
+     "id": "pd09",
+     "title": "Kapitel 9: Einkaufen & Handeln · الشوبينج والفصال",
+     "file": "audio/pocket-egyptian-arabic/ch09.mp3?v=3",
+     "dur": 329
+    },
+    {
+     "id": "pd10",
+     "title": "Kapitel 10: Nach dem Weg fragen · السؤال عن الطريق",
+     "file": "audio/pocket-egyptian-arabic/ch10.mp3?v=3",
+     "dur": 265
+    },
+    {
+     "id": "pd11",
+     "title": "Kapitel 11: Sehenswürdigkeiten · السياحة والمعالم",
+     "file": "audio/pocket-egyptian-arabic/ch11.mp3?v=2",
+     "dur": 432
+    },
+    {
+     "id": "pd12",
+     "title": "Kapitel 12: Nilkreuzfahrten & Tagesausflüge · النيل والرحلات",
+     "file": "audio/pocket-egyptian-arabic/ch12.mp3?v=2",
+     "dur": 396
+    },
+    {
+     "id": "pd13",
+     "title": "Kapitel 13: Strand & Rotes Meer · البحر والبلاج",
+     "file": "audio/pocket-egyptian-arabic/ch13.mp3?v=2",
+     "dur": 338
+    },
+    {
+     "id": "pd14",
+     "title": "Kapitel 14: Telefon, Wetter & Service · الموبايل والجو والخدمات",
+     "file": "audio/pocket-egyptian-arabic/ch14.mp3?v=2",
+     "dur": 360
+    },
+    {
+     "id": "pd15",
+     "title": "Kapitel 15: Notfälle, Gesundheit & Apotheke · الطوارئ والصحة والصيدلية",
+     "file": "audio/pocket-egyptian-arabic/ch15.mp3?v=2",
+     "dur": 440
+    },
+    {
+     "id": "pd16",
+     "title": "Kapitel 16: Ägyptische Redewendungen · تعبيرات مصرية",
+     "file": "audio/pocket-egyptian-arabic/ch16.mp3?v=2",
+     "dur": 262
+    },
+    {
+     "id": "pd17",
+     "title": "Kapitel 17: Mini-Wörterbuch · قاموس صغير (A–Z)",
+     "file": "audio/pocket-egyptian-arabic/ch17.mp3?v=4",
+     "dur": 4332
+    }
+   ],
+   "youtube": "",
+   "audioPage": "pocket-egyptian/de/"
+  },
+  {
+   "id": "pocket-arabe-egipcio",
+   "title": "POCKET ÁRABE EGIPCIO",
+   "subtitle": "850+ frases esenciales y diccionario de 1.000 palabras para viajar a Egipto, con audio a velocidad normal y lenta",
+   "series": "Egyptian Arabic Phrasebooks",
+   "num": null,
+   "color": "#aa151b",
+   "amazon": "https://www.amazon.com/dp/B0HV2P62P7",
+   "desc_en": "Audio gratuito de cada frase y palabra del libro, primero a velocidad normal y después despacio. El audio se ha producido con tecnología de voz con IA y lo ha revisado el autor, hablante nativo de árabe egipcio. Reproduzca un capítulo entero abajo, o abra la página frase a frase para escuchar cualquier frase por su número.",
+   "desc_ar": "صوت مجاني لكل جملة وكلمة في الكتاب الإسباني، بالسرعة العادية وبعدين ببطء. شغّل فصل كامل من تحت، أو افتح صفحة الجمل عشان تسمع أي جملة برقمها.",
+   "cover": "covers/pocket-arabe-egipcio.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "ps01",
+     "title": "Capítulo 1: Sonidos y pronunciación · النطق",
+     "file": "audio/pocket-egyptian-arabic/ch01.mp3?v=2",
+     "dur": 59
+    },
+    {
+     "id": "ps02",
+     "title": "Capítulo 2: Saludos y lo básico · التحيات والأساسيات",
+     "file": "audio/pocket-egyptian-arabic/ch02.mp3?v=3",
+     "dur": 449
+    },
+    {
+     "id": "ps03",
+     "title": "Capítulo 3: Hacer amigos · التعارف",
+     "file": "audio/pocket-egyptian-arabic/ch03.mp3?v=3",
+     "dur": 448
+    },
+    {
+     "id": "ps04",
+     "title": "Capítulo 4: Números, dinero y hora · الأرقام والفلوس والوقت",
+     "file": "audio/pocket-egyptian-arabic/ch04.mp3?v=2",
+     "dur": 479
+    },
+    {
+     "id": "ps05",
+     "title": "Capítulo 5: En el aeropuerto · في المطار",
+     "file": "audio/pocket-egyptian-arabic/ch05.mp3?v=2",
+     "dur": 353
+    },
+    {
+     "id": "ps06",
+     "title": "Capítulo 6: Cómo moverse · المواصلات",
+     "file": "audio/pocket-egyptian-arabic/ch06.mp3?v=3",
+     "dur": 372
+    },
+    {
+     "id": "ps07",
+     "title": "Capítulo 7: En el hotel · في الفندق",
+     "file": "audio/pocket-egyptian-arabic/ch07.mp3?v=2",
+     "dur": 369
+    },
+    {
+     "id": "ps08",
+     "title": "Capítulo 8: Comida y bebida · الأكل والشرب",
+     "file": "audio/pocket-egyptian-arabic/ch08.mp3?v=2",
+     "dur": 470
+    },
+    {
+     "id": "ps09",
+     "title": "Capítulo 9: Compras y regateo · الشوبينج والفصال",
+     "file": "audio/pocket-egyptian-arabic/ch09.mp3?v=3",
+     "dur": 329
+    },
+    {
+     "id": "ps10",
+     "title": "Capítulo 10: Pedir indicaciones · السؤال عن الطريق",
+     "file": "audio/pocket-egyptian-arabic/ch10.mp3?v=3",
+     "dur": 265
+    },
+    {
+     "id": "ps11",
+     "title": "Capítulo 11: Turismo y monumentos · السياحة والمعالم",
+     "file": "audio/pocket-egyptian-arabic/ch11.mp3?v=2",
+     "dur": 432
+    },
+    {
+     "id": "ps12",
+     "title": "Capítulo 12: Cruceros por el Nilo y excursiones · النيل والرحلات",
+     "file": "audio/pocket-egyptian-arabic/ch12.mp3?v=2",
+     "dur": 396
+    },
+    {
+     "id": "ps13",
+     "title": "Capítulo 13: Playa y mar Rojo · البحر والبلاج",
+     "file": "audio/pocket-egyptian-arabic/ch13.mp3?v=2",
+     "dur": 338
+    },
+    {
+     "id": "ps14",
+     "title": "Capítulo 14: Teléfono, tiempo y servicios · الموبايل والجو والخدمات",
+     "file": "audio/pocket-egyptian-arabic/ch14.mp3?v=2",
+     "dur": 360
+    },
+    {
+     "id": "ps15",
+     "title": "Capítulo 15: Emergencias, salud y farmacia · الطوارئ والصحة والصيدلية",
+     "file": "audio/pocket-egyptian-arabic/ch15.mp3?v=2",
+     "dur": 440
+    },
+    {
+     "id": "ps16",
+     "title": "Capítulo 16: Expresiones egipcias · تعبيرات مصرية",
+     "file": "audio/pocket-egyptian-arabic/ch16.mp3?v=2",
+     "dur": 262
+    },
+    {
+     "id": "ps17",
+     "title": "Capítulo 17: Minidiccionario · قاموس صغير",
+     "file": "audio/pocket-egyptian-arabic/ch17.mp3?v=4",
+     "dur": 4332
+    }
+   ],
+   "youtube": "",
+   "audioPage": "pocket-arabe-egipcio/"
+  },
+  {
+   "id": "pocket-arabo-egiziano",
+   "title": "POCKET ARABO EGIZIANO",
+   "subtitle": "850+ frasi essenziali e dizionario di 1.000 parole per viaggiare in Egitto, con audio a velocità normale e lenta",
+   "series": "Egyptian Arabic Phrasebooks",
+   "num": null,
+   "color": "#008c45",
+   "amazon": "https://www.amazon.com/dp/B0HV59VPBB",
+   "desc_en": "Audio gratuito di ogni frase e parola del libro, prima a velocità normale e poi lentamente. L'audio è prodotto con tecnologia vocale IA ed è stato revisionato dall'autore, madrelingua arabo egiziano. Riproduca un capitolo intero qui sotto, oppure apra la pagina frase per frase per ascoltare qualsiasi frase dal suo numero.",
+   "desc_ar": "صوت مجاني لكل جملة وكلمة في الكتاب الإيطالي، بالسرعة العادية وبعدين ببطء. شغّل فصل كامل من تحت، أو افتح صفحة الجمل عشان تسمع أي جملة برقمها.",
+   "cover": "covers/pocket-arabo-egiziano.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "pi01",
+     "title": "Capitolo 1: Suoni e pronuncia · النطق",
+     "file": "audio/pocket-egyptian-arabic/ch01.mp3?v=2",
+     "dur": 59
+    },
+    {
+     "id": "pi02",
+     "title": "Capitolo 2: Saluti e frasi di base · التحيات والأساسيات",
+     "file": "audio/pocket-egyptian-arabic/ch02.mp3?v=3",
+     "dur": 449
+    },
+    {
+     "id": "pi03",
+     "title": "Capitolo 3: Fare amicizia · التعارف",
+     "file": "audio/pocket-egyptian-arabic/ch03.mp3?v=3",
+     "dur": 448
+    },
+    {
+     "id": "pi04",
+     "title": "Capitolo 4: Numeri, denaro e orari · الأرقام والفلوس والوقت",
+     "file": "audio/pocket-egyptian-arabic/ch04.mp3?v=2",
+     "dur": 479
+    },
+    {
+     "id": "pi05",
+     "title": "Capitolo 5: In aeroporto · في المطار",
+     "file": "audio/pocket-egyptian-arabic/ch05.mp3?v=2",
+     "dur": 353
+    },
+    {
+     "id": "pi06",
+     "title": "Capitolo 6: Spostarsi · المواصلات",
+     "file": "audio/pocket-egyptian-arabic/ch06.mp3?v=3",
+     "dur": 372
+    },
+    {
+     "id": "pi07",
+     "title": "Capitolo 7: In hotel · في الفندق",
+     "file": "audio/pocket-egyptian-arabic/ch07.mp3?v=2",
+     "dur": 369
+    },
+    {
+     "id": "pi08",
+     "title": "Capitolo 8: Cibo e bevande · الأكل والشرب",
+     "file": "audio/pocket-egyptian-arabic/ch08.mp3?v=2",
+     "dur": 470
+    },
+    {
+     "id": "pi09",
+     "title": "Capitolo 9: Shopping e contrattazione · الشوبينج والفصال",
+     "file": "audio/pocket-egyptian-arabic/ch09.mp3?v=3",
+     "dur": 329
+    },
+    {
+     "id": "pi10",
+     "title": "Capitolo 10: Chiedere indicazioni · السؤال عن الطريق",
+     "file": "audio/pocket-egyptian-arabic/ch10.mp3?v=3",
+     "dur": 265
+    },
+    {
+     "id": "pi11",
+     "title": "Capitolo 11: Turismo e monumenti · السياحة والمعالم",
+     "file": "audio/pocket-egyptian-arabic/ch11.mp3?v=2",
+     "dur": 432
+    },
+    {
+     "id": "pi12",
+     "title": "Capitolo 12: Crociere sul Nilo ed escursioni · النيل والرحلات",
+     "file": "audio/pocket-egyptian-arabic/ch12.mp3?v=2",
+     "dur": 396
+    },
+    {
+     "id": "pi13",
+     "title": "Capitolo 13: Spiaggia e Mar Rosso · البحر والبلاج",
+     "file": "audio/pocket-egyptian-arabic/ch13.mp3?v=2",
+     "dur": 338
+    },
+    {
+     "id": "pi14",
+     "title": "Capitolo 14: Telefono, meteo e servizi · الموبايل والجو والخدمات",
+     "file": "audio/pocket-egyptian-arabic/ch14.mp3?v=2",
+     "dur": 360
+    },
+    {
+     "id": "pi15",
+     "title": "Capitolo 15: Emergenze, salute e farmacia · الطوارئ والصحة والصيدلية",
+     "file": "audio/pocket-egyptian-arabic/ch15.mp3?v=2",
+     "dur": 440
+    },
+    {
+     "id": "pi16",
+     "title": "Capitolo 16: Espressioni egiziane · تعبيرات مصرية",
+     "file": "audio/pocket-egyptian-arabic/ch16.mp3?v=2",
+     "dur": 262
+    },
+    {
+     "id": "pi17",
+     "title": "Capitolo 17: Minidizionario · قاموس صغير",
+     "file": "audio/pocket-egyptian-arabic/ch17.mp3?v=4",
+     "dur": 4332
+    }
+   ],
+   "youtube": "",
+   "audioPage": "pocket-arabo-egiziano/"
+  },
+  {
+   "id": "egyptian-arabic-unlocked",
+   "title": "Egyptian Arabic Unlocked",
+   "subtitle": "The Complete Guide to Speaking Like an Egyptian — Real Street Arabic, Slang & Culture",
+   "series": "arabic dialect series",
+   "num": 1,
+   "color": "#1f3a93",
+   "amazon": "https://www.amazon.com/dp/B0H593RCG2",
+   "desc_en": "",
+   "desc_ar": "",
+   "cover": "covers/egyptian-arabic-unlocked-53io2zvv8.jpg",
+   "sample": null,
+   "tracks": [
+    {
+     "id": "eau-01-01",
+     "title": "1.1 Saying Hello",
+     "file": "audio/egyptian-arabic-unlocked/79-eau-01-01.mp3"
+    },
+    {
+     "id": "eau-01-02",
+     "title": "1.2 How Are You?",
+     "file": "audio/egyptian-arabic-unlocked/80-eau-01-02.mp3"
+    },
+    {
+     "id": "eau-01-03",
+     "title": "1.3 Introducing Yourself",
+     "file": "audio/egyptian-arabic-unlocked/81-eau-01-03.mp3"
+    },
+    {
+     "id": "eau-01-04",
+     "title": "1.4 Do You Speak Arabic?",
+     "file": "audio/egyptian-arabic-unlocked/82-eau-01-04.mp3"
+    },
+    {
+     "id": "eau-01-05",
+     "title": "1.5 Politeness Essentials",
+     "file": "audio/egyptian-arabic-unlocked/83-eau-01-05.mp3"
+    },
+    {
+     "id": "eau-01-06",
+     "title": "1.6 Saying Goodbye",
+     "file": "audio/egyptian-arabic-unlocked/84-eau-01-06.mp3"
+    },
+    {
+     "id": "eau-01-07",
+     "title": "1.7 Meeting a Neighbor",
+     "file": "audio/egyptian-arabic-unlocked/85-eau-01-07.mp3"
+    },
+    {
+     "id": "eau-02-01",
+     "title": "2.1 Numbers 0–10",
+     "file": "audio/egyptian-arabic-unlocked/86-eau-02-01.mp3"
+    },
+    {
+     "id": "eau-02-02",
+     "title": "2.2 Numbers 11–100",
+     "file": "audio/egyptian-arabic-unlocked/87-eau-02-02.mp3"
+    },
+    {
+     "id": "eau-02-03",
+     "title": "2.3 Hundreds & Thousands",
+     "file": "audio/egyptian-arabic-unlocked/88-eau-02-03.mp3"
+    },
+    {
+     "id": "eau-02-04",
+     "title": "2.4 Money & Paying",
+     "file": "audio/egyptian-arabic-unlocked/89-eau-02-04.mp3"
+    },
+    {
+     "id": "eau-02-05",
+     "title": "2.5 Telling the Time",
+     "file": "audio/egyptian-arabic-unlocked/90-eau-02-05.mp3"
+    },
+    {
+     "id": "eau-02-06",
+     "title": "2.6 Parts of the Day",
+     "file": "audio/egyptian-arabic-unlocked/91-eau-02-06.mp3"
+    },
+    {
+     "id": "eau-02-07",
+     "title": "2.7 Days of the Week",
+     "file": "audio/egyptian-arabic-unlocked/92-eau-02-07.mp3"
+    },
+    {
+     "id": "eau-02-08",
+     "title": "2.8 Months & Dates",
+     "file": "audio/egyptian-arabic-unlocked/93-eau-02-08.mp3"
+    },
+    {
+     "id": "eau-02-09",
+     "title": "2.9 Buying Fruit at the Market",
+     "file": "audio/egyptian-arabic-unlocked/94-eau-02-09.mp3"
+    },
+    {
+     "id": "eau-03-01",
+     "title": "3.1 Hungry, Thirsty, Full",
+     "file": "audio/egyptian-arabic-unlocked/95-eau-03-01.mp3"
+    },
+    {
+     "id": "eau-03-02",
+     "title": "3.2 Classic Egyptian Dishes",
+     "file": "audio/egyptian-arabic-unlocked/96-eau-03-02.mp3"
+    },
+    {
+     "id": "eau-03-03",
+     "title": "3.3 Desserts & Sweets",
+     "file": "audio/egyptian-arabic-unlocked/97-eau-03-03.mp3"
+    },
+    {
+     "id": "eau-03-04",
+     "title": "3.4 At the Ahwa (Coffee House)",
+     "file": "audio/egyptian-arabic-unlocked/98-eau-03-04.mp3"
+    },
+    {
+     "id": "eau-03-05",
+     "title": "3.5 At the Restaurant",
+     "file": "audio/egyptian-arabic-unlocked/99-eau-03-05.mp3"
+    },
+    {
+     "id": "eau-03-06",
+     "title": "3.6 Table Manners & Polite Phrases",
+     "file": "audio/egyptian-arabic-unlocked/100-eau-03-06.mp3"
+    },
+    {
+     "id": "eau-03-07",
+     "title": "3.7 At the Ahwa",
+     "file": "audio/egyptian-arabic-unlocked/101-eau-03-07.mp3"
+    },
+    {
+     "id": "eau-04-01",
+     "title": "4.1 In Any Shop",
+     "file": "audio/egyptian-arabic-unlocked/102-eau-04-01.mp3"
+    },
+    {
+     "id": "eau-04-02",
+     "title": "4.2 Clothes, Sizes & Colors",
+     "file": "audio/egyptian-arabic-unlocked/103-eau-04-02.mp3"
+    },
+    {
+     "id": "eau-04-03",
+     "title": "4.3 Colors",
+     "file": "audio/egyptian-arabic-unlocked/104-eau-04-03.mp3"
+    },
+    {
+     "id": "eau-04-04",
+     "title": "4.4 Bargaining Like an Egyptian",
+     "file": "audio/egyptian-arabic-unlocked/105-eau-04-04.mp3"
+    },
+    {
+     "id": "eau-04-05",
+     "title": "4.5 In Khan el-Khalili",
+     "file": "audio/egyptian-arabic-unlocked/106-eau-04-05.mp3"
+    },
+    {
+     "id": "eau-04-06",
+     "title": "4.6 Supermarket & Everyday Shopping",
+     "file": "audio/egyptian-arabic-unlocked/107-eau-04-06.mp3"
+    },
+    {
+     "id": "eau-04-07",
+     "title": "4.7 Bargaining for a Lantern",
+     "file": "audio/egyptian-arabic-unlocked/108-eau-04-07.mp3"
+    },
+    {
+     "id": "eau-05-01",
+     "title": "5.1 Family Members",
+     "file": "audio/egyptian-arabic-unlocked/109-eau-05-01.mp3"
+    },
+    {
+     "id": "eau-05-02",
+     "title": "5.2 Talking About Your Family",
+     "file": "audio/egyptian-arabic-unlocked/110-eau-05-02.mp3"
+    },
+    {
+     "id": "eau-05-03",
+     "title": "5.3 At Home",
+     "file": "audio/egyptian-arabic-unlocked/111-eau-05-03.mp3"
+    },
+    {
+     "id": "eau-05-04",
+     "title": "5.4 Visiting an Egyptian Home",
+     "file": "audio/egyptian-arabic-unlocked/112-eau-05-04.mp3"
+    },
+    {
+     "id": "eau-05-05",
+     "title": "5.5 Words for Every Occasion",
+     "file": "audio/egyptian-arabic-unlocked/113-eau-05-05.mp3"
+    },
+    {
+     "id": "eau-05-06",
+     "title": "5.6 A Family Visit",
+     "file": "audio/egyptian-arabic-unlocked/114-eau-05-06.mp3"
+    },
+    {
+     "id": "eau-06-01",
+     "title": "6.1 Taxis & Ride-Hailing Apps",
+     "file": "audio/egyptian-arabic-unlocked/115-eau-06-01.mp3"
+    },
+    {
+     "id": "eau-06-02",
+     "title": "6.2 Microbus, Tuk-tuk & Bus",
+     "file": "audio/egyptian-arabic-unlocked/116-eau-06-02.mp3"
+    },
+    {
+     "id": "eau-06-03",
+     "title": "6.3 The Metro",
+     "file": "audio/egyptian-arabic-unlocked/117-eau-06-03.mp3"
+    },
+    {
+     "id": "eau-06-04",
+     "title": "6.4 Asking for Directions",
+     "file": "audio/egyptian-arabic-unlocked/118-eau-06-04.mp3"
+    },
+    {
+     "id": "eau-06-05",
+     "title": "6.5 Trains, Airports & Hotels",
+     "file": "audio/egyptian-arabic-unlocked/119-eau-06-05.mp3"
+    },
+    {
+     "id": "eau-06-06",
+     "title": "6.6 Taking a Taxi",
+     "file": "audio/egyptian-arabic-unlocked/120-eau-06-06.mp3"
+    },
+    {
+     "id": "eau-07-01",
+     "title": "7.1 Talking About Your Job",
+     "file": "audio/egyptian-arabic-unlocked/121-eau-07-01.mp3"
+    },
+    {
+     "id": "eau-07-02",
+     "title": "7.2 At the Office",
+     "file": "audio/egyptian-arabic-unlocked/122-eau-07-02.mp3"
+    },
+    {
+     "id": "eau-07-03",
+     "title": "7.3 Titles of Respect",
+     "file": "audio/egyptian-arabic-unlocked/123-eau-07-03.mp3"
+    },
+    {
+     "id": "eau-07-04",
+     "title": "7.4 Job Interviews",
+     "file": "audio/egyptian-arabic-unlocked/124-eau-07-04.mp3"
+    },
+    {
+     "id": "eau-07-05",
+     "title": "7.5 School & University",
+     "file": "audio/egyptian-arabic-unlocked/125-eau-07-05.mp3"
+    },
+    {
+     "id": "eau-07-06",
+     "title": "7.6 Monday Morning at the Office",
+     "file": "audio/egyptian-arabic-unlocked/126-eau-07-06.mp3"
+    },
+    {
+     "id": "eau-08-01",
+     "title": "8.1 The Body",
+     "file": "audio/egyptian-arabic-unlocked/127-eau-08-01.mp3"
+    },
+    {
+     "id": "eau-08-02",
+     "title": "8.2 Saying What's Wrong",
+     "file": "audio/egyptian-arabic-unlocked/128-eau-08-02.mp3"
+    },
+    {
+     "id": "eau-08-03",
+     "title": "8.3 At the Pharmacy",
+     "file": "audio/egyptian-arabic-unlocked/129-eau-08-03.mp3"
+    },
+    {
+     "id": "eau-08-04",
+     "title": "8.4 At the Doctor's",
+     "file": "audio/egyptian-arabic-unlocked/130-eau-08-04.mp3"
+    },
+    {
+     "id": "eau-08-05",
+     "title": "8.5 Emergencies",
+     "file": "audio/egyptian-arabic-unlocked/131-eau-08-05.mp3"
+    },
+    {
+     "id": "eau-08-06",
+     "title": "8.6 At the Pharmacy",
+     "file": "audio/egyptian-arabic-unlocked/132-eau-08-06.mp3"
+    },
+    {
+     "id": "eau-09-01",
+     "title": "9.1 How Do You Feel?",
+     "file": "audio/egyptian-arabic-unlocked/133-eau-09-01.mp3"
+    },
+    {
+     "id": "eau-09-02",
+     "title": "9.2 Likes & Dislikes",
+     "file": "audio/egyptian-arabic-unlocked/134-eau-09-02.mp3"
+    },
+    {
+     "id": "eau-09-03",
+     "title": "9.3 Giving Your Opinion",
+     "file": "audio/egyptian-arabic-unlocked/135-eau-09-03.mp3"
+    },
+    {
+     "id": "eau-09-04",
+     "title": "9.4 Agreeing & Disagreeing",
+     "file": "audio/egyptian-arabic-unlocked/136-eau-09-04.mp3"
+    },
+    {
+     "id": "eau-09-05",
+     "title": "9.5 The Weather",
+     "file": "audio/egyptian-arabic-unlocked/137-eau-09-05.mp3"
+    },
+    {
+     "id": "eau-09-06",
+     "title": "9.6 Keeping a Chat Going",
+     "file": "audio/egyptian-arabic-unlocked/138-eau-09-06.mp3"
+    },
+    {
+     "id": "eau-09-07",
+     "title": "9.7 Chatting with a Neighbor",
+     "file": "audio/egyptian-arabic-unlocked/139-eau-09-07.mp3"
+    },
+    {
+     "id": "eau-10-01",
+     "title": "10.1 Everyday Street Slang",
+     "file": "audio/egyptian-arabic-unlocked/140-eau-10-01.mp3"
+    },
+    {
+     "id": "eau-10-02",
+     "title": "10.2 How Egyptians Address Each Other",
+     "file": "audio/egyptian-arabic-unlocked/141-eau-10-02.mp3"
+    },
+    {
+     "id": "eau-10-03",
+     "title": "10.3 Useful Idioms",
+     "file": "audio/egyptian-arabic-unlocked/142-eau-10-03.mp3"
+    },
+    {
+     "id": "eau-10-04",
+     "title": "10.4 Famous Egyptian Proverbs",
+     "file": "audio/egyptian-arabic-unlocked/143-eau-10-04.mp3"
+    },
+    {
+     "id": "eau-10-05",
+     "title": "10.5 Planning a Night Out",
+     "file": "audio/egyptian-arabic-unlocked/144-eau-10-05.mp3"
+    },
+    {
+     "id": "eau-11-01",
+     "title": "11.1 God in Everyday Speech",
+     "file": "audio/egyptian-arabic-unlocked/145-eau-11-01.mp3"
+    },
+    {
+     "id": "eau-11-02",
+     "title": "11.2 Holidays & Greetings",
+     "file": "audio/egyptian-arabic-unlocked/146-eau-11-02.mp3"
+    },
+    {
+     "id": "eau-11-03",
+     "title": "11.3 Football Talk",
+     "file": "audio/egyptian-arabic-unlocked/147-eau-11-03.mp3"
+    },
+    {
+     "id": "eau-11-04",
+     "title": "11.4 Egyptian Humor",
+     "file": "audio/egyptian-arabic-unlocked/148-eau-11-04.mp3"
+    },
+    {
+     "id": "eau-11-05",
+     "title": "11.5 An Iftar Invitation",
+     "file": "audio/egyptian-arabic-unlocked/149-eau-11-05.mp3"
+    },
+    {
+     "id": "eau-12-01",
+     "title": "12.1 Hotel Check-in",
+     "file": "audio/egyptian-arabic-unlocked/150-eau-12-01.mp3"
+    },
+    {
+     "id": "eau-12-02",
+     "title": "12.2 Calling a Restaurant",
+     "file": "audio/egyptian-arabic-unlocked/151-eau-12-02.mp3"
+    },
+    {
+     "id": "eau-12-03",
+     "title": "12.3 Let's Meet Up",
+     "file": "audio/egyptian-arabic-unlocked/152-eau-12-03.mp3"
+    },
+    {
+     "id": "eau-12-04",
+     "title": "12.4 A Visit to the Clinic",
+     "file": "audio/egyptian-arabic-unlocked/153-eau-12-04.mp3"
+    },
+    {
+     "id": "eau-12-05",
+     "title": "12.5 Asking the Way",
+     "file": "audio/egyptian-arabic-unlocked/154-eau-12-05.mp3"
+    },
+    {
+     "id": "eau-12-06",
+     "title": "12.6 A Chat with a Child",
+     "file": "audio/egyptian-arabic-unlocked/155-eau-12-06.mp3"
+    },
+    {
+     "id": "eau-12-07",
+     "title": "12.7 The Last Day",
+     "file": "audio/egyptian-arabic-unlocked/156-eau-12-07.mp3"
+    }
+   ],
+   "youtube": ""
+  },
+  {
+   "id": "arabic-for-doctors",
+   "title": "Arabic for Doctors & Clinical Consultations",
+   "subtitle": "Essential Phrases for History-Taking, Diagnosis & Patient Consultations in Egypt & the Gulf",
+   "series": "Medical Arabic Survival Series",
+   "num": 3,
+   "color": "#1f3a93",
+   "amazon": "https://www.amazon.com/s?k=Basem+Elguoshy+Madian",
+   "desc_en": "Book 3 of the Medical Arabic Survival Series: essential phrases for history-taking, diagnosis and patient consultations in Egypt and the Gulf. Audio for every chapter in Egyptian Arabic, with the Gulf boxes in a Gulf voice, plus the eight consultation dialogues.",
+   "desc_ar": "الكتاب التالت في سلسلة العربي الطبي: عبارات أساسية لأخذ التاريخ المرضي والتشخيص والكشف في مصر والخليج. صوتيات كل فصل بالمصري، وبوكس الخليج بصوت خليجي، وكمان الحوارات الثمانية.",
+   "cover": null,
+   "sample": null,
+   "tracks": [
+    {
+     "id": "ch01",
+     "title": "Chapter 1 — Pronunciation & Transliteration Guide",
+     "file": "audio/arabic-for-doctors/83-01-AFD-ch01-Pronunciation-Transliteration-Guide.mp3",
+     "dur": 124
+    },
+    {
+     "id": "ch02",
+     "title": "Chapter 2 — Greetings, Introductions & Rapport",
+     "file": "audio/arabic-for-doctors/84-02-AFD-ch02-Greetings-Introductions-Rapport.mp3",
+     "dur": 162
+    },
+    {
+     "id": "ch03",
+     "title": "Chapter 3 — What Patients Say — and What They Mean",
+     "file": "audio/arabic-for-doctors/85-03-AFD-ch03-What-Patients-Say-and-What-They-Mean.mp3",
+     "dur": 126
+    },
+    {
+     "id": "ch04",
+     "title": "Chapter 4 — Body Parts — The Words Patients Use",
+     "file": "audio/arabic-for-doctors/86-04-AFD-ch04-Body-Parts-The-Words-Patients-Use.mp3",
+     "dur": 202
+    },
+    {
+     "id": "ch05",
+     "title": "Chapter 5 — Describing Pain",
+     "file": "audio/arabic-for-doctors/87-05-AFD-ch05-Describing-Pain.mp3",
+     "dur": 111
+    },
+    {
+     "id": "ch06",
+     "title": "Chapter 6 — Chief Complaint & History of Present Illness",
+     "file": "audio/arabic-for-doctors/88-06-AFD-ch06-Chief-Complaint-History-of-Present-Illness.mp3",
+     "dur": 86
+    },
+    {
+     "id": "ch07",
+     "title": "Chapter 7 — Past Medical, Surgical, Drug & Allergy History",
+     "file": "audio/arabic-for-doctors/89-07-AFD-ch07-Past-Medical-Surgical-Drug-Allergy-History.mp3",
+     "dur": 137
+    },
+    {
+     "id": "ch08",
+     "title": "Chapter 8 — Family & Social History",
+     "file": "audio/arabic-for-doctors/90-08-AFD-ch08-Family-Social-History.mp3",
+     "dur": 87
+    },
+    {
+     "id": "ch09",
+     "title": "Chapter 9 — Review of Systems",
+     "file": "audio/arabic-for-doctors/91-09-AFD-ch09-Review-of-Systems.mp3",
+     "dur": 158
+    },
+    {
+     "id": "ch10",
+     "title": "Chapter 10 — Vital Signs & Physical Examination",
+     "file": "audio/arabic-for-doctors/92-10-AFD-ch10-Vital-Signs-Physical-Examination.mp3",
+     "dur": 126
+    },
+    {
+     "id": "ch11",
+     "title": "Chapter 11 — Explaining a Diagnosis",
+     "file": "audio/arabic-for-doctors/93-11-AFD-ch11-Explaining-a-Diagnosis.mp3",
+     "dur": 120
+    },
+    {
+     "id": "ch12",
+     "title": "Chapter 12 — Ordering & Explaining Lab Tests",
+     "file": "audio/arabic-for-doctors/94-12-AFD-ch12-Ordering-Explaining-Lab-Tests.mp3",
+     "dur": 133
+    },
+    {
+     "id": "ch13",
+     "title": "Chapter 13 — Ordering & Explaining Imaging",
+     "file": "audio/arabic-for-doctors/95-13-AFD-ch13-Ordering-Explaining-Imaging.mp3",
+     "dur": 105
+    },
+    {
+     "id": "ch14",
+     "title": "Chapter 14 — Prescribing & Explaining Medication",
+     "file": "audio/arabic-for-doctors/96-14-AFD-ch14-Prescribing-Explaining-Medication.mp3",
+     "dur": 162
+    },
+    {
+     "id": "ch15",
+     "title": "Chapter 15 — Treatment Options & Informed Consent",
+     "file": "audio/arabic-for-doctors/97-15-AFD-ch15-Treatment-Options-Informed-Consent.mp3",
+     "dur": 100
+    },
+    {
+     "id": "ch16",
+     "title": "Chapter 16 — Referrals, Reports & Medical Certificates",
+     "file": "audio/arabic-for-doctors/98-16-AFD-ch16-Referrals-Reports-Medical-Certificates.mp3",
+     "dur": 108
+    },
+    {
+     "id": "ch17",
+     "title": "Chapter 17 — Prognosis, Follow-Up & Discharge",
+     "file": "audio/arabic-for-doctors/99-17-AFD-ch17-Prognosis-Follow-Up-Discharge.mp3",
+     "dur": 96
+    },
+    {
+     "id": "ch18",
+     "title": "Chapter 18 — Preventive Care & Screening",
+     "file": "audio/arabic-for-doctors/100-18-AFD-ch18-Preventive-Care-Screening.mp3",
+     "dur": 95
+    },
+    {
+     "id": "ch19",
+     "title": "Chapter 19 — Emergencies & Urgent Presentations",
+     "file": "audio/arabic-for-doctors/101-19-AFD-ch19-Emergencies-Urgent-Presentations.mp3",
+     "dur": 131
+    },
+    {
+     "id": "ch20",
+     "title": "Chapter 20 — Delivering Difficult News",
+     "file": "audio/arabic-for-doctors/102-20-AFD-ch20-Delivering-Difficult-News.mp3",
+     "dur": 106
+    },
+    {
+     "id": "ch21",
+     "title": "Chapter 21 — Obstetrics & Gynecology",
+     "file": "audio/arabic-for-doctors/103-21-AFD-ch21-Obstetrics-Gynecology.mp3",
+     "dur": 110
+    },
+    {
+     "id": "ch22",
+     "title": "Chapter 22 — Pediatric Consultations",
+     "file": "audio/arabic-for-doctors/104-22-AFD-ch22-Pediatric-Consultations.mp3",
+     "dur": 115
+    },
+    {
+     "id": "ch23",
+     "title": "Chapter 23 — Chronic Disease Follow-Up",
+     "file": "audio/arabic-for-doctors/105-23-AFD-ch23-Chronic-Disease-Follow-Up.mp3",
+     "dur": 99
+    },
+    {
+     "id": "ch24",
+     "title": "Chapter 24 — Mental Health Consultations",
+     "file": "audio/arabic-for-doctors/106-24-AFD-ch24-Mental-Health-Consultations.mp3",
+     "dur": 123
+    },
+    {
+     "id": "ch25",
+     "title": "Chapter 25 — Geriatric Consultations",
+     "file": "audio/arabic-for-doctors/107-25-AFD-ch25-Geriatric-Consultations.mp3",
+     "dur": 125
+    },
+    {
+     "id": "ch26",
+     "title": "Chapter 26 — Telemedicine & Video Consultations",
+     "file": "audio/arabic-for-doctors/108-26-AFD-ch26-Telemedicine-Video-Consultations.mp3",
+     "dur": 83
+    },
+    {
+     "id": "ch27",
+     "title": "Chapter 27 — Cultural & Religious Considerations",
+     "file": "audio/arabic-for-doctors/109-27-AFD-ch27-Cultural-Religious-Considerations.mp3",
+     "dur": 92
+    },
+    {
+     "id": "ch28",
+     "title": "Chapter 28 — Difficult & Non-Adherent Consultations",
+     "file": "audio/arabic-for-doctors/110-28-AFD-ch28-Difficult-Non-Adherent-Consultations.mp3",
+     "dur": 93
+    },
+    {
+     "id": "ch29-1",
+     "title": "Chapter 29 — Scenario 1: A New Patient with Chest Pain",
+     "file": "audio/arabic-for-doctors/111-29-AFD-ch29-1-Scenario-1-A-New-Patient-with-Chest-Pain.mp3",
+     "dur": 38
+    },
+    {
+     "id": "ch29-2",
+     "title": "Chapter 29 — Scenario 2: Explaining a New Diagnosis of Diabetes",
+     "file": "audio/arabic-for-doctors/112-30-AFD-ch29-2-Scenario-2-Explaining-a-New-Diagnosis-of-Diabetes.mp3",
+     "dur": 34
+    },
+    {
+     "id": "ch29-3",
+     "title": "Chapter 29 — Scenario 3: A Child with Fever",
+     "file": "audio/arabic-for-doctors/113-31-AFD-ch29-3-Scenario-3-A-Child-with-Fever.mp3",
+     "dur": 35
+    },
+    {
+     "id": "ch29-4",
+     "title": "Chapter 29 — Scenario 4: Urinary Symptoms in a Female Patient",
+     "file": "audio/arabic-for-doctors/114-32-AFD-ch29-4-Scenario-4-Urinary-Symptoms-in-a-Female-Patient.mp3",
+     "dur": 35
+    },
+    {
+     "id": "ch29-5",
+     "title": "Chapter 29 — Scenario 5: \"I Have a Disc\" — Low Back Pain",
+     "file": "audio/arabic-for-doctors/115-33-AFD-ch29-5-Scenario-5-I-Have-a-Disc-Low-Back-Pain.mp3",
+     "dur": 33
+    },
+    {
+     "id": "ch29-6",
+     "title": "Chapter 29 — Scenario 6: A Telemedicine Follow-Up",
+     "file": "audio/arabic-for-doctors/116-34-AFD-ch29-6-Scenario-6-A-Telemedicine-Follow-Up.mp3",
+     "dur": 28
+    },
+    {
+     "id": "ch29-7",
+     "title": "Chapter 29 — Scenario 7: Delivering a Difficult Diagnosis",
+     "file": "audio/arabic-for-doctors/117-35-AFD-ch29-7-Scenario-7-Delivering-a-Difficult-Diagnosis.mp3",
+     "dur": 28
+    },
+    {
+     "id": "ch29-8",
+     "title": "Chapter 29 — Scenario 8: Abdominal Pain — in Gulf Arabic",
+     "file": "audio/arabic-for-doctors/118-36-AFD-ch29-8-Scenario-8-Abdominal-Pain-in-Gulf-Arabic.mp3",
+     "dur": 31
+    },
+    {
+     "id": "ch30",
+     "title": "Chapter 30 — Pocket Scripts",
+     "file": "audio/arabic-for-doctors/119-37-AFD-ch30-Pocket-Scripts.mp3",
+     "dur": 134
+    },
+    {
+     "id": "appa",
+     "title": "Appendix A — Numbers, Days & Time",
+     "file": "audio/arabic-for-doctors/120-38-AFD-appa-Numbers-Days-Time.mp3",
+     "dur": 155
+    },
+    {
+     "id": "appb",
+     "title": "Appendix B — Egyptian vs. Gulf Quick Reference",
+     "file": "audio/arabic-for-doctors/121-39-AFD-appb-Egyptian-vs-Gulf-Quick-Reference.mp3",
+     "dur": 175
+    },
+    {
+     "id": "appc",
+     "title": "Appendix C — Clinical Abbreviations",
+     "file": "audio/arabic-for-doctors/122-40-AFD-appc-Clinical-Abbreviations.mp3",
+     "dur": 58
+    },
+    {
+     "id": "appd",
+     "title": "Appendix D — English–Arabic Quick Glossary",
+     "file": "audio/arabic-for-doctors/123-41-AFD-appd-English-Arabic-Quick-Glossary.mp3",
+     "dur": 191
+    }
+   ],
+   "youtube": ""
+  }
+ ]
+}
