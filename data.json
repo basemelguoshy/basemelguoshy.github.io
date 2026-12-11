@@ -3275,10 +3275,10 @@
    "series": "Learn Modern Standard Arabic",
    "num": 2,
    "color": "#173454",
-   "amazon": "",
+   "amazon": "https://www.amazon.com/dp/B0H4QVYXX1",
    "desc_en": "",
    "desc_ar": "",
-   "cover": null,
+   "cover": "covers/arabic-vocabulary-builder-pfdg43wrw.jpg",
    "sample": null,
    "tracks": [
     {
@@ -3341,7 +3341,8 @@
      "file": "audio/arabic-vocabulary-builder/166-ch10.mp3",
      "dur": 582
     }
-   ]
+   ],
+   "youtube": ""
   }
  ]
 }
