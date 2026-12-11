@@ -3283,43 +3283,63 @@
    "tracks": [
     {
      "id": "ch01",
-     "title": "Chapter 1: Family & People"
+     "title": "Chapter 1: Family & People",
+     "file": "audio/arabic-vocabulary-builder/13-157-ch01.mp3",
+     "dur": 662
     },
     {
      "id": "ch02",
-     "title": "Chapter 2: Home & Daily Life"
+     "title": "Chapter 2: Home & Daily Life",
+     "file": "audio/arabic-vocabulary-builder/158-ch02.mp3",
+     "dur": 633
     },
     {
      "id": "ch03",
-     "title": "Chapter 3: Food & Drink"
+     "title": "Chapter 3: Food & Drink",
+     "file": "audio/arabic-vocabulary-builder/16-159-ch03.mp3",
+     "dur": 642
     },
     {
      "id": "ch04",
-     "title": "Chapter 4: Work, Study & Technology"
+     "title": "Chapter 4: Work, Study & Technology",
+     "file": "audio/arabic-vocabulary-builder/160-ch04.mp3",
+     "dur": 636
     },
     {
      "id": "ch05",
-     "title": "Chapter 5: Travel, City & Shopping"
+     "title": "Chapter 5: Travel, City & Shopping",
+     "file": "audio/arabic-vocabulary-builder/161-ch05.mp3",
+     "dur": 660
     },
     {
      "id": "ch06",
-     "title": "Chapter 6: Nature, Weather & Animals"
+     "title": "Chapter 6: Nature, Weather & Animals",
+     "file": "audio/arabic-vocabulary-builder/162-ch06.mp3",
+     "dur": 646
     },
     {
      "id": "ch07",
-     "title": "Chapter 7: Body & Health"
+     "title": "Chapter 7: Body & Health",
+     "file": "audio/arabic-vocabulary-builder/163-ch07.mp3",
+     "dur": 644
     },
     {
      "id": "ch08",
-     "title": "Chapter 8: Feelings, Character & Social Life"
+     "title": "Chapter 8: Feelings, Character & Social Life",
+     "file": "audio/arabic-vocabulary-builder/164-ch08.mp3",
+     "dur": 646
     },
     {
      "id": "ch09",
-     "title": "Chapter 9: Numbers, Time & Measurements"
+     "title": "Chapter 9: Numbers, Time & Measurements",
+     "file": "audio/arabic-vocabulary-builder/165-ch09.mp3",
+     "dur": 649
     },
     {
      "id": "ch10",
-     "title": "Chapter 10: Essential Verbs & Function Words"
+     "title": "Chapter 10: Essential Verbs & Function Words",
+     "file": "audio/arabic-vocabulary-builder/166-ch10.mp3",
+     "dur": 582
     }
    ]
   }
