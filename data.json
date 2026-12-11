@@ -3267,6 +3267,61 @@
     }
    ],
    "youtube": ""
+  },
+  {
+   "id": "arabic-vocabulary-builder",
+   "title": "Arabic Vocabulary Builder",
+   "subtitle": "1000 Essential Modern Standard Arabic Words by Topic",
+   "series": "Learn Modern Standard Arabic",
+   "num": 2,
+   "color": "#173454",
+   "amazon": "",
+   "desc_en": "",
+   "desc_ar": "",
+   "cover": null,
+   "sample": null,
+   "tracks": [
+    {
+     "id": "ch01",
+     "title": "Chapter 1: Family & People"
+    },
+    {
+     "id": "ch02",
+     "title": "Chapter 2: Home & Daily Life"
+    },
+    {
+     "id": "ch03",
+     "title": "Chapter 3: Food & Drink"
+    },
+    {
+     "id": "ch04",
+     "title": "Chapter 4: Work, Study & Technology"
+    },
+    {
+     "id": "ch05",
+     "title": "Chapter 5: Travel, City & Shopping"
+    },
+    {
+     "id": "ch06",
+     "title": "Chapter 6: Nature, Weather & Animals"
+    },
+    {
+     "id": "ch07",
+     "title": "Chapter 7: Body & Health"
+    },
+    {
+     "id": "ch08",
+     "title": "Chapter 8: Feelings, Character & Social Life"
+    },
+    {
+     "id": "ch09",
+     "title": "Chapter 9: Numbers, Time & Measurements"
+    },
+    {
+     "id": "ch10",
+     "title": "Chapter 10: Essential Verbs & Function Words"
+    }
+   ]
   }
  ]
 }
