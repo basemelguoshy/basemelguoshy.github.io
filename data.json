@@ -12,6 +12,131 @@
   "bio_ar": "أنا باسم الجوشي مدين، صيدلي وخريج جامعة الأزهر. بكتب كتب عملية لتعليم العربية واللهجة المصرية، وأدلة للحج والعمرة، وكراسات تمارين وألغاز.\n\nالصوتيات اللي هنا معمولة مخصوص للكتب، علشان تسمع الكلمات والحوارات وإنت بتقرا."
  },
  "books": [
+    {
+      "id": "a-day-in-cairo",
+      "title": "A Day in Cairo",
+      "subtitle": "Egyptian Arabic Missions",
+      "series": "",
+      "num": "",
+      "color": "#396959",
+      "amazon": "",
+      "desc_en": "Work through 16 missions and four checkpoints in Egyptian Arabic. Listen to the calls, read the clues, and decide what to do next.",
+      "desc_ar": "١٦ مهمة و٤ نقاط مراجعة لتعلّم اللهجة المصرية. اسمع المكالمات، واقرأ الأدلة، وقرّر هتعمل إيه.",
+      "cover": "",
+      "sample": null,
+      "audioPage": "a-day-in-cairo/",
+      "youtube": "",
+      "tracks": [
+        {
+          "id": "m01",
+          "title": "Mission 01: Drop off the parcel",
+          "file": "a-day-in-cairo/m01.mp3",
+          "dur": 15
+        },
+        {
+          "id": "m02",
+          "title": "Mission 02: Pick up the order",
+          "file": "a-day-in-cairo/m02.mp3",
+          "dur": 15
+        },
+        {
+          "id": "m03",
+          "title": "Mission 03: Send the parcel",
+          "file": "a-day-in-cairo/m03.mp3",
+          "dur": 12
+        },
+        {
+          "id": "m04",
+          "title": "Mission 04: Plan your route",
+          "file": "a-day-in-cairo/m04.mp3",
+          "dur": 11
+        },
+        {
+          "id": "c01",
+          "title": "Checkpoint 1: Leave the parcel",
+          "file": "a-day-in-cairo/c01.mp3",
+          "dur": 12
+        },
+        {
+          "id": "m07",
+          "title": "Mission 07: Pick a tour",
+          "file": "a-day-in-cairo/m07.mp3",
+          "dur": 13
+        },
+        {
+          "id": "m08",
+          "title": "Mission 08: Pick the right stall",
+          "file": "a-day-in-cairo/m08.mp3",
+          "dur": 12
+        },
+        {
+          "id": "c02",
+          "title": "Checkpoint 2: Split the lunch order",
+          "file": "a-day-in-cairo/c02.mp3",
+          "dur": 11
+        },
+        {
+          "id": "m09",
+          "title": "Mission 09: Pick the right gift",
+          "file": "a-day-in-cairo/m09.mp3",
+          "dur": 10
+        },
+        {
+          "id": "m10",
+          "title": "Mission 10: Get your friend connected",
+          "file": "a-day-in-cairo/m10.mp3",
+          "dur": 14
+        },
+        {
+          "id": "m11",
+          "title": "Mission 11: Find the right door",
+          "file": "a-day-in-cairo/m11.mp3",
+          "dur": 11
+        },
+        {
+          "id": "m12",
+          "title": "Mission 12: Choose the right boat",
+          "file": "a-day-in-cairo/m12.mp3",
+          "dur": 14
+        },
+        {
+          "id": "c03",
+          "title": "Checkpoint 3: Change the boat plan",
+          "file": "a-day-in-cairo/c03.mp3",
+          "dur": 10
+        },
+        {
+          "id": "m13",
+          "title": "Mission 13: Check the work order",
+          "file": "a-day-in-cairo/m13.mp3",
+          "dur": 14
+        },
+        {
+          "id": "m14",
+          "title": "Mission 14: When do you show up?",
+          "file": "a-day-in-cairo/m14.mp3",
+          "dur": 10
+        },
+        {
+          "id": "m15",
+          "title": "Mission 15: Find your seat",
+          "file": "a-day-in-cairo/m15.mp3",
+          "dur": 13
+        },
+        {
+          "id": "m16",
+          "title": "Mission 16: Time to head home",
+          "file": "a-day-in-cairo/m16.mp3",
+          "dur": 13
+        },
+        {
+          "id": "c04",
+          "title": "Checkpoint 4: Catch the next train",
+          "file": "a-day-in-cairo/c04.mp3",
+          "dur": 13
+        }
+      ]
+    },
   {
    "id": "my-ramadan-journey",
    "title": "My Ramadan Journey",
