@@ -13,6 +13,533 @@
  },
  "books": [
     {
+      "id": "egyptian-workbook",
+      "title": "Egyptian Arabic Beginner Workbook",
+      "subtitle": "25 units of listening, speaking and writing practice · Level A1",
+      "series": "",
+      "num": "",
+      "color": "#1f6f6b",
+      "amazon": "",
+      "desc_en": "An interactive Egyptian Arabic workbook for English-speaking beginners: 25 units and 5 review tests, with a recording for every listening exercise and dialogue.",
+      "desc_ar": "كتاب تمارين تفاعلي للعامية المصرية للمبتدئين المتحدثين بالإنجليزية: 25 وحدة و5 مراجعات، ولكل تمرين استماع وحوار مقطع صوتي.",
+      "cover": "",
+      "sample": null,
+      "audioPage": "egyptian-workbook/",
+      "youtube": "",
+      "tracks": [
+        {
+          "id": "u01-1",
+          "title": "Track 1.1 · Unit 1: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u01-2",
+          "title": "Track 1.2 · Unit 1: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u01-3",
+          "title": "Track 1.3 · Unit 1: Dialogue: At the Café",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u02-1",
+          "title": "Track 2.1 · Unit 2: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u02-2",
+          "title": "Track 2.2 · Unit 2: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u02-3",
+          "title": "Track 2.3 · Unit 2: Dialogue: Buying Postcards",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u03-1",
+          "title": "Track 3.1 · Unit 3: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u03-2",
+          "title": "Track 3.2 · Unit 3: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u03-3",
+          "title": "Track 3.3 · Unit 3: Dialogue: Family Photos",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u04-1",
+          "title": "Track 4.1 · Unit 4: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u04-2",
+          "title": "Track 4.2 · Unit 4: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u04-3",
+          "title": "Track 4.3 · Unit 4: Dialogue: Ordering a Coffee",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u05-1",
+          "title": "Track 5.1 · Unit 5: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u05-2",
+          "title": "Track 5.2 · Unit 5: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u05-3",
+          "title": "Track 5.3 · Unit 5: Dialogue: When Shall We Meet?",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "r1-1",
+          "title": "Track R1.1 · Review 1: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "r1-2",
+          "title": "Track R1.2 · Review 1: Dialogue: Good Morning!",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u06-1",
+          "title": "Track 6.1 · Unit 6: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u06-2",
+          "title": "Track 6.2 · Unit 6: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u06-3",
+          "title": "Track 6.3 · Unit 6: Dialogue: In a Clothes Shop",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u07-1",
+          "title": "Track 7.1 · Unit 7: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u07-2",
+          "title": "Track 7.2 · Unit 7: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u07-3",
+          "title": "Track 7.3 · Unit 7: Dialogue: At the Vegetable Stall",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u08-1",
+          "title": "Track 8.1 · Unit 8: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u08-2",
+          "title": "Track 8.2 · Unit 8: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u08-3",
+          "title": "Track 8.3 · Unit 8: Dialogue: Where's the Bank?",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u09-1",
+          "title": "Track 9.1 · Unit 9: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u09-2",
+          "title": "Track 9.2 · Unit 9: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u09-3",
+          "title": "Track 9.3 · Unit 9: Dialogue: In a Taxi",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u10-1",
+          "title": "Track 10.1 · Unit 10: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u10-2",
+          "title": "Track 10.2 · Unit 10: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u10-3",
+          "title": "Track 10.3 · Unit 10: Dialogue: Checking In",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "r2-1",
+          "title": "Track R2.1 · Review 2: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "r2-2",
+          "title": "Track R2.2 · Review 2: Dialogue: At Reception",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u11-1",
+          "title": "Track 11.1 · Unit 11: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u11-2",
+          "title": "Track 11.2 · Unit 11: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u11-3",
+          "title": "Track 11.3 · Unit 11: Dialogue: Ordering Food",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u12-1",
+          "title": "Track 12.1 · Unit 12: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u12-2",
+          "title": "Track 12.2 · Unit 12: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u12-3",
+          "title": "Track 12.3 · Unit 12: Dialogue: A Phone Call",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u13-1",
+          "title": "Track 13.1 · Unit 13: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u13-2",
+          "title": "Track 13.2 · Unit 13: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u13-3",
+          "title": "Track 13.3 · Unit 13: Dialogue: Where Do You Live?",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u14-1",
+          "title": "Track 14.1 · Unit 14: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u14-2",
+          "title": "Track 14.2 · Unit 14: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u14-3",
+          "title": "Track 14.3 · Unit 14: Dialogue: An Early Bird",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u15-1",
+          "title": "Track 15.1 · Unit 15: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u15-2",
+          "title": "Track 15.2 · Unit 15: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u15-3",
+          "title": "Track 15.3 · Unit 15: Dialogue: At the Doctor's",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "r3-1",
+          "title": "Track R3.1 · Review 3: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "r3-2",
+          "title": "Track R3.2 · Review 3: Dialogue: Lunch Time",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u16-1",
+          "title": "Track 16.1 · Unit 16: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u16-2",
+          "title": "Track 16.2 · Unit 16: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u16-3",
+          "title": "Track 16.3 · Unit 16: Dialogue: A Headache",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u17-1",
+          "title": "Track 17.1 · Unit 17: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u17-2",
+          "title": "Track 17.2 · Unit 17: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u17-3",
+          "title": "Track 17.3 · Unit 17: Dialogue: In Khan el-Khalili",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u18-1",
+          "title": "Track 18.1 · Unit 18: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u18-2",
+          "title": "Track 18.2 · Unit 18: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u18-3",
+          "title": "Track 18.3 · Unit 18: Dialogue: A Bad Line",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u19-1",
+          "title": "Track 19.1 · Unit 19: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u19-2",
+          "title": "Track 19.2 · Unit 19: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u19-3",
+          "title": "Track 19.3 · Unit 19: Dialogue: Weekends",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u20-1",
+          "title": "Track 20.1 · Unit 20: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u20-2",
+          "title": "Track 20.2 · Unit 20: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u20-3",
+          "title": "Track 20.3 · Unit 20: Dialogue: At a Party",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "r4-1",
+          "title": "Track R4.1 · Review 4: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "r4-2",
+          "title": "Track R4.2 · Review 4: Dialogue: A Quick Call",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u21-1",
+          "title": "Track 21.1 · Unit 21: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u21-2",
+          "title": "Track 21.2 · Unit 21: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u21-3",
+          "title": "Track 21.3 · Unit 21: Dialogue: Exam Nerves",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u22-1",
+          "title": "Track 22.1 · Unit 22: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u22-2",
+          "title": "Track 22.2 · Unit 22: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u22-3",
+          "title": "Track 22.3 · Unit 22: Dialogue: Dinner Plans",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u23-1",
+          "title": "Track 23.1 · Unit 23: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u23-2",
+          "title": "Track 23.2 · Unit 23: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u23-3",
+          "title": "Track 23.3 · Unit 23: Dialogue: At the Kiosk",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u24-1",
+          "title": "Track 24.1 · Unit 24: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u24-2",
+          "title": "Track 24.2 · Unit 24: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u24-3",
+          "title": "Track 24.3 · Unit 24: Dialogue: An Eid Visit",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u25-1",
+          "title": "Track 25.1 · Unit 25: Listen & Repeat",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u25-2",
+          "title": "Track 25.2 · Unit 25: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "u25-3",
+          "title": "Track 25.3 · Unit 25: Dialogue: Saying Goodbye",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "r5-1",
+          "title": "Track R5.1 · Review 5: Listen & Choose",
+          "file": "",
+          "dur": 0
+        },
+        {
+          "id": "r5-2",
+          "title": "Track R5.2 · Review 5: Dialogue: Good News",
+          "file": "",
+          "dur": 0
+        }
+      ]
+    },
+    {
       "id": "a-day-in-cairo",
       "title": "A Day in Cairo",
       "subtitle": "Egyptian Arabic Missions",
