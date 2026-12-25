@@ -254,3 +254,29 @@ a.track{text-decoration:none}
 .bm-inside-hint{font-size:11.5px;color:#8a7461}
 @media (min-width:760px){.bm-strip{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible}.bm-top{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bm-find,.bm-watch,.bm-inside{padding:20px}}
 @media (max-width:350px){.bm-find,.bm-watch,.bm-inside{padding:12px}.bm-quicklinks{gap:7px}.bm-cover-big{width:100%;height:auto;aspect-ratio:5/8}}
+
+/* Homepage author profile */
+.bm-author-jump{display:none}
+@media(max-width:640px){
+  .bm-author-jump{display:inline-flex;align-items:center;min-height:44px;padding-inline:4px;font-weight:600;font-size:15px;text-underline-offset:4px}
+}
+.bm-author-about{scroll-margin-top:88px}
+.bm-author-about .wrap{grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px;align-items:start}
+.bm-author-card{display:grid;grid-template-columns:clamp(112px,15vw,164px) minmax(0,1fr);gap:clamp(16px,3vw,30px);align-items:center;padding:clamp(18px,3vw,30px);background:#fdf4e6;border:1px solid #f0dcc0;border-radius:18px;color:#3a2c22;min-width:0}
+.bm-author-portrait{display:block;width:100%;height:auto;aspect-ratio:5/6;object-fit:cover;object-position:center 43%;border:1px solid #e8d3b8;border-radius:13px;background:#f1ede8}
+.bm-author-kicker{font-size:12px;line-height:1.4;color:#8e431e;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-block-end:6px}
+[dir=rtl] .bm-author-kicker{letter-spacing:0}
+.bm-author-copy h2{font-size:clamp(25px,3vw,35px);text-wrap:balance}
+.bm-author-copy p{margin:10px 0 14px;line-height:1.55}
+.bm-author-links{display:flex;align-items:flex-start;flex-wrap:wrap;gap:8px}
+.bm-author-links .btn{gap:7px;min-height:44px;align-items:center;line-height:1.35;padding:9px 13px;text-align:start;font-size:14px}
+.bm-author-links .btn:focus-visible{outline-color:#8e431e}
+.bm-author-amazon{background:#a44a1f;color:#fff}
+.bm-author-payhip{color:#3a2c22;border-color:#ac8a6b;background:#fffaf2}
+.bm-author-ext{display:inline-block;direction:ltr;unicode-bidi:isolate}
+.bm-author-copy p.bm-author-note{margin:8px 0 0;font-size:12.5px;color:#6d5540}
+@media(max-width:980px){.bm-author-about .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:590px){
+  .bm-author-card{grid-template-columns:minmax(0,1fr)}
+  .bm-author-portrait{max-width:104px}
+}
