@@ -5,7 +5,7 @@ var app=document.getElementById("app");
 var S=null;
 
 var T={
- en:{books:"Books",how:"How it works",about:"About",kicker:"Author · Pharmacist · Al-Azhar graduate",browse:"Browse the books",amzAuthor:"My books on Amazon",
+ en:{books:"Books",how:"How it works",about:"About",kicker:"Author · Pharmacist · Al-Azhar graduate",browse:"Browse the books",amzAuthor:"My books on Amazon",authorAmazon:"Books on Amazon",payhipBrowse:"Browse on Payhip",payhipNote:"Payhip checkout may be unavailable.",authorJump:"About the author",
   howTitle:"How the audio works",s1:"Find the QR code",s1p:"Books with audio have a QR code printed inside.",s2:"Scan it with your phone",s2p:"The camera opens that book's page here. No app to install.",s3:"Listen and repeat",s3p:"Slow the audio down to 0.75× while you learn, then speed it back up.",
   shelf:"The books",all:"All",tracks:function(n){return n+(n===1?" audio track":" audio tracks")},noAudio:"Audio coming soon",
   buy:"Get it on Amazon",sample:"Read a free sample",back:"All books",listen:"Audio",playAll:"Play all",speed:"Speed",aboutTitle:"About the author",contactTitle:"Get in touch",contactP:"Questions about a book, the audio, or bulk orders? Email me:",copy:"Copy email",copied:"Copied",scanHint:"Scan · Listen",notFound:"This book isn't here any more.",onYT:"Open on YouTube",phr:"Open the phrases with audio",phrPill:"Audio for every phrase",phrNote:"Every Egyptian phrase in the book, chapter by chapter, at normal speed and slowly.",bookN:"Book",loadErr:"The page couldn't load. Check your connection and refresh.",egyptK:"STRAIGHT FROM EGYPT",egyptT:"The Egypt learners hear about",creditNote:"Photos from Wikimedia Commons, free to reuse with credit.",
@@ -20,7 +20,7 @@ var T={
   inNote:"Page 61, Work, Study & Technology: every entry gives the meaning, transliteration, Arabic with vowel marks, the plural and a bilingual example sentence.",
   viewLarger:"View larger",closeLarge:"Close large view",panHint:"Scroll sideways to inspect the callouts.",
   inCredit:"Annotated Look Inside visual made from the author's actual page 61.",inOpen:"Open this book's audio page"},
- ar:{books:"الكتب",how:"إزاي تسمع",about:"عني",kicker:"مؤلف · صيدلي · خريج الأزهر",browse:"تصفّح الكتب",amzAuthor:"كتبي على أمازون",
+ ar:{books:"الكتب",how:"إزاي تسمع",about:"عني",kicker:"مؤلف · صيدلي · خريج الأزهر",browse:"تصفّح الكتب",amzAuthor:"كتبي على أمازون",authorAmazon:"الكتب على أمازون",payhipBrowse:"تصفّح على Payhip",payhipNote:"قد لا يكون الدفع عبر Payhip متاحًا حاليًا.",authorJump:"عن المؤلف",
   howTitle:"إزاي تشغّل الصوتيات",s1:"دوّر على كود QR",s1p:"الكتب اللي ليها صوتيات فيها كود QR مطبوع جوّه.",s2:"امسحه بكاميرا الموبايل",s2p:"هيفتح صفحة الكتاب هنا على طول، من غير ما تنزّل أي تطبيق.",s3:"اسمع وكرّر",s3p:"بطّئ الصوت لـ 0.75× وانت بتتعلم، وبعدين رجّعه لسرعته.",
   shelf:"الكتب",all:"الكل",tracks:function(n){return n+" مقطع صوتي"},noAudio:"الصوتيات قريبًا",
   buy:"اشتريه من أمازون",sample:"اقرأ عينة مجانية",back:"كل الكتب",listen:"الصوتيات",playAll:"تشغيل الكل",speed:"السرعة",aboutTitle:"عن المؤلف",contactTitle:"تواصل معايا",contactP:"عندك سؤال عن كتاب أو الصوتيات أو طلب كميات؟ ابعتلي على الإيميل:",copy:"انسخ الإيميل",copied:"اتنسخ",scanHint:"امسح · اسمع",notFound:"الكتاب ده مش موجود دلوقتي.",onYT:"افتح على YouTube",phr:"افتح العبارات بالصوت",phrPill:"صوت لكل عبارة",phrNote:"كل عبارة مصرية في الكتاب، فصل بفصل، بالسرعة العادية وببطء.",bookN:"كتاب",loadErr:"الصفحة ما حمّلتش. اتأكد من النت وحدّث الصفحة.",egyptK:"من قلب مصر",egyptT:"مصر اللي بنسمع عنها في الدروس",creditNote:"الصور من ويكيميديا كومنز، متاحة لإعادة الاستخدام مع ذكر المصدر.",
@@ -137,7 +137,7 @@ function bmPaintInside(){
 
 function render(){
   var id=currentBook();applyLang();
-  var html=headerHTML()+'<main>'+(id?bookHTML(id):homeHTML())+'</main>'+aboutHTML()+'<footer><div class="wrap">© '+new Date().getFullYear()+' '+esc(S.site.name)+'</div></footer>';
+  var html=headerHTML()+'<main>'+(id?bookHTML(id):homeHTML())+'</main>'+aboutHTML(id)+'<footer><div class="wrap">© '+new Date().getFullYear()+' '+esc(S.site.name)+'</div></footer>';
   app.innerHTML=html;
   wire(id);
   document.title=id&&findBook(id)?findBook(id).title+" · "+S.site.name:"Basem Madian Books";
@@ -150,7 +150,7 @@ function headerHTML(){
 function homeHTML(){
   var feat=S.books[0];
   var s='<div class="bm-home">';
-  s+='<section class="hero"><div class="wrap"><div><div class="label">'+t("kicker")+'</div><h1>'+esc(lang==="ar"?S.site.tagline_ar:S.site.tagline_en)+'</h1><p class="sub">'+esc(lang==="ar"?S.site.intro_ar:S.site.intro_en)+'</p><div class="ctas"><a class="btn btn-primary" href="#books">'+t("browse")+'</a>'+(S.site.amazonAuthor?'<a class="btn btn-ghost" href="'+esc(S.site.amazonAuthor)+'" target="_blank" rel="noopener">'+t("amzAuthor")+' ↗</a>':'')+'</div></div>';
+  s+='<section class="hero"><div class="wrap"><div><div class="label">'+t("kicker")+'</div><h1>'+esc(lang==="ar"?S.site.tagline_ar:S.site.tagline_en)+'</h1><p class="sub">'+esc(lang==="ar"?S.site.intro_ar:S.site.intro_en)+'</p><div class="ctas"><a class="btn btn-primary" href="#books">'+t("browse")+'</a>'+(S.site.amazonAuthor?'<a class="btn btn-ghost" href="'+esc(S.site.amazonAuthor)+'" target="_blank" rel="noopener">'+t("amzAuthor")+' ↗</a>':'')+'<a class="bm-author-jump" href="#about">'+t("authorJump")+'</a></div></div>';
   if(feat)s+='<div class="stage">'+coverHTML(feat)+'<div class="qr-tag"><span class="qrmini"></span><span>'+t("scanHint")+'</span></div>'+waveHTML()+'</div>';
   s+='</div></section>';
   s+='<section class="bm-egypt" aria-labelledby="egyptTitle"><div class="wrap"><div class="bm-eyebrow">'+t("egyptK")+'</div><h2 id="egyptTitle">'+t("egyptT")+'</h2><div class="bm-strip">'+LM.map(function(l){return'<figure class="bm-shot"><img src="'+l[0]+'" alt="'+esc(l[1])+'" loading="lazy"><figcaption><strong>'+esc(l[1])+'</strong><small>'+esc(l[2])+'</small></figcaption></figure>'}).join("")+'</div><div class="bm-credit-note">'+esc(t("creditNote"))+'</div></div></section>';
@@ -190,8 +190,14 @@ function bookHTML(id){
   s+='</div></div></div></section>';
   return s;
 }
-function aboutHTML(){
-  return'<section class="about" id="about"><div class="wrap"><div><div class="label">'+t("about")+'</div><h2 style="margin:8px 0 14px">'+t("aboutTitle")+'</h2><p>'+esc(isDE()?DE.bio:(lang==="ar"?S.site.bio_ar:S.site.bio_en))+'</p></div><div class="contact" id="contact"><h3 style="font-size:20px;margin-bottom:8px">'+t("contactTitle")+'</h3><p style="margin:0 0 10px;color:var(--muted)">'+t("contactP")+'</p><p class="em" id="emailTxt">'+esc(S.site.email)+'</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-ghost btn-sm" id="copyEmail" type="button">'+t("copy")+'</button><a class="btn btn-ghost btn-sm" href="mailto:'+esc(S.site.email)+'">✉</a></div></div></div></section>';
+function authorProfileHTML(a){
+  var ar=lang==="ar",name=ar?a.name_ar:S.site.name;
+  return '<div class="bm-author-card"><img class="bm-author-portrait" src="'+esc(a.portr)+'" alt="'+esc(name)+'" width="453" height="650"><div class="bm-author-copy"><div class="bm-author-kicker">'+t("aboutTitle")+'</div><h2 id="bm-author-name">'+esc(name)+'</h2><p>'+esc(ar?a.bio_ar:a.bio_en)+'</p><div class="bm-author-links">'+(S.site.amazonAuthor?'<a class="btn bm-author-amazon" href="'+esc(S.site.amazonAuthor)+'" target="_blank" rel="noopener">'+t("authorAmazon")+' <span class="bm-author-ext" aria-hidden="true">↗</span></a>':'')+(a.payhip?'<a class="btn bm-author-payhip" href="'+esc(a.payhip)+'" target="_blank" rel="noopener" aria-describedby="bm-payhip-note">'+t("payhipBrowse")+' <span class="bm-author-ext" aria-hidden="true">↗</span></a>':'')+'</div>'+(a.payhip?'<p class="bm-author-note" id="bm-payhip-note">'+t("payhipNote")+'</p>':'')+'</div></div>';
+}
+function aboutHTML(id){
+  var a=!id&&S.site.authorProfile;
+  var author=a?authorProfileHTML(a):'<div><div class="label">'+t("about")+'</div><h2 style="margin:8px 0 14px">'+t("aboutTitle")+'</h2><p>'+esc(isDE()?DE.bio:(lang==="ar"?S.site.bio_ar:S.site.bio_en))+'</p></div>';
+  return '<section class="about'+(a?' bm-author-about':'')+'" id="about"'+(a?' aria-labelledby="bm-author-name"':'')+'><div class="wrap">'+author+'<div class="contact" id="contact"><h3 style="font-size:20px;margin-bottom:8px">'+t("contactTitle")+'</h3><p style="margin:0 0 10px;color:var(--muted)">'+t("contactP")+'</p><p class="em" id="emailTxt">'+esc(S.site.email)+'</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-ghost btn-sm" id="copyEmail" type="button">'+t("copy")+'</button><a class="btn btn-ghost btn-sm" href="mailto:'+esc(S.site.email)+'">✉</a></div></div></div></section>';
 }
 function wire(id){
   var lb=document.getElementById("langBtn");if(lb)lb.onclick=function(){lang=lang==="ar"?"en":"ar";try{localStorage.setItem("bm-lang",lang)}catch(e){}applyLang();render();renderPlayer()};

@@ -8,6 +8,13 @@
   "tagline_ar": "اسمع العربي اللي في كل صفحة.",
   "intro_en": "Free audio for my books. Scan the QR code inside your book, press play, and practise the pronunciation at your own speed.",
   "intro_ar": "صوتيات مجانية لكتبي. امسح كود QR اللي جوه الكتاب، دوس تشغيل، واتدرّب على النطق بالسرعة اللي تناسبك.",
+    "authorProfile": {
+      "name_ar": "باسم الجيوشي مدين",
+      "bio_en": "An Egyptian author and pharmacist working in Saudi Arabia, Basem writes books on Arabic and the Egyptian dialect, reflecting his love of both.",
+      "bio_ar": "كاتب وصيدلي مصري يعمل في السعودية. له مؤلفات في اللغة العربية واللهجة المصرية تعكس شغفه بهما.",
+      "portr": "assets/author-portrait.webp",
+      "payhip": "https://payhip.com/speakegyptianarabic"
+    },
   "bio_en": "I'm Basem Elguoshy Madian, a licensed community pharmacist and a graduate of Al-Azhar University. I write practical books for learners of Arabic and Egyptian Arabic, guides for Hajj and Umrah pilgrims, and workbooks and puzzle books.\n\nThe audio on this site is made for the books, so you can listen to the words and dialogues while you read.",
   "bio_ar": "أنا باسم الجوشي مدين، صيدلي وخريج جامعة الأزهر. بكتب كتب عملية لتعليم العربية واللهجة المصرية، وأدلة للحج والعمرة، وكراسات تمارين وألغاز.\n\nالصوتيات اللي هنا معمولة مخصوص للكتب، علشان تسمع الكلمات والحوارات وإنت بتقرا."
  },
