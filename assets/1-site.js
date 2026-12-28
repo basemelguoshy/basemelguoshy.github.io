@@ -55,7 +55,7 @@ function fmt(sec){if(!isFinite(sec))return"0:00";sec=Math.floor(sec);return Math
 function findBook(id){for(var i=0;i<S.books.length;i++)if(S.books[i].id===id)return S.books[i];return null}
 function toast(msg){var x=el('<div class="toast" role="status">'+esc(msg)+'</div>');document.body.appendChild(x);setTimeout(function(){x.remove()},2600)}
 function desc(b){if(isDE())return b.desc_en||"";return(lang==="ar"?(b.desc_ar||b.desc_en):(b.desc_en||b.desc_ar))||""}
-function seriesList(){var m=[];S.books.forEach(function(b){if(b.series&&m.indexOf(b.series)<0)m.push(b.series)});return m}
+function seriesList(){var m=[];S.books.forEach(function(b){if(b.hidden)return;if(b.series&&m.indexOf(b.series)<0)m.push(b.series)});return m}
 function coverHTML(b){
   var c=esc(b.color||"#1F3A93");
   if(b.cover)return'<div class="cover" style="--c:'+c+'"><img src="'+esc(b.cover)+'" alt="'+esc(b.title)+'" loading="lazy" style="object-fit:'+(b.coverFit||"cover")+'"></div>';
@@ -87,7 +87,7 @@ function bmRow(b){return'<a class="bm-book" href="?b='+encodeURIComponent(b.id)+
 function bmSearching(){return bmNorm(hq).trim()!==""||haOnly}
 function bmResults(){
   var toks=bmNorm(hq).split(/\s+/).filter(Boolean);
-  return S.books.filter(function(b){return(!haOnly||(b.tracks||[]).some(playable)||b.phrases)&&toks.every(function(x){return bmNorm(b.title+" "+(b.series||"")+" "+b.id).indexOf(x)>=0})});
+  return S.books.filter(function(b){return!b.hidden&&(!haOnly||(b.tracks||[]).some(playable)||b.phrases)&&toks.every(function(x){return bmNorm(b.title+" "+(b.series||"")+" "+b.id).indexOf(x)>=0})});
 }
 function findHTML(){
   var s='<section class="bm-find" aria-labelledby="findTitle"><div class="bm-eyebrow">'+t("findK")+'</div><h2 id="findTitle">'+t("findT")+'</h2>';
@@ -102,7 +102,7 @@ function bmPaintResults(){
     c.textContent=t("quickL");
     var ids=["egyptian-arabic-unlocked","egyptian-conversation-workbook","parle-egyptien"];
     var feat=ids.map(function(i){return findBook(i)}).filter(Boolean);
-    if(feat.length<3)feat=S.books.filter(function(b){return(b.tracks||[]).some(playable)}).slice(0,3);
+    if(feat.length<3)feat=S.books.filter(function(b){return!b.hidden&&(b.tracks||[]).some(playable)}).slice(0,3);
     r.innerHTML='<div class="bm-quicklinks">'+feat.map(function(b){return'<a class="bm-featured" href="?b='+encodeURIComponent(b.id)+'">'+bmThumb(b,true)+'<span class="bm-featured-copy"><strong>'+esc(b.title)+'</strong><small>'+bmAudioLine(b)+'</small></span></a>'}).join("")+'</div>';
     return;
   }
@@ -160,7 +160,7 @@ function homeHTML(){
   var ser=seriesList();
   s+='<section class="shelf" id="books"><div class="wrap"><div class="shelf-head"><h2>'+t("shelf")+'</h2></div>';
   if(ser.length>1)s+='<div class="chips"><button class="chip" data-f="" aria-pressed="'+(filter===""?"true":"false")+'">'+t("all")+'</button>'+ser.map(function(x){return'<button class="chip" data-f="'+esc(x)+'" aria-pressed="'+(filter===x?"true":"false")+'">'+esc(x)+'</button>'}).join("")+'</div>';
-  s+='<div class="grid">'+S.books.filter(function(b){return!filter||b.series===filter}).map(function(b){
+  s+='<div class="grid">'+S.books.filter(function(b){return!b.hidden&&(!filter||b.series===filter)}).map(function(b){
     var n=(b.tracks||[]).filter(playable).length;
     return'<a class="card" href="?b='+encodeURIComponent(b.id)+'">'+coverHTML(b)+'<h3>'+esc(b.title)+'</h3><div class="meta">'+(n?'<span class="pill">♪ '+esc(t("tracks")(n))+'</span>':b.phrases?'<span class="pill">♪ '+t("phrPill")+'</span>':'<span class="pill none">'+t("noAudio")+'</span>')+'</div></a>'}).join("")+'</div></div></section>';
   s+='</div>';
