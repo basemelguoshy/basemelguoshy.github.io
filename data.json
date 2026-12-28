@@ -13,8 +13,7 @@
       "bio_en": "An Egyptian author and pharmacist working in Saudi Arabia, Basem writes books on Arabic and the Egyptian dialect, reflecting his love of both.",
       "bio_ar": "كاتب وصيدلي مصري يعمل في السعودية. له مؤلفات في اللغة العربية واللهجة المصرية تعكس شغفه بهما.",
       "portr": "assets/author-portrait.webp",
-      "payhip": "https://payhip.com/speakegyptianarabic",
-   "gumroad": "https://basemelguoshy.gumroad.com"
+      "payhip": "https://payhip.com/speakegyptianarabic"
     },
   "bio_en": "I'm Basem Elguoshy Madian, a licensed community pharmacist and a graduate of Al-Azhar University. I write practical books for learners of Arabic and Egyptian Arabic, guides for Hajj and Umrah pilgrims, and workbooks and puzzle books.\n\nThe audio on this site is made for the books, so you can listen to the words and dialogues while you read.",
   "bio_ar": "أنا باسم الجوشي مدين، صيدلي وخريج جامعة الأزهر. بكتب كتب عملية لتعليم العربية واللهجة المصرية، وأدلة للحج والعمرة، وكراسات تمارين وألغاز.\n\nالصوتيات اللي هنا معمولة مخصوص للكتب، علشان تسمع الكلمات والحوارات وإنت بتقرا."
@@ -27,13 +26,10 @@
       "series": "",
       "num": "",
       "color": "#1f6f6b",
-      "amazon": "https://www.amazon.com/dp/B0HXQS5WFP",
-      "payhip": "https://payhip.com/b/tLXcz",
-      "gumroad": "https://basemelguoshy.gumroad.com/l/egyptian-arabic-workbook-a1",
+      "amazon": "",
       "desc_en": "An interactive Egyptian Arabic workbook for English-speaking beginners: 25 units and 5 review tests, with a recording for every listening exercise and dialogue.",
       "desc_ar": "كتاب تمارين تفاعلي للعامية المصرية للمبتدئين المتحدثين بالإنجليزية: 25 وحدة و5 مراجعات، ولكل تمرين استماع وحوار مقطع صوتي.",
-      "cover": "covers/egyptian-workbook-cover.jpg",
-      "coverFit": "contain",
+      "cover": "",
       "sample": null,
       "audioPage": "egyptian-workbook/",
       "youtube": "",
@@ -557,12 +553,10 @@
       "series": "",
       "num": "",
       "color": "#396959",
-      "amazon": "https://www.amazon.com/dp/B0HXXHXJSJ",
-      "gumroad": "https://basemelguoshy.gumroad.com/l/ADayinCairo",
+      "amazon": "",
       "desc_en": "Work through 16 missions and four checkpoints in Egyptian Arabic. Listen to the calls, read the clues, and decide what to do next.",
       "desc_ar": "١٦ مهمة و٤ نقاط مراجعة لتعلّم اللهجة المصرية. اسمع المكالمات، واقرأ الأدلة، وقرّر هتعمل إيه.",
-      "cover": "covers/a-day-in-cairo-cover.jpg",
-      "coverFit": "contain",
+      "cover": "",
       "sample": null,
       "audioPage": "a-day-in-cairo/",
       "youtube": "",
@@ -4008,6 +4002,444 @@
     }
    ],
    "youtube": ""
-  }
+  },
+    {
+      "id": "essential-arabic-healthcare-1",
+      "title": "Essential Arabic for Healthcare",
+      "subtitle": "Book 1 · Arabic at the Bedside · Level A1",
+      "series": "Essential Arabic for Healthcare",
+      "num": "1",
+      "color": "#1f5f8b",
+      "amazon": "",
+      "desc_en": "Audio for the ten units of Book 1 (Arabic at the Bedside): key vocabulary, useful expressions, dialogues and drills, with a dialogue practice in every unit. Scan the QR code at the start of a unit to open that unit's tracks.",
+      "desc_ar": "صوتيات الوحدات العشر من الكتاب الأول (العربي على سرير المريض): كلمات أساسية، تعبيرات مفيدة، حوارات وتدريبات، وفي كل وحدة تمرين حوار. امسح كود QR اللي في أول الوحدة عشان تفتح تراكاتها.",
+      "cover": "",
+      "sample": null,
+      "audioPage": "",
+      "youtube": "",
+      "hidden": true,
+      "tracks": [
+        {
+          "id": "u01",
+          "title": "Track 01-01 · Vocabulary",
+          "file": "audio/essential-arabic-healthcare-1/01-01_vocabulary.mp3",
+          "dur": 242
+        },
+        {
+          "id": "u01-02",
+          "title": "Track 01-02 · Useful expressions",
+          "file": "audio/essential-arabic-healthcare-1/01-02_useful-expressions.mp3",
+          "dur": 186
+        },
+        {
+          "id": "u01-03",
+          "title": "Track 01-03 · Dialogue 1: At reception",
+          "file": "audio/essential-arabic-healthcare-1/01-03_dialogue-1-at-reception.mp3",
+          "dur": 19
+        },
+        {
+          "id": "u01-04",
+          "title": "Track 01-04 · Dialogue 2: The doctor introduces himself",
+          "file": "audio/essential-arabic-healthcare-1/01-04_dialogue-2-the-doctor-introduces-himself.mp3",
+          "dur": 22
+        },
+        {
+          "id": "u01-05",
+          "title": "Track 01-05 · Dialogue 3: Two colleagues",
+          "file": "audio/essential-arabic-healthcare-1/01-05_dialogue-3-two-colleagues.mp3",
+          "dur": 22
+        },
+        {
+          "id": "u01-06",
+          "title": "Track 01-06 · Dialogue practice",
+          "file": "audio/essential-arabic-healthcare-1/01-06_dialogue-practice.mp3",
+          "dur": 46
+        },
+        {
+          "id": "u01-07",
+          "title": "Track 01-07 · Pronunciation drill",
+          "file": "audio/essential-arabic-healthcare-1/01-07_pronunciation-drill.mp3",
+          "dur": 179
+        },
+        {
+          "id": "u02",
+          "title": "Track 02-01 · Key vocabulary",
+          "file": "audio/essential-arabic-healthcare-1/02-01_key-vocabulary.mp3",
+          "dur": 225
+        },
+        {
+          "id": "u02-02",
+          "title": "Track 02-02 · Useful expressions",
+          "file": "audio/essential-arabic-healthcare-1/02-02_useful-expressions.mp3",
+          "dur": 138
+        },
+        {
+          "id": "u02-03",
+          "title": "Track 02-03 · Dialogue 1: At the information desk",
+          "file": "audio/essential-arabic-healthcare-1/02-03_dialogue-1-at-the-information-desk.mp3",
+          "dur": 24
+        },
+        {
+          "id": "u02-04",
+          "title": "Track 02-04 · Dialogue 2: Two colleagues in the corridor",
+          "file": "audio/essential-arabic-healthcare-1/02-04_dialogue-2-two-colleagues-in-the-corridor.mp3",
+          "dur": 25
+        },
+        {
+          "id": "u02-05",
+          "title": "Track 02-05 · Dialogue 3: A patient asks the way",
+          "file": "audio/essential-arabic-healthcare-1/02-05_dialogue-3-a-patient-asks-the-way.mp3",
+          "dur": 46
+        },
+        {
+          "id": "u02-06",
+          "title": "Track 02-06 · Dialogue practice",
+          "file": "audio/essential-arabic-healthcare-1/02-06_dialogue-practice.mp3",
+          "dur": 35
+        },
+        {
+          "id": "u02-07",
+          "title": "Track 02-07 · Pronunciation drill",
+          "file": "audio/essential-arabic-healthcare-1/02-07_pronunciation-drill.mp3",
+          "dur": 147
+        },
+        {
+          "id": "u03",
+          "title": "Track 03-01 · Key vocabulary",
+          "file": "audio/essential-arabic-healthcare-1/03-01_key-vocabulary.mp3",
+          "dur": 164
+        },
+        {
+          "id": "u03-02",
+          "title": "Track 03-02 · Useful expressions",
+          "file": "audio/essential-arabic-healthcare-1/03-02_useful-expressions.mp3",
+          "dur": 136
+        },
+        {
+          "id": "u03-03",
+          "title": "Track 03-03 · Dialogue 1: Booking an appointment",
+          "file": "audio/essential-arabic-healthcare-1/03-03_dialogue-1-booking-an-appointment.mp3",
+          "dur": 21
+        },
+        {
+          "id": "u03-04",
+          "title": "Track 03-04 · Dialogue 2: Two colleagues and the rota",
+          "file": "audio/essential-arabic-healthcare-1/03-04_dialogue-2-two-colleagues-and-the-rota.mp3",
+          "dur": 21
+        },
+        {
+          "id": "u03-05",
+          "title": "Track 03-05 · Dialogue 3: Changing an appointment",
+          "file": "audio/essential-arabic-healthcare-1/03-05_dialogue-3-changing-an-appointment.mp3",
+          "dur": 63
+        },
+        {
+          "id": "u03-06",
+          "title": "Track 03-06 · Dialogue practice",
+          "file": "audio/essential-arabic-healthcare-1/03-06_dialogue-practice.mp3",
+          "dur": 33
+        },
+        {
+          "id": "u03-07",
+          "title": "Track 03-07 · Number drill",
+          "file": "audio/essential-arabic-healthcare-1/03-07_number-drill.mp3",
+          "dur": 60
+        },
+        {
+          "id": "u04",
+          "title": "Track 04-01 · Key vocabulary",
+          "file": "audio/essential-arabic-healthcare-1/04-01_key-vocabulary.mp3",
+          "dur": 188
+        },
+        {
+          "id": "u04-02",
+          "title": "Track 04-02 · Useful expressions",
+          "file": "audio/essential-arabic-healthcare-1/04-02_useful-expressions.mp3",
+          "dur": 125
+        },
+        {
+          "id": "u04-03",
+          "title": "Track 04-03 · Dialogue 1: At the triage desk",
+          "file": "audio/essential-arabic-healthcare-1/04-03_dialogue-1-at-the-triage-desk.mp3",
+          "dur": 21
+        },
+        {
+          "id": "u04-04",
+          "title": "Track 04-04 · Dialogue 2: In the pharmacy",
+          "file": "audio/essential-arabic-healthcare-1/04-04_dialogue-2-in-the-pharmacy.mp3",
+          "dur": 18
+        },
+        {
+          "id": "u04-05",
+          "title": "Track 04-05 · Dialogue 3: The doctor s room",
+          "file": "audio/essential-arabic-healthcare-1/04-05_dialogue-3-the-doctor-s-room.mp3",
+          "dur": 49
+        },
+        {
+          "id": "u04-06",
+          "title": "Track 04-06 · Dialogue practice",
+          "file": "audio/essential-arabic-healthcare-1/04-06_dialogue-practice.mp3",
+          "dur": 32
+        },
+        {
+          "id": "u04-07",
+          "title": "Track 04-07 · Pain and duration drill",
+          "file": "audio/essential-arabic-healthcare-1/04-07_pain-and-duration-drill.mp3",
+          "dur": 52
+        },
+        {
+          "id": "u05",
+          "title": "Track 05-01 · Key vocabulary",
+          "file": "audio/essential-arabic-healthcare-1/05-01_key-vocabulary.mp3",
+          "dur": 171
+        },
+        {
+          "id": "u05-02",
+          "title": "Track 05-02 · Useful expressions",
+          "file": "audio/essential-arabic-healthcare-1/05-02_useful-expressions.mp3",
+          "dur": 140
+        },
+        {
+          "id": "u05-03",
+          "title": "Track 05-03 · Dialogue 1: In the pharmacy",
+          "file": "audio/essential-arabic-healthcare-1/05-03_dialogue-1-in-the-pharmacy.mp3",
+          "dur": 32
+        },
+        {
+          "id": "u05-04",
+          "title": "Track 05-04 · Dialogue 2: The doctor explains an antibiotic",
+          "file": "audio/essential-arabic-healthcare-1/05-04_dialogue-2-the-doctor-explains-an-antibiotic.mp3",
+          "dur": 29
+        },
+        {
+          "id": "u05-05",
+          "title": "Track 05-05 · Dialogue 3: The nurse explains an inhaler",
+          "file": "audio/essential-arabic-healthcare-1/05-05_dialogue-3-the-nurse-explains-an-inhaler.mp3",
+          "dur": 67
+        },
+        {
+          "id": "u05-06",
+          "title": "Track 05-06 · Dialogue practice",
+          "file": "audio/essential-arabic-healthcare-1/05-06_dialogue-practice.mp3",
+          "dur": 46
+        },
+        {
+          "id": "u05-07",
+          "title": "Track 05-07 · Dose and frequency drill",
+          "file": "audio/essential-arabic-healthcare-1/05-07_dose-and-frequency-drill.mp3",
+          "dur": 55
+        },
+        {
+          "id": "u06",
+          "title": "Track 06-01 · Key vocabulary",
+          "file": "audio/essential-arabic-healthcare-1/06-01_key-vocabulary.mp3",
+          "dur": 170
+        },
+        {
+          "id": "u06-02",
+          "title": "Track 06-02 · Useful expressions",
+          "file": "audio/essential-arabic-healthcare-1/06-02_useful-expressions.mp3",
+          "dur": 134
+        },
+        {
+          "id": "u06-03",
+          "title": "Track 06-03 · Dialogue 1: Discharge instructions",
+          "file": "audio/essential-arabic-healthcare-1/06-03_dialogue-1-discharge-instructions.mp3",
+          "dur": 33
+        },
+        {
+          "id": "u06-04",
+          "title": "Track 06-04 · Dialogue 2: A referral and an appointment",
+          "file": "audio/essential-arabic-healthcare-1/06-04_dialogue-2-a-referral-and-an-appointment.mp3",
+          "dur": 40
+        },
+        {
+          "id": "u06-05",
+          "title": "Track 06-05 · Dialogue 3: A follow up call",
+          "file": "audio/essential-arabic-healthcare-1/06-05_dialogue-3-a-follow-up-call.mp3",
+          "dur": 97
+        },
+        {
+          "id": "u06-06",
+          "title": "Track 06-06 · Dialogue practice",
+          "file": "audio/essential-arabic-healthcare-1/06-06_dialogue-practice.mp3",
+          "dur": 44
+        },
+        {
+          "id": "u06-07",
+          "title": "Track 06-07 · Instruction and follow up drill",
+          "file": "audio/essential-arabic-healthcare-1/06-07_instruction-and-follow-up-drill.mp3",
+          "dur": 54
+        },
+        {
+          "id": "u07",
+          "title": "Track 07-01 · Key vocabulary",
+          "file": "audio/essential-arabic-healthcare-1/07-01_key-vocabulary.mp3",
+          "dur": 163
+        },
+        {
+          "id": "u07-02",
+          "title": "Track 07-02 · Useful expressions",
+          "file": "audio/essential-arabic-healthcare-1/07-02_useful-expressions.mp3",
+          "dur": 155
+        },
+        {
+          "id": "u07-03",
+          "title": "Track 07-03 · Dialogue 1: Consent for an operation",
+          "file": "audio/essential-arabic-healthcare-1/07-03_dialogue-1-consent-for-an-operation.mp3",
+          "dur": 33
+        },
+        {
+          "id": "u07-04",
+          "title": "Track 07-04 · Dialogue 2: Who signs",
+          "file": "audio/essential-arabic-healthcare-1/07-04_dialogue-2-who-signs.mp3",
+          "dur": 33
+        },
+        {
+          "id": "u07-05",
+          "title": "Track 07-05 · Dialogue 3: The son who wants the result",
+          "file": "audio/essential-arabic-healthcare-1/07-05_dialogue-3-the-son-who-wants-the-result.mp3",
+          "dur": 85
+        },
+        {
+          "id": "u07-06",
+          "title": "Track 07-06 · Dialogue practice",
+          "file": "audio/essential-arabic-healthcare-1/07-06_dialogue-practice.mp3",
+          "dur": 47
+        },
+        {
+          "id": "u07-07",
+          "title": "Track 07-07 · Consent drill",
+          "file": "audio/essential-arabic-healthcare-1/07-07_consent-drill.mp3",
+          "dur": 71
+        },
+        {
+          "id": "u08",
+          "title": "Track 08-01 · Key vocabulary",
+          "file": "audio/essential-arabic-healthcare-1/08-01_key-vocabulary.mp3",
+          "dur": 180
+        },
+        {
+          "id": "u08-02",
+          "title": "Track 08-02 · Useful expressions",
+          "file": "audio/essential-arabic-healthcare-1/08-02_useful-expressions.mp3",
+          "dur": 149
+        },
+        {
+          "id": "u08-03",
+          "title": "Track 08-03 · Dialogue 1: At the counter",
+          "file": "audio/essential-arabic-healthcare-1/08-03_dialogue-1-at-the-counter.mp3",
+          "dur": 33
+        },
+        {
+          "id": "u08-04",
+          "title": "Track 08-04 · Dialogue 2: Not in stock",
+          "file": "audio/essential-arabic-healthcare-1/08-04_dialogue-2-not-in-stock.mp3",
+          "dur": 38
+        },
+        {
+          "id": "u08-05",
+          "title": "Track 08-05 · Dialogue 3: A refill by telephone",
+          "file": "audio/essential-arabic-healthcare-1/08-05_dialogue-3-a-refill-by-telephone.mp3",
+          "dur": 93
+        },
+        {
+          "id": "u08-06",
+          "title": "Track 08-06 · Dialogue practice",
+          "file": "audio/essential-arabic-healthcare-1/08-06_dialogue-practice.mp3",
+          "dur": 47
+        },
+        {
+          "id": "u08-07",
+          "title": "Track 08-07 · Counter drill",
+          "file": "audio/essential-arabic-healthcare-1/08-07_counter-drill.mp3",
+          "dur": 75
+        },
+        {
+          "id": "u09",
+          "title": "Track 09-01 · Key vocabulary",
+          "file": "audio/essential-arabic-healthcare-1/09-01_key-vocabulary.mp3",
+          "dur": 165
+        },
+        {
+          "id": "u09-02",
+          "title": "Track 09-02 · Useful expressions",
+          "file": "audio/essential-arabic-healthcare-1/09-02_useful-expressions.mp3",
+          "dur": 124
+        },
+        {
+          "id": "u09-03",
+          "title": "Track 09-03 · Dialogue 1: The handover at the desk",
+          "file": "audio/essential-arabic-healthcare-1/09-03_dialogue-1-the-handover-at-the-desk.mp3",
+          "dur": 31
+        },
+        {
+          "id": "u09-04",
+          "title": "Track 09-04 · Dialogue 2: On the round at the bedside",
+          "file": "audio/essential-arabic-healthcare-1/09-04_dialogue-2-on-the-round-at-the-bedside.mp3",
+          "dur": 30
+        },
+        {
+          "id": "u09-05",
+          "title": "Track 09-05 · Dialogue 3: A handover by telephone",
+          "file": "audio/essential-arabic-healthcare-1/09-05_dialogue-3-a-handover-by-telephone.mp3",
+          "dur": 75
+        },
+        {
+          "id": "u09-06",
+          "title": "Track 09-06 · Dialogue practice",
+          "file": "audio/essential-arabic-healthcare-1/09-06_dialogue-practice.mp3",
+          "dur": 45
+        },
+        {
+          "id": "u09-07",
+          "title": "Track 09-07 · Ward drill",
+          "file": "audio/essential-arabic-healthcare-1/09-07_ward-drill.mp3",
+          "dur": 74
+        },
+        {
+          "id": "u10",
+          "title": "Track 10-01 · Key vocabulary",
+          "file": "audio/essential-arabic-healthcare-1/10-01_key-vocabulary.mp3",
+          "dur": 167
+        },
+        {
+          "id": "u10-02",
+          "title": "Track 10-02 · Useful expressions",
+          "file": "audio/essential-arabic-healthcare-1/10-02_useful-expressions.mp3",
+          "dur": 141
+        },
+        {
+          "id": "u10-03",
+          "title": "Track 10-03 · Dialogue 1: At reception for admission",
+          "file": "audio/essential-arabic-healthcare-1/10-03_dialogue-1-at-reception-for-admission.mp3",
+          "dur": 33
+        },
+        {
+          "id": "u10-04",
+          "title": "Track 10-04 · Dialogue 2: The discharge talk at the bed",
+          "file": "audio/essential-arabic-healthcare-1/10-04_dialogue-2-the-discharge-talk-at-the-bed.mp3",
+          "dur": 35
+        },
+        {
+          "id": "u10-05",
+          "title": "Track 10-05 · Dialogue 3: The bill and goodbye",
+          "file": "audio/essential-arabic-healthcare-1/10-05_dialogue-3-the-bill-and-goodbye.mp3",
+          "dur": 94
+        },
+        {
+          "id": "u10-06",
+          "title": "Track 10-06 · Dialogue practice",
+          "file": "audio/essential-arabic-healthcare-1/10-06_dialogue-practice.mp3",
+          "dur": 44
+        },
+        {
+          "id": "u10-07",
+          "title": "Track 10-07 · Discharge drill",
+          "file": "audio/essential-arabic-healthcare-1/10-07_discharge-drill.mp3",
+          "dur": 71
+        }
+      ]
+    }
  ]
 }
