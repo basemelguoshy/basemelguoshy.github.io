@@ -200,6 +200,30 @@
                    "title": "Chapitre 7 – Argent, banque et change (dialogues en arabe standard)",
                    "file": "audio/arabe-premier-voyage/ch07_dialogue_standard.mp3",
                    "dur": 65
+             },
+             {
+                   "id": "ch08",
+                   "title": "Chapitre 8 – Visites, monuments et mosquées",
+                   "file": "audio/arabe-premier-voyage/ch08_normale.mp3",
+                   "dur": 122
+             },
+             {
+                   "id": "ch08-lent",
+                   "title": "Chapitre 8 – Visites, monuments et mosquées (lent)",
+                   "file": "audio/arabe-premier-voyage/ch08_lent.mp3",
+                   "dur": 141
+             },
+             {
+                   "id": "ch08-dialogue",
+                   "title": "Chapitre 8 – Visites, monuments et mosquées (dialogues en égyptien)",
+                   "file": "audio/arabe-premier-voyage/ch08_dialogue.mp3",
+                   "dur": 59
+             },
+             {
+                   "id": "ch08-dialogue-standard",
+                   "title": "Chapitre 8 – Visites, monuments et mosquées (dialogues en arabe standard)",
+                   "file": "audio/arabe-premier-voyage/ch08_dialogue_standard.mp3",
+                   "dur": 75
              }
         ],
         "phrases": null,
