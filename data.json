@@ -176,6 +176,30 @@
                    "title": "Chapitre 6 – Shopping et marchandage (dialogues en arabe standard)",
                    "file": "audio/arabe-premier-voyage/ch06_dialogue_standard.mp3",
                    "dur": 73
+             },
+             {
+                   "id": "ch07",
+                   "title": "Chapitre 7 – Argent, banque et change",
+                   "file": "audio/arabe-premier-voyage/ch07_normale.mp3",
+                   "dur": 114
+             },
+             {
+                   "id": "ch07-lent",
+                   "title": "Chapitre 7 – Argent, banque et change (lent)",
+                   "file": "audio/arabe-premier-voyage/ch07_lent.mp3",
+                   "dur": 130
+             },
+             {
+                   "id": "ch07-dialogue",
+                   "title": "Chapitre 7 – Argent, banque et change (dialogues en égyptien)",
+                   "file": "audio/arabe-premier-voyage/ch07_dialogue.mp3",
+                   "dur": 54
+             },
+             {
+                   "id": "ch07-dialogue-standard",
+                   "title": "Chapitre 7 – Argent, banque et change (dialogues en arabe standard)",
+                   "file": "audio/arabe-premier-voyage/ch07_dialogue_standard.mp3",
+                   "dur": 65
              }
         ],
         "phrases": null,
