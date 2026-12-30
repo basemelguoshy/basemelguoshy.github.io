@@ -104,6 +104,30 @@
                    "title": "Chapitre 3 – Taxi, métro et déplacements (dialogues en arabe standard)",
                    "file": "audio/arabe-premier-voyage/ch03_dialogue_standard.mp3",
                    "dur": 72
+             },
+             {
+                   "id": "ch04",
+                   "title": "Chapitre 4 – À l’hôtel",
+                   "file": "audio/arabe-premier-voyage/ch04_normale.mp3",
+                   "dur": 124
+             },
+             {
+                   "id": "ch04-lent",
+                   "title": "Chapitre 4 – À l’hôtel (lent)",
+                   "file": "audio/arabe-premier-voyage/ch04_lent.mp3",
+                   "dur": 141
+             },
+             {
+                   "id": "ch04-dialogue",
+                   "title": "Chapitre 4 – À l’hôtel (dialogues en égyptien)",
+                   "file": "audio/arabe-premier-voyage/ch04_dialogue.mp3",
+                   "dur": 58
+             },
+             {
+                   "id": "ch04-dialogue-standard",
+                   "title": "Chapitre 4 – À l’hôtel (dialogues en arabe standard)",
+                   "file": "audio/arabe-premier-voyage/ch04_dialogue_standard.mp3",
+                   "dur": 72
              }
         ],
         "phrases": null,
