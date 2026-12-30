@@ -224,6 +224,30 @@
                    "title": "Chapitre 8 – Visites, monuments et mosquées (dialogues en arabe standard)",
                    "file": "audio/arabe-premier-voyage/ch08_dialogue_standard.mp3",
                    "dur": 75
+             },
+             {
+                   "id": "ch09",
+                   "title": "Chapitre 9 – Santé et pharmacie",
+                   "file": "audio/arabe-premier-voyage/ch09_normale.mp3",
+                   "dur": 122
+             },
+             {
+                   "id": "ch09-lent",
+                   "title": "Chapitre 9 – Santé et pharmacie (lent)",
+                   "file": "audio/arabe-premier-voyage/ch09_lent.mp3",
+                   "dur": 137
+             },
+             {
+                   "id": "ch09-dialogue",
+                   "title": "Chapitre 9 – Santé et pharmacie (dialogues en égyptien)",
+                   "file": "audio/arabe-premier-voyage/ch09_dialogue.mp3",
+                   "dur": 63
+             },
+             {
+                   "id": "ch09-dialogue-standard",
+                   "title": "Chapitre 9 – Santé et pharmacie (dialogues en arabe standard)",
+                   "file": "audio/arabe-premier-voyage/ch09_dialogue_standard.mp3",
+                   "dur": 77
              }
         ],
         "phrases": null,
