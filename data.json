@@ -128,6 +128,30 @@
                    "title": "Chapitre 4 – À l’hôtel (dialogues en arabe standard)",
                    "file": "audio/arabe-premier-voyage/ch04_dialogue_standard.mp3",
                    "dur": 72
+             },
+             {
+                   "id": "ch05",
+                   "title": "Chapitre 5 – Au restaurant et au café",
+                   "file": "audio/arabe-premier-voyage/ch05_normale.mp3",
+                   "dur": 114
+             },
+             {
+                   "id": "ch05-lent",
+                   "title": "Chapitre 5 – Au restaurant et au café (lent)",
+                   "file": "audio/arabe-premier-voyage/ch05_lent.mp3",
+                   "dur": 132
+             },
+             {
+                   "id": "ch05-dialogue",
+                   "title": "Chapitre 5 – Au restaurant et au café (dialogues en égyptien)",
+                   "file": "audio/arabe-premier-voyage/ch05_dialogue.mp3",
+                   "dur": 60
+             },
+             {
+                   "id": "ch05-dialogue-standard",
+                   "title": "Chapitre 5 – Au restaurant et au café (dialogues en arabe standard)",
+                   "file": "audio/arabe-premier-voyage/ch05_dialogue_standard.mp3",
+                   "dur": 73
              }
         ],
         "phrases": null,
