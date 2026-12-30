@@ -296,6 +296,30 @@
                    "title": "Chapitre 11 – Vie sociale et conversation (dialogues en arabe standard)",
                    "file": "audio/arabe-premier-voyage/ch11_dialogue_standard.mp3",
                    "dur": 63
+             },
+             {
+                   "id": "ch12",
+                   "title": "Chapitre 12 – Téléphone, internet et connectivité",
+                   "file": "audio/arabe-premier-voyage/ch12_normale.mp3",
+                   "dur": 109
+             },
+             {
+                   "id": "ch12-lent",
+                   "title": "Chapitre 12 – Téléphone, internet et connectivité (lent)",
+                   "file": "audio/arabe-premier-voyage/ch12_lent.mp3",
+                   "dur": 125
+             },
+             {
+                   "id": "ch12-dialogue",
+                   "title": "Chapitre 12 – Téléphone, internet et connectivité (dialogues en égyptien)",
+                   "file": "audio/arabe-premier-voyage/ch12_dialogue.mp3",
+                   "dur": 54
+             },
+             {
+                   "id": "ch12-dialogue-standard",
+                   "title": "Chapitre 12 – Téléphone, internet et connectivité (dialogues en arabe standard)",
+                   "file": "audio/arabe-premier-voyage/ch12_dialogue_standard.mp3",
+                   "dur": 66
              }
         ],
         "phrases": null,
