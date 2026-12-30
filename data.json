@@ -152,6 +152,30 @@
                    "title": "Chapitre 5 – Au restaurant et au café (dialogues en arabe standard)",
                    "file": "audio/arabe-premier-voyage/ch05_dialogue_standard.mp3",
                    "dur": 73
+             },
+             {
+                   "id": "ch06",
+                   "title": "Chapitre 6 – Shopping et marchandage",
+                   "file": "audio/arabe-premier-voyage/ch06_normale.mp3",
+                   "dur": 117
+             },
+             {
+                   "id": "ch06-lent",
+                   "title": "Chapitre 6 – Shopping et marchandage (lent)",
+                   "file": "audio/arabe-premier-voyage/ch06_lent.mp3",
+                   "dur": 134
+             },
+             {
+                   "id": "ch06-dialogue",
+                   "title": "Chapitre 6 – Shopping et marchandage (dialogues en égyptien)",
+                   "file": "audio/arabe-premier-voyage/ch06_dialogue.mp3",
+                   "dur": 56
+             },
+             {
+                   "id": "ch06-dialogue-standard",
+                   "title": "Chapitre 6 – Shopping et marchandage (dialogues en arabe standard)",
+                   "file": "audio/arabe-premier-voyage/ch06_dialogue_standard.mp3",
+                   "dur": 73
              }
         ],
         "phrases": null,
