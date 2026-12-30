@@ -4330,7 +4330,7 @@
       "sample": null,
       "audioPage": "",
       "youtube": "",
-      "hidden": true,
+      "hidden": false,
       "tracks": [
         {
           "id": "u01",
