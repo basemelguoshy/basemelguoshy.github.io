@@ -248,6 +248,30 @@
                    "title": "Chapitre 9 – Santé et pharmacie (dialogues en arabe standard)",
                    "file": "audio/arabe-premier-voyage/ch09_dialogue_standard.mp3",
                    "dur": 77
+             },
+             {
+                   "id": "ch10",
+                   "title": "Chapitre 10 – Urgences et sécurité",
+                   "file": "audio/arabe-premier-voyage/ch10_normale.mp3",
+                   "dur": 115
+             },
+             {
+                   "id": "ch10-lent",
+                   "title": "Chapitre 10 – Urgences et sécurité (lent)",
+                   "file": "audio/arabe-premier-voyage/ch10_lent.mp3",
+                   "dur": 131
+             },
+             {
+                   "id": "ch10-dialogue",
+                   "title": "Chapitre 10 – Urgences et sécurité (dialogues en égyptien)",
+                   "file": "audio/arabe-premier-voyage/ch10_dialogue.mp3",
+                   "dur": 59
+             },
+             {
+                   "id": "ch10-dialogue-standard",
+                   "title": "Chapitre 10 – Urgences et sécurité (dialogues en arabe standard)",
+                   "file": "audio/arabe-premier-voyage/ch10_dialogue_standard.mp3",
+                   "dur": 71
              }
         ],
         "phrases": null,
