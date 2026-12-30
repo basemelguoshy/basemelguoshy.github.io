@@ -272,6 +272,30 @@
                    "title": "Chapitre 10 – Urgences et sécurité (dialogues en arabe standard)",
                    "file": "audio/arabe-premier-voyage/ch10_dialogue_standard.mp3",
                    "dur": 71
+             },
+             {
+                   "id": "ch11",
+                   "title": "Chapitre 11 – Vie sociale et conversation",
+                   "file": "audio/arabe-premier-voyage/ch11_normale.mp3",
+                   "dur": 116
+             },
+             {
+                   "id": "ch11-lent",
+                   "title": "Chapitre 11 – Vie sociale et conversation (lent)",
+                   "file": "audio/arabe-premier-voyage/ch11_lent.mp3",
+                   "dur": 133
+             },
+             {
+                   "id": "ch11-dialogue",
+                   "title": "Chapitre 11 – Vie sociale et conversation (dialogues en égyptien)",
+                   "file": "audio/arabe-premier-voyage/ch11_dialogue.mp3",
+                   "dur": 51
+             },
+             {
+                   "id": "ch11-dialogue-standard",
+                   "title": "Chapitre 11 – Vie sociale et conversation (dialogues en arabe standard)",
+                   "file": "audio/arabe-premier-voyage/ch11_dialogue_standard.mp3",
+                   "dur": 63
              }
         ],
         "phrases": null,
