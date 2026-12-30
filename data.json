@@ -21,6 +21,96 @@
  },
  "books": [
     {
+        "id": "arabe-premier-voyage",
+        "title": "L’arabe pour votre premier voyage",
+        "subtitle": "Le guide de conversation arabe standard et égyptien pour les voyageurs francophones · audio inclus",
+        "series": "Phrasebooks for French speakers",
+        "num": null,
+        "color": "#1d4e89",
+        "amazon": null,
+        "desc_en": "Arabic phrasebook for French speakers covering Modern Standard Arabic and Egyptian Arabic side by side: 12 chapters, 265 words and phrases, 48 dialogues, every line recorded at normal and slow speed.",
+        "desc_ar": "كتاب عبارات لمسافري اللغة الفرنسية يجمع العربية الفصحى والعامية المصرية جنبًا إلى جنب: ١٢ فصلًا، ٢٦٥ كلمة وجملة، ٤٨ حوارًا، وكل سطر مسجَّل بالسرعة العادية والبطيئة.",
+        "cover": "covers/arabe-premier-voyage.jpg",
+        "sample": null,
+        "tracks": [
+             {
+                   "id": "ch01",
+                   "title": "Chapitre 1 – Salutations et présentations",
+                   "file": "audio/arabe-premier-voyage/ch01_normale.mp3",
+                   "dur": 128
+             },
+             {
+                   "id": "ch01-lent",
+                   "title": "Chapitre 1 – Salutations et présentations (lent)",
+                   "file": "audio/arabe-premier-voyage/ch01_lent.mp3",
+                   "dur": 147
+             },
+             {
+                   "id": "ch01-dialogue",
+                   "title": "Chapitre 1 – Salutations et présentations (dialogues en égyptien)",
+                   "file": "audio/arabe-premier-voyage/ch01_dialogue.mp3",
+                   "dur": 51
+             },
+             {
+                   "id": "ch01-dialogue-standard",
+                   "title": "Chapitre 1 – Salutations et présentations (dialogues en arabe standard)",
+                   "file": "audio/arabe-premier-voyage/ch01_dialogue_standard.mp3",
+                   "dur": 61
+             },
+             {
+                   "id": "ch02",
+                   "title": "Chapitre 2 – À l’aéroport et à la douane",
+                   "file": "audio/arabe-premier-voyage/ch02_normale.mp3",
+                   "dur": 122
+             },
+             {
+                   "id": "ch02-lent",
+                   "title": "Chapitre 2 – À l’aéroport et à la douane (lent)",
+                   "file": "audio/arabe-premier-voyage/ch02_lent.mp3",
+                   "dur": 139
+             },
+             {
+                   "id": "ch02-dialogue",
+                   "title": "Chapitre 2 – À l’aéroport et à la douane (dialogues en égyptien)",
+                   "file": "audio/arabe-premier-voyage/ch02_dialogue.mp3",
+                   "dur": 61
+             },
+             {
+                   "id": "ch02-dialogue-standard",
+                   "title": "Chapitre 2 – À l’aéroport et à la douane (dialogues en arabe standard)",
+                   "file": "audio/arabe-premier-voyage/ch02_dialogue_standard.mp3",
+                   "dur": 72
+             },
+             {
+                   "id": "ch03",
+                   "title": "Chapitre 3 – Taxi, métro et déplacements",
+                   "file": "audio/arabe-premier-voyage/ch03_normale.mp3",
+                   "dur": 124
+             },
+             {
+                   "id": "ch03-lent",
+                   "title": "Chapitre 3 – Taxi, métro et déplacements (lent)",
+                   "file": "audio/arabe-premier-voyage/ch03_lent.mp3",
+                   "dur": 142
+             },
+             {
+                   "id": "ch03-dialogue",
+                   "title": "Chapitre 3 – Taxi, métro et déplacements (dialogues en égyptien)",
+                   "file": "audio/arabe-premier-voyage/ch03_dialogue.mp3",
+                   "dur": 58
+             },
+             {
+                   "id": "ch03-dialogue-standard",
+                   "title": "Chapitre 3 – Taxi, métro et déplacements (dialogues en arabe standard)",
+                   "file": "audio/arabe-premier-voyage/ch03_dialogue_standard.mp3",
+                   "dur": 72
+             }
+        ],
+        "phrases": null,
+        "youtube": null,
+        "hidden": true
+    },
+    {
       "id": "egyptian-workbook",
       "title": "Egyptian Arabic Beginner Workbook",
       "subtitle": "25 units of listening, speaking and writing practice · Level A1",
