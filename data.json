@@ -4324,6 +4324,8 @@
       "num": "1",
       "color": "#1f5f8b",
       "amazon": "",
+     "kindle": "https://www.amazon.com.br/dp/B0HYCBJ957",
+     "paperback": "https://www.amazon.com/dp/B0HY6FXMDC",
       "desc_en": "Audio for the ten units of Book 1 (Arabic at the Bedside): key vocabulary, useful expressions, dialogues and drills, with a dialogue practice in every unit. Scan the QR code at the start of a unit to open that unit's tracks.",
       "desc_ar": "صوتيات الوحدات العشر من الكتاب الأول (العربي على سرير المريض): كلمات أساسية، تعبيرات مفيدة، حوارات وتدريبات، وفي كل وحدة تمرين حوار. امسح كود QR اللي في أول الوحدة عشان تفتح تراكاتها.",
       "cover": "covers/Arabic-at-the-Bedside-Book1-front-trim-full-e57af77d.jpg",
