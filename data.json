@@ -4755,6 +4755,238 @@
           "dur": 71
         }
       ]
+    },
+    {
+      "id": "arabic-for-nurses",
+      "title": "Arabic for Nurses & Caregivers",
+      "subtitle": "Audio for all 30 chapters · Egyptian & Gulf Arabic · normal and slow speed",
+      "series": "Medical Arabic Survival Series",
+      "num": 2,
+      "color": "#0e2141",
+      "amazon": "https://www.amazon.com/dp/B0H96L8BZP",
+      "kindle": "https://www.amazon.com/dp/B0H96C2LJY",
+      "desc_en": "The chapter recordings follow the order of the phrases in each chapter, with normal speed and slow speed. Chapter 29's seven dialogues each have their own recording, and Chapter 30's review phrases have their own review recording. Listen online on this page with an internet connection.",
+      "desc_ar": "تسجيلات الفصول بتمشي على ترتيب العبارات في كل فصل، بالسرعة العادية وبالسرعة البطيئة. الفصل ٢٩ فيه سبع حوارات، كل حوار له تسجيل لوحده، والفصل ٣٠ فيه تسجيل لعبارات المراجعة. الاستماع أونلاين من الصفحة دي ومحتاج إنترنت.",
+      "cover": null,
+      "sample": null,
+      "tracks": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1 – Pronunciation & Dialect Guide",
+          "file": "audio/arabic-for-nurses/ch01.mp3",
+          "dur": 152
+        },
+        {
+          "id": "ch02",
+          "title": "Chapter 2 – Survival Essentials",
+          "file": "audio/arabic-for-nurses/ch02.mp3",
+          "dur": 424
+        },
+        {
+          "id": "ch03",
+          "title": "Chapter 3 – Greetings & Introducing Yourself",
+          "file": "audio/arabic-for-nurses/ch03.mp3",
+          "dur": 465
+        },
+        {
+          "id": "ch04",
+          "title": "Chapter 4 – The Body",
+          "file": "audio/arabic-for-nurses/ch04.mp3",
+          "dur": 442
+        },
+        {
+          "id": "ch05",
+          "title": "Chapter 5 – Symptoms: How the Patient Feels",
+          "file": "audio/arabic-for-nurses/ch05.mp3",
+          "dur": 547
+        },
+        {
+          "id": "ch06",
+          "title": "Chapter 6 – Vital Signs",
+          "file": "audio/arabic-for-nurses/ch06.mp3",
+          "dur": 425
+        },
+        {
+          "id": "ch07",
+          "title": "Chapter 7 – Pain Assessment",
+          "file": "audio/arabic-for-nurses/ch07.mp3",
+          "dur": 387
+        },
+        {
+          "id": "ch08",
+          "title": "Chapter 8 – Hygiene & Personal Care",
+          "file": "audio/arabic-for-nurses/ch08.mp3",
+          "dur": 487
+        },
+        {
+          "id": "ch09",
+          "title": "Chapter 9 – Mobility & Positioning",
+          "file": "audio/arabic-for-nurses/ch09.mp3",
+          "dur": 461
+        },
+        {
+          "id": "ch10",
+          "title": "Chapter 10 – Feeding & Nutrition",
+          "file": "audio/arabic-for-nurses/ch10.mp3",
+          "dur": 365
+        },
+        {
+          "id": "ch11",
+          "title": "Chapter 11 – Toileting & Continence Care",
+          "file": "audio/arabic-for-nurses/ch11.mp3",
+          "dur": 328
+        },
+        {
+          "id": "ch12",
+          "title": "Chapter 12 – Wound & Skin Care",
+          "file": "audio/arabic-for-nurses/ch12.mp3",
+          "dur": 367
+        },
+        {
+          "id": "ch13",
+          "title": "Chapter 13 – Medication Support",
+          "file": "audio/arabic-for-nurses/ch13.mp3",
+          "dur": 449
+        },
+        {
+          "id": "ch14",
+          "title": "Chapter 14 – Medical Equipment",
+          "file": "audio/arabic-for-nurses/ch14.mp3",
+          "dur": 373
+        },
+        {
+          "id": "ch15",
+          "title": "Chapter 15 – Infection Control",
+          "file": "audio/arabic-for-nurses/ch15.mp3",
+          "dur": 314
+        },
+        {
+          "id": "ch16",
+          "title": "Chapter 16 – Admission, Tests & Procedures",
+          "file": "audio/arabic-for-nurses/ch16.mp3",
+          "dur": 233
+        },
+        {
+          "id": "ch17",
+          "title": "Chapter 17 – Shift Handover & Ward Communication",
+          "file": "audio/arabic-for-nurses/ch17.mp3",
+          "dur": 359
+        },
+        {
+          "id": "ch18",
+          "title": "Chapter 18 – Surgery & Post-Operative Care",
+          "file": "audio/arabic-for-nurses/ch18.mp3",
+          "dur": 350
+        },
+        {
+          "id": "ch19",
+          "title": "Chapter 19 – Discharge & Documentation",
+          "file": "audio/arabic-for-nurses/ch19.mp3",
+          "dur": 339
+        },
+        {
+          "id": "ch20",
+          "title": "Chapter 20 – Interpreters & the Care Team",
+          "file": "audio/arabic-for-nurses/ch20.mp3",
+          "dur": 270
+        },
+        {
+          "id": "ch21",
+          "title": "Chapter 21 – Emergencies",
+          "file": "audio/arabic-for-nurses/ch21.mp3",
+          "dur": 352
+        },
+        {
+          "id": "ch22",
+          "title": "Chapter 22 – Communicating with Families",
+          "file": "audio/arabic-for-nurses/ch22.mp3",
+          "dur": 288
+        },
+        {
+          "id": "ch23",
+          "title": "Chapter 23 – Elderly Care & Dementia",
+          "file": "audio/arabic-for-nurses/ch23.mp3",
+          "dur": 348
+        },
+        {
+          "id": "ch24",
+          "title": "Chapter 24 – End-of-Life & Palliative Care",
+          "file": "audio/arabic-for-nurses/ch24.mp3",
+          "dur": 234
+        },
+        {
+          "id": "ch25",
+          "title": "Chapter 25 – Newborn & Postpartum Care",
+          "file": "audio/arabic-for-nurses/ch25.mp3",
+          "dur": 353
+        },
+        {
+          "id": "ch26",
+          "title": "Chapter 26 – Home Care Safety & Fall Prevention",
+          "file": "audio/arabic-for-nurses/ch26.mp3",
+          "dur": 389
+        },
+        {
+          "id": "ch27",
+          "title": "Chapter 27 – Religious & Cultural Considerations",
+          "file": "audio/arabic-for-nurses/ch27.mp3",
+          "dur": 349
+        },
+        {
+          "id": "ch28",
+          "title": "Chapter 28 – Caregiver Self-Care",
+          "file": "audio/arabic-for-nurses/ch28.mp3",
+          "dur": 209
+        },
+        {
+          "id": "ch29-s1",
+          "title": "Chapter 29 – Dialogue 1: Morning Care (Egyptian)",
+          "file": "audio/arabic-for-nurses/ch29-s1.mp3",
+          "dur": 29
+        },
+        {
+          "id": "ch29-s2",
+          "title": "Chapter 29 – Dialogue 2: Reporting a Change in Condition (Egyptian)",
+          "file": "audio/arabic-for-nurses/ch29-s2.mp3",
+          "dur": 21
+        },
+        {
+          "id": "ch29-s3",
+          "title": "Chapter 29 – Dialogue 3: A Confused Elderly Patient (Egyptian)",
+          "file": "audio/arabic-for-nurses/ch29-s3.mp3",
+          "dur": 22
+        },
+        {
+          "id": "ch29-s4",
+          "title": "Chapter 29 – Dialogue 4: A Fall Risk at Home (Egyptian)",
+          "file": "audio/arabic-for-nurses/ch29-s4.mp3",
+          "dur": 20
+        },
+        {
+          "id": "ch29-s5",
+          "title": "Chapter 29 – Dialogue 5: The Medicine Round (Gulf)",
+          "file": "audio/arabic-for-nurses/ch29-s5.mp3",
+          "dur": 28
+        },
+        {
+          "id": "ch29-s6",
+          "title": "Chapter 29 – Dialogue 6: A Worried Daughter (Gulf)",
+          "file": "audio/arabic-for-nurses/ch29-s6.mp3",
+          "dur": 23
+        },
+        {
+          "id": "ch29-s7",
+          "title": "Chapter 29 – Dialogue 7: The Night Before Surgery (Gulf)",
+          "file": "audio/arabic-for-nurses/ch29-s7.mp3",
+          "dur": 23
+        },
+        {
+          "id": "ch30",
+          "title": "Chapter 30 – Review & Practice",
+          "file": "audio/arabic-for-nurses/ch30.mp3",
+          "dur": 83
+        }
+      ]
     }
- ]
+]
 }
