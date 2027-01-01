@@ -274,6 +274,12 @@ function updPlayer(){
   var sk=playerEl.querySelector("#pSeek");if(document.activeElement!==sk&&isFinite(audio.duration)&&audio.duration>0)sk.value=Math.round(audio.currentTime/audio.duration*1000);
 }
 
+function trackIndexFor(tracks,c){
+  tracks=tracks||[];c=c==null?"":String(c);
+  var i=tracks.map(function(t){return t.id}).indexOf(c);
+  if(i<0&&c){tracks.some(function(t,k){if(t.id&&String(t.id).indexOf(c+"-")===0){i=k;return true}return false})}
+  return i;
+}
 function chapterRedirect(){
   var q=new URLSearchParams(location.search),bid=q.get("b"),cid=q.get("c");
   if(!bid||!cid)return false;
@@ -282,5 +288,5 @@ function chapterRedirect(){
   if(tr&&tr.yt){location.replace(tr.yt);return true}
   return false;
 }
-fetch("data.json?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(d){S=d;if(chapterRedirect())return;render();var c=new URLSearchParams(location.search).get("c");if(c){var b=findBook(currentBook());if(b){var i=(b.tracks||[]).map(function(t){return t.id}).indexOf(c);var row=app.querySelector('.track[data-i="'+i+'"]')||[].filter.call(app.querySelectorAll('.track.soon'),function(el){return el.getAttribute("data-c")===c})[0];if(row){row.classList.add("on");row.scrollIntoView({block:"center"})}}}}).catch(function(){app.innerHTML='<p style="padding:40px;text-align:center">'+esc(t("loadErr"))+'</p>'});
+fetch("data.json?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(d){S=d;if(chapterRedirect())return;render();var c=new URLSearchParams(location.search).get("c");if(c){var b=findBook(currentBook());if(b){var i=trackIndexFor(b.tracks,c);var row=app.querySelector('.track[data-i="'+i+'"]')||[].filter.call(app.querySelectorAll('.track.soon'),function(el){return el.getAttribute("data-c")===c})[0];if(row){row.classList.add("on");row.scrollIntoView({block:"center"})}}}}).catch(function(){app.innerHTML='<p style="padding:40px;text-align:center">'+esc(t("loadErr"))+'</p>'});
 })();
