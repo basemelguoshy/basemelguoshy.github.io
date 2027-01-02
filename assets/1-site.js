@@ -8,7 +8,7 @@ var T={
  en:{books:"Books",how:"How it works",about:"About",kicker:"Author · Pharmacist · Al-Azhar graduate",browse:"Browse the books",amzAuthor:"My books on Amazon",authorAmazon:"Books on Amazon",payhipBrowse:"Browse on Payhip",payhipNote:"Payhip checkout may be unavailable.",gumroadBrowse:"Browse on Gumroad",buyPayhip:"Get it on Payhip",buyGumroad:"Get it on Gumroad",authorJump:"About the author",
   howTitle:"How the audio works",s1:"Find the QR code",s1p:"Books with audio have a QR code printed inside.",s2:"Scan it with your phone",s2p:"The camera opens that book's page here. No app to install.",s3:"Listen and repeat",s3p:"Slow the audio down to 0.75× while you learn, then speed it back up.",
   shelf:"The books",all:"All",tracks:function(n){return n+(n===1?" audio track":" audio tracks")},noAudio:"Audio coming soon",
-  buy:"Get it on Amazon",kindle:"Kindle edition",paperback:"Paperback edition",sample:"Read a free sample",back:"All books",listen:"Audio",playAll:"Play all",speed:"Speed",aboutTitle:"About the author",contactTitle:"Get in touch",contactP:"Questions about a book, the audio, or bulk orders? Email me:",copy:"Copy email",copied:"Copied",scanHint:"Scan · Listen",notFound:"This book isn't here any more.",onYT:"Open on YouTube",phr:"Open the phrases with audio",phrPill:"Audio for every phrase",phrNote:"Every Egyptian phrase in the book, chapter by chapter, at normal speed and slowly.",bookN:"Book",loadErr:"The page couldn't load. Check your connection and refresh.",egyptK:"STRAIGHT FROM EGYPT",egyptT:"The Egypt learners hear about",creditNote:"Photos from Wikimedia Commons, free to reuse with credit.",
+  buy:"Get it on Amazon",kindle:"Kindle edition",paperback:"Paperback edition",sample:"Read a free sample",back:"All books",listen:"Audio",playAll:"Play all",speed:"Speed",aboutTitle:"About the author",contactTitle:"Get in touch",contactP:"Questions about a book, the audio, or bulk orders? Email me:",copy:"Copy email",copied:"Copied",scanHint:"Scan · Listen",notFound:"This book isn't here any more.",onYT:"Open on YouTube",phr:"Open the phrases with audio",phrPill:"Audio for every phrase",phrNote:"Every Egyptian phrase in the book, chapter by chapter, at normal speed and slowly.",bookN:"Book",loadErr:"The page couldn't load. Check your connection and refresh.",loading:"Loading the audio…",retry:"Try again",egyptK:"STRAIGHT FROM EGYPT",egyptT:"The Egypt learners hear about",creditNote:"Photos from Wikimedia Commons, free to reuse with credit.",
   findK:"BOOK AUDIO",findT:"Find your book",searchPh:"Search by title or topic",audioOnly:"Audio available",resetS:"Reset search",quickL:"Quick links",
   found:function(n){return n+(n===1?" book found":" books found")},noMatch:"No matches. Try a title word like Parle or a topic like slang.",
   watchK:"ORIGINAL MINI LESSON · BEGINNER",watchT:"Watch & Try",episode:"Ordering coffee in Egyptian Arabic",playDlg:"Play dialogue",
@@ -23,7 +23,7 @@ var T={
  ar:{books:"الكتب",how:"إزاي تسمع",about:"عني",kicker:"مؤلف · صيدلي · خريج الأزهر",browse:"تصفّح الكتب",amzAuthor:"كتبي على أمازون",authorAmazon:"الكتب على أمازون",payhipBrowse:"تصفّح على Payhip",payhipNote:"قد لا يكون الدفع عبر Payhip متاحًا حاليًا.",gumroadBrowse:"تصفّح على Gumroad",buyPayhip:"اشتريه من Payhip",buyGumroad:"اشتريه من Gumroad",authorJump:"عن المؤلف",
   howTitle:"إزاي تشغّل الصوتيات",s1:"دوّر على كود QR",s1p:"الكتب اللي ليها صوتيات فيها كود QR مطبوع جوّه.",s2:"امسحه بكاميرا الموبايل",s2p:"هيفتح صفحة الكتاب هنا على طول، من غير ما تنزّل أي تطبيق.",s3:"اسمع وكرّر",s3p:"بطّئ الصوت لـ 0.75× وانت بتتعلم، وبعدين رجّعه لسرعته.",
   shelf:"الكتب",all:"الكل",tracks:function(n){return n+" مقطع صوتي"},noAudio:"الصوتيات قريبًا",
-  buy:"اشتريه من أمازون",kindle:"نسخة كيندل",paperback:"نسخة ورقية",sample:"اقرأ عينة مجانية",back:"كل الكتب",listen:"الصوتيات",playAll:"تشغيل الكل",speed:"السرعة",aboutTitle:"عن المؤلف",contactTitle:"تواصل معايا",contactP:"عندك سؤال عن كتاب أو الصوتيات أو طلب كميات؟ ابعتلي على الإيميل:",copy:"انسخ الإيميل",copied:"اتنسخ",scanHint:"امسح · اسمع",notFound:"الكتاب ده مش موجود دلوقتي.",onYT:"افتح على YouTube",phr:"افتح العبارات بالصوت",phrPill:"صوت لكل عبارة",phrNote:"كل عبارة مصرية في الكتاب، فصل بفصل، بالسرعة العادية وببطء.",bookN:"كتاب",loadErr:"الصفحة ما حمّلتش. اتأكد من النت وحدّث الصفحة.",egyptK:"من قلب مصر",egyptT:"مصر اللي بنسمع عنها في الدروس",creditNote:"الصور من ويكيميديا كومنز، متاحة لإعادة الاستخدام مع ذكر المصدر.",
+  buy:"اشتريه من أمازون",kindle:"نسخة كيندل",paperback:"نسخة ورقية",sample:"اقرأ عينة مجانية",back:"كل الكتب",listen:"الصوتيات",playAll:"تشغيل الكل",speed:"السرعة",aboutTitle:"عن المؤلف",contactTitle:"تواصل معايا",contactP:"عندك سؤال عن كتاب أو الصوتيات أو طلب كميات؟ ابعتلي على الإيميل:",copy:"انسخ الإيميل",copied:"اتنسخ",scanHint:"امسح · اسمع",notFound:"الكتاب ده مش موجود دلوقتي.",onYT:"افتح على YouTube",phr:"افتح العبارات بالصوت",phrPill:"صوت لكل عبارة",phrNote:"كل عبارة مصرية في الكتاب، فصل بفصل، بالسرعة العادية وببطء.",bookN:"كتاب",loadErr:"الصفحة ما حمّلتش. اتأكد من النت وحدّث الصفحة.",loading:"بيحمّل الصوتيات…",retry:"حاول تاني",egyptK:"من قلب مصر",egyptT:"مصر اللي بنسمع عنها في الدروس",creditNote:"الصور من ويكيميديا كومنز، متاحة لإعادة الاستخدام مع ذكر المصدر.",
   findK:"صوتيات الكتب",findT:"دوّر على كتابك",searchPh:"دوّر بالعنوان أو الموضوع",audioOnly:"اللي ليه صوتيات",resetS:"امسح البحث",quickL:"روابط سريعة",
   found:function(n){return n+" كتاب"},noMatch:"مفيش نتايج. جرّب كلمة من العنوان زي Parle أو موضوع زي slang.",
   watchK:"درس قصير من عملنا · مبتدئ",watchT:"اتفرّج وجرّب",episode:"بتطلب قهوة بالمصري",playDlg:"شغّل الحوار",
@@ -38,7 +38,7 @@ var T={
 };
 
 /* German interface, used only on the German Pocket book page */
-var DE={books:"Bücher",how:"So funktioniert\u2019s",about:"Über mich",aboutTitle:"Über den Autor",contactTitle:"Kontakt",contactP:"Fragen zu einem Buch, zum Audio oder zu Mengenbestellungen? Schreiben Sie mir:",copy:"E-Mail kopieren",copied:"Kopiert",back:"Alle Bücher",listen:"Audio",playAll:"Alle abspielen",speed:"Tempo",buy:"Bei Amazon kaufen",kindle:"Kindle-Ausgabe",paperback:"Taschenbuch",sample:"Leseprobe ansehen",phr:"Sätze mit Audio öffnen",bookN:"Buch",onYT:"Auf YouTube öffnen",noAudio:"Audio folgt in Kürze",notFound:"Dieses Buch ist nicht mehr verfügbar.",series:"Ägyptisch-Arabisch Sprachführer",aPlayer:"Audioplayer",aPlay:"Abspielen oder pausieren",aPrev:"Zurück",aNext:"Weiter",aSeek:"Position",
+var DE={books:"Bücher",how:"So funktioniert\u2019s",about:"Über mich",aboutTitle:"Über den Autor",contactTitle:"Kontakt",contactP:"Fragen zu einem Buch, zum Audio oder zu Mengenbestellungen? Schreiben Sie mir:",copy:"E-Mail kopieren",copied:"Kopiert",back:"Alle Bücher",listen:"Audio",playAll:"Alle abspielen",speed:"Tempo",buy:"Bei Amazon kaufen",kindle:"Kindle-Ausgabe",paperback:"Taschenbuch",sample:"Leseprobe ansehen",phr:"Sätze mit Audio öffnen",bookN:"Buch",onYT:"Auf YouTube öffnen",noAudio:"Audio folgt in Kürze",notFound:"Dieses Buch ist nicht mehr verfügbar.",loading:"Audio wird geladen…",retry:"Erneut versuchen",series:"Ägyptisch-Arabisch Sprachführer",aPlayer:"Audioplayer",aPlay:"Abspielen oder pausieren",aPrev:"Zurück",aNext:"Weiter",aSeek:"Position",
  tracks:function(n){return n+(n===1?" Audiospur":" Audiospuren")},
  bio:"Ich bin Basem Elguoshy Madian, approbierter Apotheker und Absolvent der Al-Azhar-Universität. Ich schreibe praktische Bücher für Lernende des Arabischen und des ägyptischen Arabisch, Ratgeber für Pilger auf Hadsch und Umra sowie Arbeits- und Rätselbücher.\n\nDas Audio auf dieser Seite wurde extra für die Bücher aufgenommen, damit Sie jedes Wort so hören, wie es wirklich gesprochen wird."};
 function isDE(){try{var b=S&&findBook(currentBook());return !!(b&&b.id==="pocket-aegyptisch-arabisch")}catch(e){return false}}
@@ -136,6 +136,7 @@ function bmPaintInside(){
 }
 
 function render(){
+  if(!S){app.innerHTML='<div class="wrap" style="padding:60px 0;text-align:center;color:var(--muted)">'+esc(t("loading"))+'</div>';return}
   var id=currentBook();applyLang();
   var html=headerHTML()+'<main>'+(id?bookHTML(id):homeHTML())+'</main>'+aboutHTML(id)+'<footer><div class="wrap">© '+new Date().getFullYear()+' '+esc(S.site.name)+'</div></footer>';
   app.innerHTML=html;
@@ -288,5 +289,31 @@ function chapterRedirect(){
   if(tr&&tr.yt){location.replace(tr.yt);return true}
   return false;
 }
-fetch("data.json?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(d){S=d;if(chapterRedirect())return;render();var c=new URLSearchParams(location.search).get("c");if(c){var b=findBook(currentBook());if(b){var i=trackIndexFor(b.tracks,c);var row=app.querySelector('.track[data-i="'+i+'"]')||[].filter.call(app.querySelectorAll('.track.soon'),function(el){return el.getAttribute("data-c")===c})[0];if(row){row.classList.add("on");row.scrollIntoView({block:"center"})}}}}).catch(function(){app.innerHTML='<p style="padding:40px;text-align:center">'+esc(t("loadErr"))+'</p>'});
+function loadData(){
+  return fetch("data.json?v="+Date.now()+"&r="+Math.random().toString(36).slice(2),{cache:"no-store"})
+    .then(function(r){if(!r.ok)throw r;return r.json()});
+}
+function afterLoad(){
+  if(chapterRedirect())return;
+  render();
+  var c=new URLSearchParams(location.search).get("c");
+  if(c){var b=findBook(currentBook());if(b){var i=trackIndexFor(b.tracks,c);var row=app.querySelector('.track[data-i="'+i+'"]')||[].filter.call(app.querySelectorAll('.track.soon'),function(el){return el.getAttribute("data-c")===c})[0];if(row){row.classList.add("on");row.scrollIntoView({block:"center"})}}}
+}
+function loadFailed(){
+  app.innerHTML='<div class="wrap" style="padding:60px 0;text-align:center"><p style="color:var(--muted);margin-bottom:14px">'+esc(t("loadErr"))+'</p><button class="btn btn-primary btn-sm" type="button" id="bootRetry">'+esc(t("retry"))+'</button></div>';
+  var b=document.getElementById("bootRetry");if(b)b.onclick=function(){boot()};
+}
+function boot(){
+  render(); /* shows the loading line until data arrives */
+  loadData().then(function(d){
+    S=d;
+    var bid=currentBook();
+    if(bid&&!findBook(bid)){
+      /* a book can look missing if an edge copy of data.json is stale: retry once, cache-busted */
+      return loadData().then(function(d2){S=d2;afterLoad()}).catch(function(){afterLoad()});
+    }
+    afterLoad();
+  }).catch(loadFailed);
+}
+boot();
 })();
