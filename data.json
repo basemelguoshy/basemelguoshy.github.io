@@ -3988,7 +3988,7 @@
    "amazon": "https://www.amazon.com/dp/B0H96LJQG1",
    "desc_en": "Book 3 of the Medical Arabic Survival Series: essential phrases for history-taking, diagnosis and patient consultations in Egypt and the Gulf. Audio for every chapter in Egyptian Arabic, with the Gulf boxes in a Gulf voice, plus the eight consultation dialogues.",
    "desc_ar": "الكتاب التالت في سلسلة العربي الطبي: عبارات أساسية لأخذ التاريخ المرضي والتشخيص والكشف في مصر والخليج. صوتيات كل فصل بالمصري، وبوكس الخليج بصوت خليجي، وكمان الحوارات الثمانية.",
-   "cover": null,
+   "cover": "covers/Arabic-for-Doctors.jpg",
    "sample": null,
    "tracks": [
     {
@@ -4037,7 +4037,7 @@
      "id": "ch08",
      "title": "Chapter 8 — Family & Social History",
      "file": "audio/arabic-for-doctors/90-08-AFD-ch08-Family-Social-History.mp3",
-     "dur": 87
+     "dur": 88
     },
     {
      "id": "ch09",
@@ -4161,49 +4161,49 @@
     },
     {
      "id": "ch29-1",
-     "title": "Chapter 29 — Scenario 1: A New Patient with Chest Pain",
+     "title": "Chapter 29 — A New Patient with Chest Pain",
      "file": "audio/arabic-for-doctors/111-29-AFD-ch29-1-Scenario-1-A-New-Patient-with-Chest-Pain.mp3",
      "dur": 38
     },
     {
      "id": "ch29-2",
-     "title": "Chapter 29 — Scenario 2: Explaining a New Diagnosis of Diabetes",
+     "title": "Chapter 29 — Explaining a New Diagnosis of Diabetes",
      "file": "audio/arabic-for-doctors/112-30-AFD-ch29-2-Scenario-2-Explaining-a-New-Diagnosis-of-Diabetes.mp3",
      "dur": 34
     },
     {
      "id": "ch29-3",
-     "title": "Chapter 29 — Scenario 3: A Child with Fever",
+     "title": "Chapter 29 — A Child with Fever",
      "file": "audio/arabic-for-doctors/113-31-AFD-ch29-3-Scenario-3-A-Child-with-Fever.mp3",
      "dur": 35
     },
     {
      "id": "ch29-4",
-     "title": "Chapter 29 — Scenario 4: Urinary Symptoms in a Female Patient",
+     "title": "Chapter 29 — Urinary Symptoms in a Female Patient",
      "file": "audio/arabic-for-doctors/114-32-AFD-ch29-4-Scenario-4-Urinary-Symptoms-in-a-Female-Patient.mp3",
      "dur": 35
     },
     {
      "id": "ch29-5",
-     "title": "Chapter 29 — Scenario 5: \"I Have a Disc\" — Low Back Pain",
+     "title": "Chapter 29 — \"I Have a Disc\": Low Back Pain",
      "file": "audio/arabic-for-doctors/115-33-AFD-ch29-5-Scenario-5-I-Have-a-Disc-Low-Back-Pain.mp3",
      "dur": 33
     },
     {
      "id": "ch29-6",
-     "title": "Chapter 29 — Scenario 6: A Telemedicine Follow-Up",
+     "title": "Chapter 29 — A Telemedicine Follow-Up",
      "file": "audio/arabic-for-doctors/116-34-AFD-ch29-6-Scenario-6-A-Telemedicine-Follow-Up.mp3",
      "dur": 28
     },
     {
      "id": "ch29-7",
-     "title": "Chapter 29 — Scenario 7: Delivering a Difficult Diagnosis",
+     "title": "Chapter 29 — Delivering a Difficult Diagnosis",
      "file": "audio/arabic-for-doctors/117-35-AFD-ch29-7-Scenario-7-Delivering-a-Difficult-Diagnosis.mp3",
      "dur": 28
     },
     {
      "id": "ch29-8",
-     "title": "Chapter 29 — Scenario 8: Abdominal Pain — in Gulf Arabic",
+     "title": "Chapter 29 — Abdominal Pain: in Gulf Arabic",
      "file": "audio/arabic-for-doctors/118-36-AFD-ch29-8-Scenario-8-Abdominal-Pain-in-Gulf-Arabic.mp3",
      "dur": 31
     },
@@ -4211,7 +4211,7 @@
      "id": "ch30",
      "title": "Chapter 30 — Pocket Scripts",
      "file": "audio/arabic-for-doctors/119-37-AFD-ch30-Pocket-Scripts.mp3",
-     "dur": 134
+     "dur": 136
     },
     {
      "id": "appa",
@@ -4767,7 +4767,7 @@
       "kindle": "https://www.amazon.com/dp/B0H96C2LJY",
       "desc_en": "The chapter recordings follow the order of the phrases in each chapter, with normal speed and slow speed. Chapter 29's seven dialogues each have their own recording, and Chapter 30's review phrases have their own review recording. Listen online on this page with an internet connection.",
       "desc_ar": "تسجيلات الفصول بتمشي على ترتيب العبارات في كل فصل، بالسرعة العادية وبالسرعة البطيئة. الفصل ٢٩ فيه سبع حوارات، كل حوار له تسجيل لوحده، والفصل ٣٠ فيه تسجيل لعبارات المراجعة. الاستماع أونلاين من الصفحة دي ومحتاج إنترنت.",
-      "cover": "covers/Arabic-for-Nurses-Caregivers.jpg",
+      "cover": null,
       "sample": null,
       "tracks": [
         {
